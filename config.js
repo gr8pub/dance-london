@@ -6,6 +6,7 @@ window.SITE = {
   operator: '',   // who runs the site, shown on the About page
   contact: '',    // email for claims, fixes and removals; the button appears once this is set
   key: 'dxr-dance',
+  siteUrl: 'https://dance.forefoot.org/',  // used in calendar entries to link back
   name: 'Dance London',
   pin: '#d9482b',
   styleWord: 'Styles',
