@@ -7,7 +7,8 @@ window.SITE = {
   contact: 'clubs@forefoot.org',    // email for claims, fixes and removals; the button appears once this is set
   key: 'dxr-dance',
   siteUrl: 'https://dance.forefoot.org/',  // used in calendar entries to link back
-  name: 'Dance London',
+  name: 'Forefoot Dance',
+  verb: 'Dance',   // heading becomes 'Dance <city>' or 'Dance near you'
   pin: '#d9482b',
   styleWord: 'Styles',
   styles: {
