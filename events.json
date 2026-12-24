@@ -1,0 +1,317 @@
+[
+ {
+  "id": "rumba-latina-thu",
+  "title": "Rumba Latina UK Thursdays",
+  "organiser": "Rumba Latina UK",
+  "styles": [
+   "cuban",
+   "bachata",
+   "salsa",
+   "merengue",
+   "reggaeton",
+   "reparto"
+  ],
+  "rule": {
+   "weekly": 4,
+   "from": "2027-02-04"
+  },
+  "start": "19:00",
+  "end": "23:00",
+  "detail": "Opening night 4 Feb 2027. Beginners' class 7:00 to 7:45pm, social dancing 7:45 to 11pm.",
+  "venue": "Elephant Exchange",
+  "address": "12-18 Ragstone Street",
+  "postcode": "SE1 6GB",
+  "city": "London",
+  "price": "",
+  "discounts": [],
+  "link": "",
+  "checks": [
+   "Price and booking link not on the poster"
+  ],
+  "source": "WhatsApp poster"
+ },
+ {
+  "id": "elb-canary",
+  "title": "East London Bachata classes resume, Canary Wharf",
+  "organiser": "East London Bachata",
+  "styles": [
+   "bachata"
+  ],
+  "date": "2027-01-06",
+  "start": "",
+  "end": "",
+  "detail": "Classes back after the Christmas break.",
+  "venue": "",
+  "address": "Canary Wharf",
+  "postcode": "",
+  "city": "London",
+  "price": "",
+  "discounts": [],
+  "link": "https://beacons.ai/eastlondonbachata",
+  "checks": [
+   "Time and venue not on the poster"
+  ],
+  "source": "WhatsApp poster"
+ },
+ {
+  "id": "elb-blackheath",
+  "title": "East London Bachata classes resume, Blackheath",
+  "organiser": "East London Bachata",
+  "styles": [
+   "bachata"
+  ],
+  "date": "2027-01-07",
+  "start": "",
+  "end": "",
+  "detail": "Classes back after the Christmas break.",
+  "venue": "",
+  "address": "Blackheath",
+  "postcode": "",
+  "city": "London",
+  "price": "",
+  "discounts": [],
+  "link": "https://beacons.ai/eastlondonbachata",
+  "checks": [
+   "Time and venue not on the poster"
+  ],
+  "source": "WhatsApp poster"
+ },
+ {
+  "id": "abcd-2027",
+  "title": "ABCD Festival (Any Body Can Dance)",
+  "organiser": "Fadi K",
+  "styles": [
+   "salsa"
+  ],
+  "date": "2027-02-11",
+  "until": "2027-02-14",
+  "start": "",
+  "end": "",
+  "detail": "Festival, 11 to 14 February 2027.",
+  "venue": "",
+  "address": "",
+  "postcode": "",
+  "city": "London",
+  "price": "",
+  "discounts": [
+   {
+    "text": "Up to 20% off with code XMAS26",
+    "until": ""
+   }
+  ],
+  "link": "https://www.abcdsalsa.com",
+  "checks": [
+   "Poster says 3 days but lists 11 to 14 Feb",
+   "Venue not on the poster",
+   "Discount end date not shown"
+  ],
+  "source": "WhatsApp poster"
+ },
+ {
+  "id": "bachata-flow-mon",
+  "title": "Bachata Flow Mondays",
+  "organiser": "London Loves Bachata and Bachata Musketeers",
+  "styles": [
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 1
+  },
+  "start": "19:00",
+  "end": "23:00",
+  "detail": "Class 7 to 8pm, party 8 to 11pm.",
+  "venue": "Be At One Regent Street",
+  "address": "10 Beak St",
+  "postcode": "W1F 9RA",
+  "city": "London",
+  "price": "",
+  "discounts": [
+   {
+    "text": "£5 if you attended Bachata Musketeers",
+    "until": ""
+   }
+  ],
+  "link": "",
+  "checks": [
+   "Seen on a poster for 21 Dec 2026; confirm it runs over the holidays",
+   "Booking by QR code only"
+  ],
+  "source": "WhatsApp poster"
+ },
+ {
+  "id": "dt-level0",
+  "title": "Dominican Touch Academy, Level 0 (complete beginners)",
+  "organiser": "Dominican Touch Academy",
+  "styles": [
+   "bachata-dominican"
+  ],
+  "rule": {
+   "weekly": 2
+  },
+  "start": "19:00",
+  "end": "20:30",
+  "detail": "Monthly membership.",
+  "venue": "Art House Studios",
+  "address": "Camden Town",
+  "postcode": "",
+  "city": "London",
+  "price": "£59 per month",
+  "discounts": [],
+  "link": "",
+  "checks": [
+   "Another poster shows Tuesday classes 6:30 to 9:30pm"
+  ],
+  "source": "WhatsApp poster"
+ },
+ {
+  "id": "dt-level1",
+  "title": "Dominican Touch Academy, Level 1 (foundations)",
+  "organiser": "Dominican Touch Academy",
+  "styles": [
+   "bachata-dominican"
+  ],
+  "rule": {
+   "weekly": 6
+  },
+  "start": "15:00",
+  "end": "18:00",
+  "detail": "Monthly membership. Level 2 (12 to 3pm) is by invitation.",
+  "venue": "Step Studios",
+  "address": "Shoreditch",
+  "postcode": "",
+  "city": "London",
+  "price": "£89 per month",
+  "discounts": [],
+  "link": "",
+  "checks": [],
+  "source": "WhatsApp poster"
+ },
+ {
+  "id": "ritmo-tropical-thu",
+  "title": "Tropical Thursdays: Dominican bachata deep dive",
+  "organiser": "Ritmo Latino Dance Studio",
+  "styles": [
+   "bachata-dominican"
+  ],
+  "rule": {
+   "weekly": 4
+  },
+  "start": "19:00",
+  "end": "",
+  "detail": "Part 1 at 7pm, part 2 at 8pm, social from 9pm.",
+  "venue": "Ritmo Latino",
+  "address": "Albert Embankment",
+  "postcode": "SE1 7TP",
+  "city": "London",
+  "price": "",
+  "discounts": [],
+  "link": "",
+  "checks": [
+   "Poster says 73 Albert Embankment; a ticket listing says 72 Albert Embankment SE1 7TP"
+  ],
+  "source": "WhatsApp poster"
+ },
+ {
+  "id": "cuban-nights",
+  "title": "Cuban Nights",
+  "organiser": "The Cuban School of Arts",
+  "styles": [
+   "cuban",
+   "salsa",
+   "son"
+  ],
+  "rule": {
+   "weekly": 4
+  },
+  "start": "19:30",
+  "end": "",
+  "detail": "Doors 7:30pm, classes 8 to 10pm, social 10pm till late. Beginners welcome.",
+  "venue": "Orleans Club",
+  "address": "Finsbury Park",
+  "postcode": "",
+  "city": "London",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.cubanschool.co.uk",
+  "checks": [
+   "Weekly pattern inferred from two Thursdays (17 and 24 Dec); confirm with organiser"
+  ],
+  "source": "WhatsApp poster"
+ },
+ {
+  "id": "h5-nye",
+  "title": "High Five Salsa NYE Cuban Party (grape challenge)",
+  "organiser": "High Five Salsa",
+  "styles": [
+   "cuban",
+   "salsa"
+  ],
+  "date": "2026-12-31",
+  "start": "",
+  "end": "02:00",
+  "detail": "New Year's Eve party.",
+  "venue": "",
+  "address": "Redhill",
+  "postcode": "",
+  "city": "Redhill",
+  "price": "From £17, limited tickets",
+  "discounts": [
+   {
+    "text": "Code H5CREW, and grapes plus bubbly included",
+    "until": "2026-12-24"
+   }
+  ],
+  "link": "https://www.highfivesalsa.co.uk",
+  "checks": [
+   "Start time unreadable in the video"
+  ],
+  "source": "WhatsApp video"
+ },
+ {
+  "id": "timba-casino",
+  "title": "Timba y Casino, first night of 2027",
+  "organiser": "Timba y Casino",
+  "styles": [
+   "cuban",
+   "timba"
+  ],
+  "date": "2027-01-30",
+  "start": "",
+  "end": "",
+  "detail": "",
+  "venue": "",
+  "address": "",
+  "postcode": "",
+  "city": "London",
+  "price": "",
+  "discounts": [],
+  "link": "https://timbaycasino.com",
+  "checks": [
+   "Only the date and website were in the video"
+  ],
+  "source": "WhatsApp video"
+ },
+ {
+  "id": "incognito-course",
+  "title": "12-week salsa performance and technique course (Jeff and Francesca)",
+  "organiser": "Incognito Dance",
+  "styles": [
+   "salsa"
+  ],
+  "date": "2027-02-07",
+  "start": "",
+  "end": "",
+  "detail": "Course starts 7 February 2027 and runs 12 weeks.",
+  "venue": "",
+  "address": "",
+  "postcode": "",
+  "city": "London",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.incognitodance.com",
+  "checks": [
+   "Time, venue and price not on the poster"
+  ],
+  "source": "WhatsApp poster"
+ }
+]

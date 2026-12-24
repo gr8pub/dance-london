@@ -1,0 +1,15 @@
+window.SITE = {
+  operator: '',   // who runs the site, shown on the About page
+  contact: '',    // email for claims, fixes and removals; the button appears once this is set
+  key: 'dxr-dance',
+  name: 'Dance London',
+  pin: '#d9482b',
+  styleWord: 'Styles',
+  styles: {
+    salsa: 'Salsa', cuban: 'Cuban salsa', son: 'Son', timba: 'Timba', rueda: 'Rueda',
+    bachata: 'Bachata', 'bachata-dominican': 'Dominican bachata', 'bachata-sensual': 'Sensual bachata',
+    merengue: 'Merengue', reggaeton: 'Reggaeton', reparto: 'Reparto', kizomba: 'Kizomba', zouk: 'Zouk'
+  },
+  keywords: {salsa: 'salsa', cuban: 'cuban', bachata: 'bachata', kizomba: 'kizomba', zouk: 'zouk', merengue: 'merengue', reggaeton: 'reggaeton', reparto: 'reparto', rueda: 'rueda', timba: 'timba', dembow: 'dembow'},
+  extra: []
+};
