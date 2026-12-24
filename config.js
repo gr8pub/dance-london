@@ -15,5 +15,7 @@ window.SITE = {
     merengue: 'Merengue', reggaeton: 'Reggaeton', reparto: 'Reparto', kizomba: 'Kizomba', zouk: 'Zouk'
   },
   keywords: {salsa: 'salsa', cuban: 'cuban', bachata: 'bachata', kizomba: 'kizomba', zouk: 'zouk', merengue: 'merengue', reggaeton: 'reggaeton', reparto: 'reparto', rueda: 'rueda', timba: 'timba', dembow: 'dembow'},
+  placeLabel: '',
+  kinds: {series: 'Weekly series', oneoff: 'One-off', festival: 'Festival', course: 'Course'},
   extra: []
 };

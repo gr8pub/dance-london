@@ -28,7 +28,8 @@
   "checks": [
    "Price and booking link not on the poster"
   ],
-  "source": "WhatsApp poster"
+  "source": "WhatsApp poster",
+  "kind": "series"
  },
  {
   "id": "elb-canary",
@@ -51,7 +52,8 @@
   "checks": [
    "Time and venue not on the poster"
   ],
-  "source": "WhatsApp poster"
+  "source": "WhatsApp poster",
+  "kind": "oneoff"
  },
  {
   "id": "elb-blackheath",
@@ -74,7 +76,8 @@
   "checks": [
    "Time and venue not on the poster"
   ],
-  "source": "WhatsApp poster"
+  "source": "WhatsApp poster",
+  "kind": "oneoff"
  },
  {
   "id": "abcd-2027",
@@ -105,7 +108,8 @@
    "Venue not on the poster",
    "Discount end date not shown"
   ],
-  "source": "WhatsApp poster"
+  "source": "WhatsApp poster",
+  "kind": "festival"
  },
  {
   "id": "bachata-flow-mon",
@@ -136,7 +140,8 @@
    "Seen on a poster for 21 Dec 2026; confirm it runs over the holidays",
    "Booking by QR code only"
   ],
-  "source": "WhatsApp poster"
+  "source": "WhatsApp poster",
+  "kind": "series"
  },
  {
   "id": "dt-level0",
@@ -161,7 +166,8 @@
   "checks": [
    "Another poster shows Tuesday classes 6:30 to 9:30pm"
   ],
-  "source": "WhatsApp poster"
+  "source": "WhatsApp poster",
+  "kind": "series"
  },
  {
   "id": "dt-level1",
@@ -184,7 +190,8 @@
   "discounts": [],
   "link": "",
   "checks": [],
-  "source": "WhatsApp poster"
+  "source": "WhatsApp poster",
+  "kind": "series"
  },
  {
   "id": "ritmo-tropical-thu",
@@ -209,7 +216,8 @@
   "checks": [
    "Poster says 73 Albert Embankment; a ticket listing says 72 Albert Embankment SE1 7TP"
   ],
-  "source": "WhatsApp poster"
+  "source": "WhatsApp poster",
+  "kind": "series"
  },
  {
   "id": "cuban-nights",
@@ -236,7 +244,8 @@
   "checks": [
    "Weekly pattern inferred from two Thursdays (17 and 24 Dec); confirm with organiser"
   ],
-  "source": "WhatsApp poster"
+  "source": "WhatsApp poster",
+  "kind": "series"
  },
  {
   "id": "h5-nye",
@@ -265,7 +274,8 @@
   "checks": [
    "Start time unreadable in the video"
   ],
-  "source": "WhatsApp video"
+  "source": "WhatsApp video",
+  "kind": "oneoff"
  },
  {
   "id": "timba-casino",
@@ -289,7 +299,8 @@
   "checks": [
    "Only the date and website were in the video"
   ],
-  "source": "WhatsApp video"
+  "source": "WhatsApp video",
+  "kind": "oneoff"
  },
  {
   "id": "incognito-course",
@@ -312,6 +323,7 @@
   "checks": [
    "Time, venue and price not on the poster"
   ],
-  "source": "WhatsApp poster"
+  "source": "WhatsApp poster",
+  "kind": "course"
  }
 ]

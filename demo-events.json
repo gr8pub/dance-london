@@ -1,0 +1,81 @@
+[
+ {
+  "id": "sample-bachata-sun",
+  "title": "Sample Sunday Bachata Social",
+  "organiser": "Sample Bachata Crew",
+  "kind": "series",
+  "styles": [
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 0
+  },
+  "start": "19:00",
+  "end": "23:00",
+  "detail": "Class 7 to 8pm, social until 11pm.",
+  "venue": "Sample hall A",
+  "address": "Whitechapel",
+  "postcode": "",
+  "city": "London",
+  "price": "£10",
+  "discounts": [
+   {
+    "text": "£8 before 7:30pm",
+    "until": ""
+   }
+  ],
+  "link": "",
+  "owner": {
+   "name": "Sample Bachata Crew",
+   "verified": true,
+   "colour": "c3"
+  },
+  "changes": [
+   {
+    "date": "2027-01-03",
+    "venue": "Sample hall B",
+    "address": "Aldgate",
+    "note": "Hall A is booked this week."
+   },
+   {
+    "date": "2027-01-10",
+    "collab": [
+     "Sample Salsa School"
+    ],
+    "note": "Joint social, two rooms."
+   },
+   {
+    "date": "2027-01-17",
+    "cancelled": true,
+    "note": "Teachers away"
+   }
+  ],
+  "checks": [],
+  "source": "Sample data"
+ },
+ {
+  "id": "sample-kiz-workshop",
+  "title": "Sample Kizomba Workshop",
+  "organiser": "Sample Kizomba Club",
+  "kind": "oneoff",
+  "styles": [
+   "kizomba"
+  ],
+  "date": "2027-01-09",
+  "start": "14:00",
+  "end": "17:00",
+  "detail": "Three hours, all levels.",
+  "venue": "Sample studio",
+  "address": "Camden",
+  "postcode": "",
+  "city": "London",
+  "price": "£25",
+  "discounts": [],
+  "link": "",
+  "collab": [
+   "Sample Zouk Collective"
+  ],
+  "checks": [],
+  "source": "Sample data"
+ }
+]
