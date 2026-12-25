@@ -357,7 +357,9 @@
    "Organiser's page says closed on 23 and 30 December, reopening Wednesday 6 January 2027 (read 25 Dec 2026)"
   ],
   "source": "Organiser's website, read 25 Dec 2026",
-  "kind": "series"
+  "kind": "series",
+  "checked": "2026-12-25",
+  "checked_by": "team"
  },
  {
   "id": "bachata-tuesdays-ritmo",
@@ -387,7 +389,9 @@
    "Holiday period: check before going"
   ],
   "source": "Organiser's Eventbrite page, read 25 Dec 2026",
-  "kind": "series"
+  "kind": "series",
+  "checked": "2026-12-25",
+  "checked_by": "team"
  },
  {
   "id": "ritmo-sbk-wednesdays",
@@ -417,7 +421,9 @@
    "Holiday period: check before going"
   ],
   "source": "Organiser's ticket page, read 25 Dec 2026",
-  "kind": "series"
+  "kind": "series",
+  "checked": "2026-12-25",
+  "checked_by": "team"
  },
  {
   "id": "ritmo-islands-thursdays",
@@ -446,7 +452,9 @@
    "An earlier poster showed a Dominican bachata Thursday at the same studio from 7pm (Tropical Thursdays): they may be the same night"
   ],
   "source": "Organiser's ticket page (copy dated 24 Dec 2026)",
-  "kind": "series"
+  "kind": "series",
+  "checked": "2026-12-24",
+  "checked_by": "team"
  },
  {
   "id": "latin-collective-todo-latino-tue",
@@ -539,6 +547,8 @@
    "Venue address is from a directory listing (Salsavida), not the organiser's schedule page: check before going"
   ],
   "source": "Organiser's schedule page, read 25 Dec 2026",
-  "kind": "series"
+  "kind": "series",
+  "checked": "2026-12-25",
+  "checked_by": "team"
  }
 ]
