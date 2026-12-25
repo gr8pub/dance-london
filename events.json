@@ -325,5 +325,67 @@
   ],
   "source": "WhatsApp poster",
   "kind": "course"
+ },
+ {
+  "id": "incognito-hammersmith-wed",
+  "title": "Hammersmith Salsa & Bachata Club (Wednesdays)",
+  "organiser": "Incognito Dance",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 3,
+   "from": "2027-01-06"
+  },
+  "start": "19:00",
+  "end": "23:00",
+  "detail": "Bachata classes 7:30 to 8:30pm and salsa classes 8:40 to 9:40pm, 6 levels each, then social dancing until 11pm. No booking needed.",
+  "venue": "Hammersmith Salsa & Bachata Club",
+  "address": "11 Rutland Grove, Hammersmith",
+  "postcode": "W6 9DH",
+  "city": "London",
+  "price": "£16 both classes and club entry, £10 club entry only",
+  "discounts": [
+   {
+    "text": "Class bundles: 3 for £45, 6 for £84, 9 for £117, usable at any Incognito venue within 12 months"
+   }
+  ],
+  "link": "http://www.incognitodance.com/hammersmith-salsa-club-west-london/",
+  "checks": [
+   "Organiser's page says closed on 23 and 30 December, reopening Wednesday 6 January 2027 (read 25 Dec 2026)"
+  ],
+  "source": "Organiser's website, read 25 Dec 2026",
+  "kind": "series"
+ },
+ {
+  "id": "bachata-tuesdays-ritmo",
+  "title": "Bachata Tuesdays at Ritmo Latino",
+  "organiser": "Bachata Tuesdays",
+  "styles": [
+   "bachata",
+   "bachata-sensual",
+   "bachata-dominican"
+  ],
+  "rule": {
+   "weekly": 2
+  },
+  "start": "19:00",
+  "end": "23:00",
+  "detail": "Free beginners' footwork class 7 to 7:45pm, then bachata moderna, fusion and sensual classes in four levels 7:45 to 8:45pm, Dominican bachata 8:45 to 9:45pm, then a social party. 18+.",
+  "venue": "Ritmo Latino Dance Studio and Events Venue",
+  "address": "72 Albert Embankment, Vauxhall",
+  "postcode": "SE1 7TP",
+  "city": "London",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.eventbrite.co.uk/e/1647514152179",
+  "checks": [
+   "Ticket prices not shown on the organiser's Eventbrite page",
+   "The Eventbrite listing runs to 29 December 2026: check the organiser has added 2027 dates",
+   "Holiday period: check before going"
+  ],
+  "source": "Organiser's Eventbrite page, read 25 Dec 2026",
+  "kind": "series"
  }
 ]
