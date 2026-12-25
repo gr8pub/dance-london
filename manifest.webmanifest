@@ -1,0 +1,27 @@
+{
+  "name": "Forefoot Dance",
+  "short_name": "Forefoot Dance",
+  "description": "Free calendar and map of dance classes and socials near you.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdf6ee",
+  "theme_color": "#d9482b",
+  "icons": [
+    {
+      "src": "logos/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logos/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "logos/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
