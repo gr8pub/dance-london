@@ -387,5 +387,156 @@
   ],
   "source": "Organiser's Eventbrite page, read 25 Dec 2026",
   "kind": "series"
+ },
+ {
+  "id": "ritmo-sbk-wednesdays",
+  "title": "SBK Wednesdays at Ritmo Latino",
+  "organiser": "Ritmo Latino Dance Studio & Events",
+  "styles": [
+   "salsa",
+   "bachata",
+   "zouk"
+  ],
+  "rule": {
+   "weekly": 3
+  },
+  "start": "18:00",
+  "end": "",
+  "detail": "Beginners salsa 6pm, salsa levels 1 to 3 at 7pm, bachata moderna and fusion 8pm, Brazilian zouk 9pm, then the social from 10pm. No partner needed.",
+  "venue": "Ritmo Latino Dance Studio & Events Space (next to Metropolis Vauxhall)",
+  "address": "72 Albert Embankment, Vauxhall",
+  "postcode": "SE1 7TP",
+  "city": "London",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.tickettailor.com/events/ritmolatinodance/2341546",
+  "checks": [
+   "Prices and finish time are not on the organiser's ticket page",
+   "The page's title mentions Dominican bachata but its timetable lists bachata moderna and fusion",
+   "Holiday period: check before going"
+  ],
+  "source": "Organiser's ticket page, read 25 Dec 2026",
+  "kind": "series"
+ },
+ {
+  "id": "ritmo-islands-thursdays",
+  "title": "The Islands Thursdays at Ritmo Latino",
+  "organiser": "Ritmo Latino Dance Studio & Events",
+  "styles": [
+   "bachata-dominican",
+   "cuban"
+  ],
+  "rule": {
+   "weekly": 4
+  },
+  "start": "18:00",
+  "end": "23:00",
+  "detail": "Dominican bachata levels 1 and 2 at 6pm and levels 2 and 3 at 7pm, Cuban salsa at 8pm and 9pm, then a free Dominican and Cuban social practice until 11pm. All levels, no partner needed.",
+  "venue": "Ritmo Latino Dance Studio & Events Space (next to Metropolis Vauxhall)",
+  "address": "72 Albert Embankment, Vauxhall",
+  "postcode": "SE1 7TP",
+  "city": "London",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.tickettailor.com/events/ritmolatinodance/2370442",
+  "checks": [
+   "Prices are not on the organiser's ticket page",
+   "Holiday period: check before going"
+  ],
+  "source": "Organiser's ticket page (copy dated 24 Dec 2026)",
+  "kind": "series"
+ },
+ {
+  "id": "latin-collective-todo-latino-tue",
+  "title": "Todo Latino Tuesdays (The Latin Collective)",
+  "organiser": "The Latin Collective",
+  "styles": [
+   "salsa-on1",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 2
+  },
+  "start": "19:00",
+  "end": "02:00",
+  "detail": "Free salsa and bachata intro 7 to 7:30pm, then levelled classes in cross-body salsa On1 and bachata until 9:30pm, then the club night until 2am. No partner needed.",
+  "venue": "Sway Bar",
+  "address": "61-65 Great Queen Street, Holborn",
+  "postcode": "WC2B 5BZ",
+  "city": "London",
+  "price": "£8",
+  "discounts": [],
+  "link": "https://ma.to/venue/thelatincollective",
+  "checks": [
+   "Read from the organiser's Mato pages (copies dated 3 Nov and 2 Dec 2026); no dates were listed after mid-December, so check the holiday schedule"
+  ],
+  "source": "Organiser's Mato pages",
+  "kind": "series"
+ },
+ {
+  "id": "latin-collective-fuego-sun",
+  "title": "Fuego Sundays (The Latin Collective)",
+  "organiser": "The Latin Collective",
+  "styles": [
+   "salsa-on1",
+   "bachata",
+   "cuban"
+  ],
+  "rule": {
+   "weekly": 0
+  },
+  "start": "17:00",
+  "end": "",
+  "detail": "A free salsa and bachata intro class, then classes in cross-body salsa On1, bachata and Cuban salsa, then the party.",
+  "venue": "Sway Bar",
+  "address": "61-65 Great Queen Street, Holborn",
+  "postcode": "WC2B 5BZ",
+  "city": "London",
+  "price": "Class and club tickets from £8",
+  "discounts": [
+   {
+    "text": "Party entry free if booked in advance before 8:30pm"
+   }
+  ],
+  "link": "https://ma.to/venue/thelatincollective",
+  "checks": [
+   "Read from the organiser's Mato page (copy dated 2 Dec 2026); no dates were listed after mid-December, so check the holiday schedule",
+   "The organiser's page names Sway Bar, Holborn; the street address is from their Todo Latino page"
+  ],
+  "source": "Organiser's Mato page",
+  "kind": "series"
+ },
+ {
+  "id": "soy-salsa-on2",
+  "title": "Soy Salsa On2 courses and drop-ins",
+  "organiser": "Soy Salsa",
+  "styles": [
+   "salsa-on2"
+  ],
+  "rule": {
+   "weekly": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "from": "2027-01-11"
+  },
+  "start": "18:00",
+  "end": "22:00",
+  "detail": "New York style salsa On2 from beginner to advanced. Monday to Thursday, 6 to 10pm. Most courses are already running and closed to new joiners; drop-in classes (styling, Intermediate 3 for leaders, Advanced) are £20 each, from 12 to 14 January.",
+  "venue": "GymNation London Bridge",
+  "address": "26 Druid Street, Bermondsey",
+  "postcode": "SE1 2EY",
+  "city": "London",
+  "price": "Drop-in classes £20",
+  "discounts": [],
+  "link": "https://www.soysalsa.co.uk/schedule",
+  "checks": [
+   "Organiser's schedule says they are on a Christmas break and courses carry on from 11 January (year not stated; taken as 2027)",
+   "Venue address is from a directory listing (Salsavida), not the organiser's schedule page: check before going"
+  ],
+  "source": "Organiser's schedule page, read 25 Dec 2026",
+  "kind": "series"
  }
 ]
