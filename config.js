@@ -15,11 +15,11 @@ window.SITE = {
   pin: '#d9482b',
   styleWord: 'Styles',
   styles: {
-    salsa: 'Salsa', cuban: 'Cuban salsa', son: 'Son', timba: 'Timba', rueda: 'Rueda',
+    salsa: 'Salsa', 'salsa-on1': 'Salsa On1 (cross-body)', 'salsa-on2': 'Salsa On2 (New York)', cuban: 'Cuban salsa', son: 'Son', timba: 'Timba', rueda: 'Rueda',
     bachata: 'Bachata', 'bachata-dominican': 'Dominican bachata', 'bachata-sensual': 'Sensual bachata',
     merengue: 'Merengue', reggaeton: 'Reggaeton', reparto: 'Reparto', kizomba: 'Kizomba', zouk: 'Zouk'
   },
-  keywords: {salsa: 'salsa', cuban: 'cuban', bachata: 'bachata', kizomba: 'kizomba', zouk: 'zouk', merengue: 'merengue', reggaeton: 'reggaeton', reparto: 'reparto', rueda: 'rueda', timba: 'timba', dembow: 'dembow'},
+  keywords: {salsa: 'salsa', cuban: 'cuban', bachata: 'bachata', kizomba: 'kizomba', zouk: 'zouk', merengue: 'merengue', reggaeton: 'reggaeton', reparto: 'reparto', rueda: 'rueda', timba: 'timba', dembow: 'dembow', casino: 'cuban', on1: 'salsa-on1', 'on 1': 'salsa-on1', 'cross body': 'salsa-on1', 'cross-body': 'salsa-on1', crossbody: 'salsa-on1', xbody: 'salsa-on1', 'la style': 'salsa-on1', on2: 'salsa-on2', 'on 2': 'salsa-on2', 'new york': 'salsa-on2', 'ny style': 'salsa-on2', mambo: 'salsa-on2'},
   placeLabel: '',
   kinds: {series: 'Weekly series', oneoff: 'One-off', festival: 'Festival', course: 'Course'},
   extra: []
