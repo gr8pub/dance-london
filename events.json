@@ -214,7 +214,8 @@
   "discounts": [],
   "link": "",
   "checks": [
-   "Poster says 73 Albert Embankment; a ticket listing says 72 Albert Embankment SE1 7TP"
+   "Poster says 73 Albert Embankment; a ticket listing says 72 Albert Embankment SE1 7TP",
+   "Ritmo Latino's ticket page (24 Dec 2026) now lists a different Thursday timetable, The Islands Thursdays, 6 to 11pm: this poster may be out of date"
   ],
   "source": "WhatsApp poster",
   "kind": "series"
@@ -391,7 +392,7 @@
  {
   "id": "ritmo-sbk-wednesdays",
   "title": "SBK Wednesdays at Ritmo Latino",
-  "organiser": "Ritmo Latino Dance Studio & Events",
+  "organiser": "Ritmo Latino Dance Studio",
   "styles": [
    "salsa",
    "bachata",
@@ -421,7 +422,7 @@
  {
   "id": "ritmo-islands-thursdays",
   "title": "The Islands Thursdays at Ritmo Latino",
-  "organiser": "Ritmo Latino Dance Studio & Events",
+  "organiser": "Ritmo Latino Dance Studio",
   "styles": [
    "bachata-dominican",
    "cuban"
@@ -441,7 +442,8 @@
   "link": "https://www.tickettailor.com/events/ritmolatinodance/2370442",
   "checks": [
    "Prices are not on the organiser's ticket page",
-   "Holiday period: check before going"
+   "Holiday period: check before going",
+   "An earlier poster showed a Dominican bachata Thursday at the same studio from 7pm (Tropical Thursdays): they may be the same night"
   ],
   "source": "Organiser's ticket page (copy dated 24 Dec 2026)",
   "kind": "series"

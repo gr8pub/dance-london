@@ -1,0 +1,24 @@
+# Forefoot Dance
+
+> Free, independent calendar and map of London classes and socials, gathered from organisers' own public pages. No account needed, no tracking.
+
+Every listing says where its details came from and when they were checked. Always check with the organiser before you go.
+
+## Clubs and organisers
+- [Bachata Tuesdays](https://dance.forefoot.org/clubs/bachata-tuesdays/): 1 regular session, Vauxhall
+- [Dominican Touch Academy](https://dance.forefoot.org/clubs/dominican-touch-academy/): 2 regular sessions, Camden Town, Shoreditch
+- [East London Bachata](https://dance.forefoot.org/clubs/east-london-bachata/): 2 regular sessions, Blackheath, Canary Wharf
+- [Fadi K](https://dance.forefoot.org/clubs/fadi-k/): 1 regular session
+- [High Five Salsa](https://dance.forefoot.org/clubs/high-five-salsa/): 1 regular session, Redhill
+- [Incognito Dance](https://dance.forefoot.org/clubs/incognito-dance/): 2 regular sessions, Hammersmith
+- [London Loves Bachata and Bachata Musketeers](https://dance.forefoot.org/clubs/london-loves-bachata-and-bachata-musketeers/): 1 regular session, 10 Beak St
+- [Ritmo Latino Dance Studio](https://dance.forefoot.org/clubs/ritmo-latino-dance-studio/): 3 regular sessions, Albert Embankment, Vauxhall
+- [Rumba Latina UK](https://dance.forefoot.org/clubs/rumba-latina-uk/): 1 regular session, 12-18 Ragstone Street
+- [Soy Salsa](https://dance.forefoot.org/clubs/soy-salsa/): 1 regular session, Bermondsey
+- [The Cuban School of Arts](https://dance.forefoot.org/clubs/the-cuban-school-of-arts/): 1 regular session, Finsbury Park
+- [The Latin Collective](https://dance.forefoot.org/clubs/the-latin-collective/): 2 regular sessions, Holborn
+- [Timba y Casino](https://dance.forefoot.org/clubs/timba-y-casino/): 1 regular session
+
+## Data
+- [All listings as JSON](https://dance.forefoot.org/events.json)
+- [About, privacy and terms](https://dance.forefoot.org/about.html)
