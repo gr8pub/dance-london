@@ -550,5 +550,60 @@
   "kind": "series",
   "checked": "2026-12-25",
   "checked_by": "team"
+ },
+ {
+  "id": "sambroso-cuban-sundays-elys-yard",
+  "title": "Cuban Sundays at Ely's Yard",
+  "organiser": "Sambroso Sambroso",
+  "styles": [
+   "cuban"
+  ],
+  "start": "16:00",
+  "end": "23:00",
+  "detail": "Cuban salsa Sunday with dance lessons first, then a DJ social.",
+  "venue": "Ely's Yard Social",
+  "address": "91 Brick Lane, East London",
+  "postcode": "E1 6QR",
+  "city": "London",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.sambroso-sambroso.com/events",
+  "checks": [
+   "holiday period: check before going",
+   "organiser page listed dates only up to 13 Dec 2026",
+   "price not on the organiser page"
+  ],
+  "source": "Read https://www.sambroso-sambroso.com/events on 26 Dec 2026 (grade B)",
+  "rule": {
+   "weekly": 0
+  },
+  "kind": "series"
+ },
+ {
+  "id": "salsateca-cuban-thursdays-moorgate",
+  "title": "Cuban Salsa Thursdays, Moorgate",
+  "organiser": "Salsateca Dance School",
+  "styles": [
+   "cuban"
+  ],
+  "start": "19:00",
+  "end": "23:00",
+  "detail": "Cuban salsa classes from 7pm, then a free social from 9pm to 11pm.",
+  "venue": "St Mary Moorfields Hall",
+  "address": "4-5 Eldon Street, Moorgate",
+  "postcode": "EC2M 7LS",
+  "city": "London",
+  "price": "Classes with social GBP 17 (2 hours) or GBP 15 (1 hour); social from 21:00 free",
+  "discounts": [],
+  "link": "https://www.salsateca.co.uk/cuban-salsa-thursdays-moorgate-liverpoolstreet",
+  "checks": [
+   "holiday period: check before going",
+   "early January 2027 dates not shown on this page"
+  ],
+  "source": "Read https://www.salsateca.co.uk/cuban-salsa-thursdays-moorgate-liverpoolstreet on 26 Dec 2026 (grade B)",
+  "rule": {
+   "weekly": 4
+  },
+  "kind": "series"
  }
 ]
