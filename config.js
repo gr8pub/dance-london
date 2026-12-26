@@ -15,7 +15,7 @@ window.SITE = {
   pin: '#d9482b',
   styleWord: 'Styles',
   styles: {
-    salsa: 'Salsa', 'salsa-on1': 'Salsa On1 (cross-body)', 'salsa-on2': 'Salsa On2 (New York)', cuban: 'Cuban salsa', son: 'Son', timba: 'Timba', rueda: 'Rueda',
+    salsa: 'Salsa', 'salsa-on1': 'Salsa On1 (cross-body)', 'salsa-on2': 'Salsa On2 (New York)', newcomers: 'Beginner-friendly (organiser says so)', cuban: 'Cuban salsa', son: 'Son', timba: 'Timba', rueda: 'Rueda',
     bachata: 'Bachata', 'bachata-dominican': 'Dominican bachata', 'bachata-sensual': 'Sensual bachata',
     merengue: 'Merengue', reggaeton: 'Reggaeton', reparto: 'Reparto', kizomba: 'Kizomba', zouk: 'Zouk'
   },
