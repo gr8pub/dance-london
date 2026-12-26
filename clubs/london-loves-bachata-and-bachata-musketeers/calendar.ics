@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:London Loves Bachata and Bachata Musketeers (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bachata-flow-mon@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261228T190000
+DTEND;TZID=Europe/London:20261228T230000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Bachata Flow Mondays
+DESCRIPTION:Class 7 to 8pm\, party 8 to 11pm.\nOrganiser: London Loves Bac
+ hata and Bachata Musketeers\nCheck with the organiser before you go: deta
+ ils change. Book only through the organiser's own page.\nTo check: Seen o
+ n a poster for 21 Dec 2026\; confirm it runs over the holidays\; Booking 
+ by QR code only\nListed on Forefoot Dance: https://dance.forefoot.org/#ev
+ -bachata-flow-mon
+LOCATION:Be At One Regent Street\, 10 Beak St\, W1F 9RA\, London
+END:VEVENT
+END:VCALENDAR

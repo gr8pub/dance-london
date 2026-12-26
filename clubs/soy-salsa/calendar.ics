@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Soy Salsa (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:soy-salsa-on2@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20270111T180000
+DTEND;TZID=Europe/London:20270111T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH
+SUMMARY:Soy Salsa On2 courses and drop-ins
+DESCRIPTION:New York style salsa On2 from beginner to advanced. Monday to 
+ Thursday\, 6 to 10pm. Most courses are already running and closed to new 
+ joiners\; drop-in classes (styling\, Intermediate 3 for leaders\, Advance
+ d) are £20 each\, from 12 to 14 January.\nOrganiser: Soy Salsa\nCheck wi
+ th the organiser before you go: details change. Book only through the org
+ aniser's own page.\nTo check: Organiser's schedule says they are on a Chr
+ istmas break and courses carry on from 11 January (year not stated\; take
+ n as 2027)\; Venue address is from a directory listing (Salsavida)\, not 
+ the organiser's schedule page: check before going\nListed on Forefoot Dan
+ ce: https://dance.forefoot.org/#ev-soy-salsa-on2
+LOCATION:GymNation London Bridge\, 26 Druid Street\, Bermondsey\, SE1 2EY\
+ , London
+URL:https://www.soysalsa.co.uk/schedule
+END:VEVENT
+END:VCALENDAR

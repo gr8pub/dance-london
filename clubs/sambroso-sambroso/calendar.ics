@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sambroso Sambroso (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sambroso-cuban-sundays-elys-yard@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20270103T160000
+DTEND;TZID=Europe/London:20270103T230000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Cuban Sundays at Ely's Yard
+DESCRIPTION:Cuban salsa Sunday with dance lessons first\, then a DJ social
+ .\nOrganiser: Sambroso Sambroso\nCheck with the organiser before you go: 
+ details change. Book only through the organiser's own page.\nTo check: or
+ ganiser page listed dates only up to 13 Dec 2026\; price not on the organ
+ iser page\; Shown from 3 January 2027 only: the organiser's own page list
+ ed no Sunday after 13 Dec 2026\, and January dates were seen only on a li
+ sting site. Confirm with Sambroso Sambroso before going.\nListed on Foref
+ oot Dance: https://dance.forefoot.org/#ev-sambroso-cuban-sundays-elys-yar
+ d
+LOCATION:Ely's Yard Social\, 91 Brick Lane\, East London\, E1 6QR\, London
+URL:https://www.sambroso-sambroso.com/events
+END:VEVENT
+END:VCALENDAR

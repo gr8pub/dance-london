@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ritmo Latino Dance Studio (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ritmo-tropical-thu@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261231T190000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Tropical Thursdays: Dominican bachata deep dive
+DESCRIPTION:Part 1 at 7pm\, part 2 at 8pm\, social from 9pm.\nOrganiser: R
+ itmo Latino Dance Studio\nCheck with the organiser before you go: details
+  change. Book only through the organiser's own page.\nTo check: Poster sa
+ ys 73 Albert Embankment\; a ticket listing says 72 Albert Embankment SE1 
+ 7TP\; Ritmo Latino's ticket page (24 Dec 2026) now lists a different Thur
+ sday timetable\, The Islands Thursdays\, 6 to 11pm: this poster may be ou
+ t of date\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-ritmo
+ -tropical-thu
+LOCATION:Ritmo Latino\, Albert Embankment\, SE1 7TP\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:ritmo-sbk-wednesdays@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261230T180000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:SBK Wednesdays at Ritmo Latino
+DESCRIPTION:Beginners salsa 6pm\, salsa levels 1 to 3 at 7pm\, bachata mod
+ erna and fusion 8pm\, Brazilian zouk 9pm\, then the social from 10pm. No 
+ partner needed.\nOrganiser: Ritmo Latino Dance Studio\nCheck with the org
+ aniser before you go: details change. Book only through the organiser's o
+ wn page.\nTo check: Prices and finish time are not on the organiser's tic
+ ket page\; The page's title mentions Dominican bachata but its timetable 
+ lists bachata moderna and fusion\; Holiday period: check before going\nLi
+ sted on Forefoot Dance: https://dance.forefoot.org/#ev-ritmo-sbk-wednesda
+ ys
+LOCATION:Ritmo Latino Dance Studio & Events Space (next to Metropolis Vaux
+ hall)\, 72 Albert Embankment\, Vauxhall\, SE1 7TP\, London
+URL:https://www.tickettailor.com/events/ritmolatinodance/2341546
+END:VEVENT
+BEGIN:VEVENT
+UID:ritmo-islands-thursdays@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261231T180000
+DTEND;TZID=Europe/London:20261231T230000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:The Islands Thursdays at Ritmo Latino
+DESCRIPTION:Dominican bachata levels 1 and 2 at 6pm and levels 2 and 3 at 
+ 7pm\, Cuban salsa at 8pm and 9pm\, then a free Dominican and Cuban social
+  practice until 11pm. All levels\, no partner needed.\nOrganiser: Ritmo L
+ atino Dance Studio\nCheck with the organiser before you go: details chang
+ e. Book only through the organiser's own page.\nTo check: Prices are not 
+ on the organiser's ticket page\; Holiday period: check before going\; An 
+ earlier poster showed a Dominican bachata Thursday at the same studio fro
+ m 7pm (Tropical Thursdays): they may be the same night\nListed on Forefoo
+ t Dance: https://dance.forefoot.org/#ev-ritmo-islands-thursdays
+LOCATION:Ritmo Latino Dance Studio & Events Space (next to Metropolis Vaux
+ hall)\, 72 Albert Embankment\, Vauxhall\, SE1 7TP\, London
+URL:https://www.tickettailor.com/events/ritmolatinodance/2370442
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,371 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Forefoot Dance
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:rumba-latina-thu@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20270204T190000
+DTEND;TZID=Europe/London:20270204T230000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Rumba Latina UK Thursdays
+DESCRIPTION:Opening night 4 Feb 2027. Beginners' class 7:00 to 7:45pm\, so
+ cial dancing 7:45 to 11pm.\nOrganiser: Rumba Latina UK\nCheck with the or
+ ganiser before you go: details change. Book only through the organiser's 
+ own page.\nTo check: Price and booking link not on the poster\nListed on 
+ Forefoot Dance: https://dance.forefoot.org/#ev-rumba-latina-thu
+LOCATION:Elephant Exchange\, 12-18 Ragstone Street\, SE1 6GB\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:elb-canary@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:East London Bachata classes resume\, Canary Wharf
+DESCRIPTION:Classes back after the Christmas break.\nOrganiser: East Londo
+ n Bachata\nCheck with the organiser before you go: details change. Book o
+ nly through the organiser's own page.\nTo check: Time and venue not on th
+ e poster\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-elb-ca
+ nary
+LOCATION:Canary Wharf\, London
+URL:https://beacons.ai/eastlondonbachata
+END:VEVENT
+BEGIN:VEVENT
+UID:elb-blackheath@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:East London Bachata classes resume\, Blackheath
+DESCRIPTION:Classes back after the Christmas break.\nOrganiser: East Londo
+ n Bachata\nCheck with the organiser before you go: details change. Book o
+ nly through the organiser's own page.\nTo check: Time and venue not on th
+ e poster\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-elb-bl
+ ackheath
+LOCATION:Blackheath\, London
+URL:https://beacons.ai/eastlondonbachata
+END:VEVENT
+BEGIN:VEVENT
+UID:abcd-2027@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:ABCD Festival (Any Body Can Dance)
+DESCRIPTION:Festival\, 11 to 14 February 2027.\nOrganiser: Fadi K\nCheck w
+ ith the organiser before you go: details change. Book only through the or
+ ganiser's own page.\nTo check: Poster says 3 days but lists 11 to 14 Feb\
+ ; Venue not on the poster\; Discount end date not shown\nListed on Forefo
+ ot Dance: https://dance.forefoot.org/#ev-abcd-2027
+LOCATION:London
+URL:https://www.abcdsalsa.com
+END:VEVENT
+BEGIN:VEVENT
+UID:bachata-flow-mon@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261228T190000
+DTEND;TZID=Europe/London:20261228T230000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Bachata Flow Mondays
+DESCRIPTION:Class 7 to 8pm\, party 8 to 11pm.\nOrganiser: London Loves Bac
+ hata and Bachata Musketeers\nCheck with the organiser before you go: deta
+ ils change. Book only through the organiser's own page.\nTo check: Seen o
+ n a poster for 21 Dec 2026\; confirm it runs over the holidays\; Booking 
+ by QR code only\nListed on Forefoot Dance: https://dance.forefoot.org/#ev
+ -bachata-flow-mon
+LOCATION:Be At One Regent Street\, 10 Beak St\, W1F 9RA\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:dt-level0@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261229T190000
+DTEND;TZID=Europe/London:20261229T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Dominican Touch Academy\, Level 0 (complete beginners)
+DESCRIPTION:Monthly membership.\nOrganiser: Dominican Touch Academy\nCheck
+  with the organiser before you go: details change. Book only through the 
+ organiser's own page.\nTo check: Another poster shows Tuesday classes 6:3
+ 0 to 9:30pm\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-dt-
+ level0
+LOCATION:Art House Studios\, Camden Town\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:dt-level1@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261226T150000
+DTEND;TZID=Europe/London:20261226T180000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Dominican Touch Academy\, Level 1 (foundations)
+DESCRIPTION:Monthly membership. Level 2 (12 to 3pm) is by invitation.\nOrg
+ aniser: Dominican Touch Academy\nCheck with the organiser before you go: 
+ details change. Book only through the organiser's own page.\nListed on Fo
+ refoot Dance: https://dance.forefoot.org/#ev-dt-level1
+LOCATION:Step Studios\, Shoreditch\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:ritmo-tropical-thu@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261231T190000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Tropical Thursdays: Dominican bachata deep dive
+DESCRIPTION:Part 1 at 7pm\, part 2 at 8pm\, social from 9pm.\nOrganiser: R
+ itmo Latino Dance Studio\nCheck with the organiser before you go: details
+  change. Book only through the organiser's own page.\nTo check: Poster sa
+ ys 73 Albert Embankment\; a ticket listing says 72 Albert Embankment SE1 
+ 7TP\; Ritmo Latino's ticket page (24 Dec 2026) now lists a different Thur
+ sday timetable\, The Islands Thursdays\, 6 to 11pm: this poster may be ou
+ t of date\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-ritmo
+ -tropical-thu
+LOCATION:Ritmo Latino\, Albert Embankment\, SE1 7TP\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:cuban-nights@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261231T193000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Cuban Nights
+DESCRIPTION:Doors 7:30pm\, classes 8 to 10pm\, social 10pm till late. Begi
+ nners welcome.\nOrganiser: The Cuban School of Arts\nCheck with the organ
+ iser before you go: details change. Book only through the organiser's own
+  page.\nTo check: Weekly pattern inferred from two Thursdays (17 and 24 D
+ ec)\; confirm with organiser\nListed on Forefoot Dance: https://dance.for
+ efoot.org/#ev-cuban-nights
+LOCATION:Orleans Club\, Finsbury Park\, London
+URL:https://www.cubanschool.co.uk
+END:VEVENT
+BEGIN:VEVENT
+UID:h5-nye@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:High Five Salsa NYE Cuban Party (grape challenge)
+DESCRIPTION:New Year's Eve party.\nOrganiser: High Five Salsa\nCheck with 
+ the organiser before you go: details change. Book only through the organi
+ ser's own page.\nTo check: Start time unreadable in the video\nListed on 
+ Forefoot Dance: https://dance.forefoot.org/#ev-h5-nye
+LOCATION:Redhill\, Redhill
+URL:https://www.highfivesalsa.co.uk
+END:VEVENT
+BEGIN:VEVENT
+UID:timba-casino@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Timba y Casino\, first night of 2027
+DESCRIPTION:Organiser: Timba y Casino\nCheck with the organiser before you
+  go: details change. Book only through the organiser's own page.\nTo chec
+ k: Only the date and website were in the video\nListed on Forefoot Dance:
+  https://dance.forefoot.org/#ev-timba-casino
+LOCATION:London
+URL:https://timbaycasino.com
+END:VEVENT
+BEGIN:VEVENT
+UID:incognito-course@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:12-week salsa performance and technique course (Jeff and Francesca
+ )
+DESCRIPTION:Course starts 7 February 2027 and runs 12 weeks.\nOrganiser: I
+ ncognito Dance\nCheck with the organiser before you go: details change. B
+ ook only through the organiser's own page.\nTo check: Time\, venue and pr
+ ice not on the poster\nListed on Forefoot Dance: https://dance.forefoot.o
+ rg/#ev-incognito-course
+LOCATION:London
+URL:https://www.incognitodance.com
+END:VEVENT
+BEGIN:VEVENT
+UID:incognito-hammersmith-wed@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20270106T190000
+DTEND;TZID=Europe/London:20270106T230000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Hammersmith Salsa & Bachata Club (Wednesdays)
+DESCRIPTION:Bachata classes 7:30 to 8:30pm and salsa classes 8:40 to 9:40p
+ m\, 6 levels each\, then social dancing until 11pm. No booking needed.\nO
+ rganiser: Incognito Dance\nCheck with the organiser before you go: detail
+ s change. Book only through the organiser's own page.\nTo check: Organise
+ r's page says closed on 23 and 30 December\, reopening Wednesday 6 Januar
+ y 2027 (read 25 Dec 2026)\nListed on Forefoot Dance: https://dance.forefo
+ ot.org/#ev-incognito-hammersmith-wed
+LOCATION:Hammersmith Salsa & Bachata Club\, 11 Rutland Grove\, Hammersmith
+ \, W6 9DH\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:bachata-tuesdays-ritmo@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261229T190000
+DTEND;TZID=Europe/London:20261229T230000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Bachata Tuesdays at Ritmo Latino
+DESCRIPTION:Free beginners' footwork class 7 to 7:45pm\, then bachata mode
+ rna\, fusion and sensual classes in four levels 7:45 to 8:45pm\, Dominica
+ n bachata 8:45 to 9:45pm\, then a social party. 18+.\nOrganiser: Bachata 
+ Tuesdays\nCheck with the organiser before you go: details change. Book on
+ ly through the organiser's own page.\nTo check: Ticket prices not shown o
+ n the organiser's Eventbrite page\; The Eventbrite listing runs to 29 Dec
+ ember 2026: check the organiser has added 2027 dates\; Holiday period: ch
+ eck before going\nListed on Forefoot Dance: https://dance.forefoot.org/#e
+ v-bachata-tuesdays-ritmo
+LOCATION:Ritmo Latino Dance Studio and Events Venue\, 72 Albert Embankment
+ \, Vauxhall\, SE1 7TP\, London
+URL:https://www.eventbrite.co.uk/e/1647514152179
+END:VEVENT
+BEGIN:VEVENT
+UID:ritmo-sbk-wednesdays@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261230T180000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:SBK Wednesdays at Ritmo Latino
+DESCRIPTION:Beginners salsa 6pm\, salsa levels 1 to 3 at 7pm\, bachata mod
+ erna and fusion 8pm\, Brazilian zouk 9pm\, then the social from 10pm. No 
+ partner needed.\nOrganiser: Ritmo Latino Dance Studio\nCheck with the org
+ aniser before you go: details change. Book only through the organiser's o
+ wn page.\nTo check: Prices and finish time are not on the organiser's tic
+ ket page\; The page's title mentions Dominican bachata but its timetable 
+ lists bachata moderna and fusion\; Holiday period: check before going\nLi
+ sted on Forefoot Dance: https://dance.forefoot.org/#ev-ritmo-sbk-wednesda
+ ys
+LOCATION:Ritmo Latino Dance Studio & Events Space (next to Metropolis Vaux
+ hall)\, 72 Albert Embankment\, Vauxhall\, SE1 7TP\, London
+URL:https://www.tickettailor.com/events/ritmolatinodance/2341546
+END:VEVENT
+BEGIN:VEVENT
+UID:ritmo-islands-thursdays@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261231T180000
+DTEND;TZID=Europe/London:20261231T230000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:The Islands Thursdays at Ritmo Latino
+DESCRIPTION:Dominican bachata levels 1 and 2 at 6pm and levels 2 and 3 at 
+ 7pm\, Cuban salsa at 8pm and 9pm\, then a free Dominican and Cuban social
+  practice until 11pm. All levels\, no partner needed.\nOrganiser: Ritmo L
+ atino Dance Studio\nCheck with the organiser before you go: details chang
+ e. Book only through the organiser's own page.\nTo check: Prices are not 
+ on the organiser's ticket page\; Holiday period: check before going\; An 
+ earlier poster showed a Dominican bachata Thursday at the same studio fro
+ m 7pm (Tropical Thursdays): they may be the same night\nListed on Forefoo
+ t Dance: https://dance.forefoot.org/#ev-ritmo-islands-thursdays
+LOCATION:Ritmo Latino Dance Studio & Events Space (next to Metropolis Vaux
+ hall)\, 72 Albert Embankment\, Vauxhall\, SE1 7TP\, London
+URL:https://www.tickettailor.com/events/ritmolatinodance/2370442
+END:VEVENT
+BEGIN:VEVENT
+UID:latin-collective-todo-latino-tue@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261229T190000
+DURATION:PT420M
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Todo Latino Tuesdays (The Latin Collective)
+DESCRIPTION:Free salsa and bachata intro 7 to 7:30pm\, then levelled class
+ es in cross-body salsa On1 and bachata until 9:30pm\, then the club night
+  until 2am. No partner needed.\nOrganiser: The Latin Collective\nCheck wi
+ th the organiser before you go: details change. Book only through the org
+ aniser's own page.\nTo check: Read from the organiser's Mato pages (copie
+ s dated 3 Nov and 2 Dec 2026)\; no dates were listed after mid-December\,
+  so check the holiday schedule\nListed on Forefoot Dance: https://dance.f
+ orefoot.org/#ev-latin-collective-todo-latino-tue
+LOCATION:Sway Bar\, 61-65 Great Queen Street\, Holborn\, WC2B 5BZ\, London
+URL:https://ma.to/venue/thelatincollective
+END:VEVENT
+BEGIN:VEVENT
+UID:latin-collective-fuego-sun@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261227T170000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Fuego Sundays (The Latin Collective)
+DESCRIPTION:A free salsa and bachata intro class\, then classes in cross-b
+ ody salsa On1\, bachata and Cuban salsa\, then the party.\nOrganiser: The
+  Latin Collective\nCheck with the organiser before you go: details change
+ . Book only through the organiser's own page.\nTo check: Read from the or
+ ganiser's Mato page (copy dated 2 Dec 2026)\; no dates were listed after 
+ mid-December\, so check the holiday schedule\; The organiser's page names
+  Sway Bar\, Holborn\; the street address is from their Todo Latino page\n
+ Listed on Forefoot Dance: https://dance.forefoot.org/#ev-latin-collective
+ -fuego-sun
+LOCATION:Sway Bar\, 61-65 Great Queen Street\, Holborn\, WC2B 5BZ\, London
+URL:https://ma.to/venue/thelatincollective
+END:VEVENT
+BEGIN:VEVENT
+UID:soy-salsa-on2@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20270111T180000
+DTEND;TZID=Europe/London:20270111T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH
+SUMMARY:Soy Salsa On2 courses and drop-ins
+DESCRIPTION:New York style salsa On2 from beginner to advanced. Monday to 
+ Thursday\, 6 to 10pm. Most courses are already running and closed to new 
+ joiners\; drop-in classes (styling\, Intermediate 3 for leaders\, Advance
+ d) are £20 each\, from 12 to 14 January.\nOrganiser: Soy Salsa\nCheck wi
+ th the organiser before you go: details change. Book only through the org
+ aniser's own page.\nTo check: Organiser's schedule says they are on a Chr
+ istmas break and courses carry on from 11 January (year not stated\; take
+ n as 2027)\; Venue address is from a directory listing (Salsavida)\, not 
+ the organiser's schedule page: check before going\nListed on Forefoot Dan
+ ce: https://dance.forefoot.org/#ev-soy-salsa-on2
+LOCATION:GymNation London Bridge\, 26 Druid Street\, Bermondsey\, SE1 2EY\
+ , London
+URL:https://www.soysalsa.co.uk/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:sambroso-cuban-sundays-elys-yard@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20270103T160000
+DTEND;TZID=Europe/London:20270103T230000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Cuban Sundays at Ely's Yard
+DESCRIPTION:Cuban salsa Sunday with dance lessons first\, then a DJ social
+ .\nOrganiser: Sambroso Sambroso\nCheck with the organiser before you go: 
+ details change. Book only through the organiser's own page.\nTo check: or
+ ganiser page listed dates only up to 13 Dec 2026\; price not on the organ
+ iser page\; Shown from 3 January 2027 only: the organiser's own page list
+ ed no Sunday after 13 Dec 2026\, and January dates were seen only on a li
+ sting site. Confirm with Sambroso Sambroso before going.\nListed on Foref
+ oot Dance: https://dance.forefoot.org/#ev-sambroso-cuban-sundays-elys-yar
+ d
+LOCATION:Ely's Yard Social\, 91 Brick Lane\, East London\, E1 6QR\, London
+URL:https://www.sambroso-sambroso.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:salsateca-cuban-thursdays-moorgate@dance.forefoot.org
+DTSTAMP:20261226T112757Z
+DTSTART;TZID=Europe/London:20261231T190000
+DTEND;TZID=Europe/London:20261231T230000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Cuban Salsa Thursdays\, Moorgate
+DESCRIPTION:Cuban salsa classes from 7pm\, then a free social from 9pm to 
+ 11pm.\nOrganiser: Salsateca Dance School\nCheck with the organiser before
+  you go: details change. Book only through the organiser's own page.\nTo 
+ check: holiday period: check before going\; early January 2027 dates not 
+ shown on this page\nListed on Forefoot Dance: https://dance.forefoot.org/
+ #ev-salsateca-cuban-thursdays-moorgate
+LOCATION:St Mary Moorfields Hall\, 4-5 Eldon Street\, Moorgate\, EC2M 7LS\
+ , London
+URL:https://www.salsateca.co.uk/cuban-salsa-thursdays-moorgate-liverpoolst
+ reet
+END:VEVENT
+END:VCALENDAR
