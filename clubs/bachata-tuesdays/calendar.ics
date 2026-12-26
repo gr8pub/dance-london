@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bachata Tuesdays (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bachata-tuesdays-ritmo@dance.forefoot.org
+DTSTAMP:20261226T112402Z
+DTSTART;TZID=Europe/London:20261229T190000
+DTEND;TZID=Europe/London:20261229T230000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Bachata Tuesdays at Ritmo Latino
+DESCRIPTION:Free beginners' footwork class 7 to 7:45pm\, then bachata mode
+ rna\, fusion and sensual classes in four levels 7:45 to 8:45pm\, Dominica
+ n bachata 8:45 to 9:45pm\, then a social party. 18+.\nOrganiser: Bachata 
+ Tuesdays\nCheck with the organiser before you go: details change. Book on
+ ly through the organiser's own page.\nTo check: Ticket prices not shown o
+ n the organiser's Eventbrite page\; The Eventbrite listing runs to 29 Dec
+ ember 2026: check the organiser has added 2027 dates\; Holiday period: ch
+ eck before going\nListed on Forefoot Dance: https://dance.forefoot.org/#e
+ v-bachata-tuesdays-ritmo
+LOCATION:Ritmo Latino Dance Studio and Events Venue\, 72 Albert Embankment
+ \, Vauxhall\, SE1 7TP\, London
+URL:https://www.eventbrite.co.uk/e/1647514152179
+END:VEVENT
+END:VCALENDAR

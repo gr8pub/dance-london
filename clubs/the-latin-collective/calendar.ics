@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Latin Collective (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:latin-collective-todo-latino-tue@dance.forefoot.org
+DTSTAMP:20261226T112402Z
+DTSTART;TZID=Europe/London:20261229T190000
+DURATION:PT420M
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Todo Latino Tuesdays (The Latin Collective)
+DESCRIPTION:Free salsa and bachata intro 7 to 7:30pm\, then levelled class
+ es in cross-body salsa On1 and bachata until 9:30pm\, then the club night
+  until 2am. No partner needed.\nOrganiser: The Latin Collective\nCheck wi
+ th the organiser before you go: details change. Book only through the org
+ aniser's own page.\nTo check: Read from the organiser's Mato pages (copie
+ s dated 3 Nov and 2 Dec 2026)\; no dates were listed after mid-December\,
+  so check the holiday schedule\nListed on Forefoot Dance: https://dance.f
+ orefoot.org/#ev-latin-collective-todo-latino-tue
+LOCATION:Sway Bar\, 61-65 Great Queen Street\, Holborn\, WC2B 5BZ\, London
+URL:https://ma.to/venue/thelatincollective
+END:VEVENT
+BEGIN:VEVENT
+UID:latin-collective-fuego-sun@dance.forefoot.org
+DTSTAMP:20261226T112402Z
+DTSTART;TZID=Europe/London:20261227T170000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Fuego Sundays (The Latin Collective)
+DESCRIPTION:A free salsa and bachata intro class\, then classes in cross-b
+ ody salsa On1\, bachata and Cuban salsa\, then the party.\nOrganiser: The
+  Latin Collective\nCheck with the organiser before you go: details change
+ . Book only through the organiser's own page.\nTo check: Read from the or
+ ganiser's Mato page (copy dated 2 Dec 2026)\; no dates were listed after 
+ mid-December\, so check the holiday schedule\; The organiser's page names
+  Sway Bar\, Holborn\; the street address is from their Todo Latino page\n
+ Listed on Forefoot Dance: https://dance.forefoot.org/#ev-latin-collective
+ -fuego-sun
+LOCATION:Sway Bar\, 61-65 Great Queen Street\, Holborn\, WC2B 5BZ\, London
+URL:https://ma.to/venue/thelatincollective
+END:VEVENT
+END:VCALENDAR

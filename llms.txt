@@ -14,6 +14,8 @@ Every listing says where its details came from and when they were checked. Alway
 - [London Loves Bachata and Bachata Musketeers](https://dance.forefoot.org/clubs/london-loves-bachata-and-bachata-musketeers/): 1 regular session, 10 Beak St
 - [Ritmo Latino Dance Studio](https://dance.forefoot.org/clubs/ritmo-latino-dance-studio/): 3 regular sessions, Albert Embankment, Vauxhall
 - [Rumba Latina UK](https://dance.forefoot.org/clubs/rumba-latina-uk/): 1 regular session, 12-18 Ragstone Street
+- [Salsateca Dance School](https://dance.forefoot.org/clubs/salsateca-dance-school/): 1 regular session, Moorgate
+- [Sambroso Sambroso](https://dance.forefoot.org/clubs/sambroso-sambroso/): 1 regular session, East London
 - [Soy Salsa](https://dance.forefoot.org/clubs/soy-salsa/): 1 regular session, Bermondsey
 - [The Cuban School of Arts](https://dance.forefoot.org/clubs/the-cuban-school-of-arts/): 1 regular session, Finsbury Park
 - [The Latin Collective](https://dance.forefoot.org/clubs/the-latin-collective/): 2 regular sessions, Holborn
@@ -21,4 +23,6 @@ Every listing says where its details came from and when they were checked. Alway
 
 ## Data
 - [All listings as JSON](https://dance.forefoot.org/events.json)
+- [Calendar feed (iCalendar)](https://dance.forefoot.org/calendar.ics)
+- [This week](https://dance.forefoot.org/this-week/)
 - [About, privacy and terms](https://dance.forefoot.org/about.html)
