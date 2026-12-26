@@ -569,13 +569,14 @@
   "discounts": [],
   "link": "https://www.sambroso-sambroso.com/events",
   "checks": [
-   "holiday period: check before going",
    "organiser page listed dates only up to 13 Dec 2026",
-   "price not on the organiser page"
+   "price not on the organiser page",
+   "Shown from 3 January 2027 only: the organiser's own page listed no Sunday after 13 Dec 2026, and January dates were seen only on a listing site. Confirm with Sambroso Sambroso before going."
   ],
   "source": "Read https://www.sambroso-sambroso.com/events on 26 Dec 2026 (grade B)",
   "rule": {
-   "weekly": 0
+   "weekly": 0,
+   "from": "2027-01-03"
   },
   "kind": "series"
  },
