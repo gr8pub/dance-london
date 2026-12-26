@@ -26,9 +26,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:abcd-2027@dance.forefoot.org
-DTSTAMP:20261226T112402Z
+DTSTAMP:20261226T112757Z
 DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
 SUMMARY:ABCD Festival (Any Body Can Dance)
 DESCRIPTION:Festival\, 11 to 14 February 2027.\nOrganiser: Fadi K\nCheck w
  ith the organiser before you go: details change. Book only through the or
