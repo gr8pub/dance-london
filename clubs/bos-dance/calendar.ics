@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BOS Dance (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bos-wild-bachata-thu@dance.forefoot.org
+DTSTAMP:20261227T132018Z
+DTSTART;TZID=Europe/London:20261231T193000
+DURATION:PT270M
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Wild Bachata Thursdays (BOS and Sensual UK)
+DESCRIPTION:Weekly bachata classes from 7:30pm\, social party from 9:30pm 
+ to midnight. All levels and beginners welcome. Bring physical ID.\nOrgani
+ ser: BOS Dance\nCheck with the organiser before you go: details change. B
+ ook only through the organiser's own page.\nListed on Forefoot Dance: htt
+ ps://dance.forefoot.org/#ev-bos-wild-bachata-thu
+LOCATION:Dance Station\, 80 Leadenhall Street\, EC3A 3DH\, London
+URL:https://dancetrack.app/org/dance-station/s/wild-bachata-thursdays
+END:VEVENT
+BEGIN:VEVENT
+UID:bos-5050-2027-01-02@dance.forefoot.org
+DTSTAMP:20261227T132018Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:5050 Salsa and Bachata special edition (BOS)
+DESCRIPTION:New Year salsa and bachata night. Tickets on the door\, cheape
+ r online. Bring physical ID.\nOrganiser: BOS Dance\nCheck with the organi
+ ser before you go: details change. Book only through the organiser's own 
+ page.\nTo check: Price not shown on the organiser's page\nListed on Foref
+ oot Dance: https://dance.forefoot.org/#ev-bos-5050-2027-01-02
+LOCATION:Dance Station\, 80 Leadenhall Street\, EC3A 3DH\, London
+URL:https://dancetrack.app/org/fkdance/e/5050jan-welcome-party
+END:VEVENT
+BEGIN:VEVENT
+UID:bos-saturday-2027-01-09@dance.forefoot.org
+DTSTAMP:20261227T132018Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Bachata On Saturday: Daniel's birthday
+DESCRIPTION:Classes and party at the air-conditioned Vault. Online tickets
+  are not refundable. Bring physical ID.\nOrganiser: BOS Dance\nCheck with
+  the organiser before you go: details change. Book only through the organ
+ iser's own page.\nListed on Forefoot Dance: https://dance.forefoot.org/#e
+ v-bos-saturday-2027-01-09
+LOCATION:The Vault\, Bush House SE Wing\, 300 Strand\, WC2R 1AE\, London
+URL:https://www.bosdance.co.uk/event/bos-bachata-on-saturday-copy-copy-cop
+ y-copy-copy-copy-2
+END:VEVENT
+END:VCALENDAR
