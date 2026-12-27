@@ -606,5 +606,76 @@
    "weekly": 4
   },
   "kind": "series"
+ },
+ {
+  "organiser": "BOS Dance",
+  "city": "London",
+  "discounts": [],
+  "source": "Organiser's website, read 27 Dec 2026",
+  "id": "bos-wild-bachata-thu",
+  "title": "Wild Bachata Thursdays (BOS and Sensual UK)",
+  "styles": [
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 4
+  },
+  "start": "19:30",
+  "end": "00:00",
+  "detail": "Weekly bachata classes from 7:30pm, social party from 9:30pm to midnight. All levels and beginners welcome. Bring physical ID.",
+  "venue": "Dance Station",
+  "address": "80 Leadenhall Street",
+  "postcode": "EC3A 3DH",
+  "price": "£10 to £16",
+  "link": "https://dancetrack.app/org/dance-station/s/wild-bachata-thursdays",
+  "checks": [],
+  "kind": "series"
+ },
+ {
+  "organiser": "BOS Dance",
+  "city": "London",
+  "discounts": [],
+  "source": "Organiser's website, read 27 Dec 2026",
+  "id": "bos-5050-2027-01-02",
+  "title": "5050 Salsa and Bachata special edition (BOS)",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "date": "2027-01-02",
+  "start": "19:00",
+  "end": "02:30",
+  "detail": "New Year salsa and bachata night. Tickets on the door, cheaper online. Bring physical ID.",
+  "venue": "Dance Station",
+  "address": "80 Leadenhall Street",
+  "postcode": "EC3A 3DH",
+  "price": "",
+  "link": "https://dancetrack.app/org/fkdance/e/5050jan-welcome-party",
+  "checks": [
+   "Price not shown on the organiser's page"
+  ],
+  "kind": "oneoff"
+ },
+ {
+  "organiser": "BOS Dance",
+  "city": "London",
+  "discounts": [],
+  "source": "Organiser's website, read 27 Dec 2026",
+  "id": "bos-saturday-2027-01-09",
+  "title": "Bachata On Saturday: Daniel's birthday",
+  "styles": [
+   "bachata"
+  ],
+  "date": "2027-01-09",
+  "start": "18:00",
+  "end": "03:00",
+  "detail": "Classes and party at the air-conditioned Vault. Online tickets are not refundable. Bring physical ID.",
+  "venue": "The Vault, Bush House SE Wing",
+  "address": "300 Strand",
+  "postcode": "WC2R 1AE",
+  "price": "From £13 plus booking fee",
+  "link": "https://www.bosdance.co.uk/event/bos-bachata-on-saturday-copy-copy-copy-copy-copy-copy-2",
+  "checks": [],
+  "kind": "oneoff"
  }
 ]
