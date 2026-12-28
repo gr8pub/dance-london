@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Latin Dance Edinburgh (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:lde-wednesday@dance.forefoot.org
+DTSTAMP:20261228T175516Z
+DTSTART;TZID=Europe/London:20270106T190000
+DURATION:PT300M
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Wednesday classes and party (Ami\, Latin Dance Edinburgh)
+DESCRIPTION:Bachata beginners and improvers 7pm\, bachata intermediate and
+  advanced 7:45pm\, salsa all levels 8:30pm\, then party with DJ Ami from 
+ 9:30pm.\nOrganiser: Latin Dance Edinburgh\nCheck with the organiser befor
+ e you go: details change. Book only through the organiser's own page.\nTo
+  check: First time? The organiser asks you to message them to check avail
+ ability\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-lde-wed
+ nesday
+LOCATION:La Belle Angele\, 11 Hastie's Close\, EH1 1HJ\, Edinburgh
+URL:https://www.meetup.com/edinburgh-latin-dance-salsa-and-bachata-meetup/
+ events/
+END:VEVENT
+BEGIN:VEVENT
+UID:lde-friday@dance.forefoot.org
+DTSTAMP:20261228T175516Z
+DTSTART;TZID=Europe/London:20270108T200000
+DURATION:PT420M
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Friday salsa and bachata\, two rooms (Ami\, Latin Dance Edinburgh)
+DESCRIPTION:Bachata classes 8pm and salsa classes 9pm at three levels\, th
+ en party from 10pm in a salsa room and a bachata room with DJ Ami and DJ 
+ Orlando.\nOrganiser: Latin Dance Edinburgh\nCheck with the organiser befo
+ re you go: details change. Book only through the organiser's own page.\nL
+ isted on Forefoot Dance: https://dance.forefoot.org/#ev-lde-friday
+LOCATION:WU Club & Events Venue\, 5 Queen Street\, EH2 1JE\, Edinburgh
+URL:https://www.meetup.com/edinburgh-latin-dance-salsa-and-bachata-meetup/
+ events/
+END:VEVENT
+BEGIN:VEVENT
+UID:lde-nye-2026@dance.forefoot.org
+DTSTAMP:20261228T175516Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve salsa and bachata party (Latin Dance Edinburgh)
+DESCRIPTION:New Year's Eve countdown party with the bells.\nOrganiser: Lat
+ in Dance Edinburgh\nCheck with the organiser before you go: details chang
+ e. Book only through the organiser's own page.\nTo check: Organiser's lis
+ ting shows both 7pm and 8pm as the start\; Price range from a third-party
+  listing\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-lde-ny
+ e-2026
+LOCATION:WU Club & Events Venue\, 5 Queen Street\, EH2 1JE\, Edinburgh
+URL:https://edinburgh-latin-events.sumupstore.com/products
+END:VEVENT
+BEGIN:VEVENT
+UID:lde-habana-2027-01-02@dance.forefoot.org
+DTSTAMP:20261228T175516Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Habana Night with live band (Latin Dance Edinburgh)
+DESCRIPTION:Bachata classes 7pm\, salsa classes 8pm\, live salsa and son f
+ rom Conjunto Malecon at 9pm\, then party with DJ Ami from 10:30pm.\nOrgan
+ iser: Latin Dance Edinburgh\nCheck with the organiser before you go: deta
+ ils change. Book only through the organiser's own page.\nListed on Forefo
+ ot Dance: https://dance.forefoot.org/#ev-lde-habana-2027-01-02
+LOCATION:La Belle Angele\, 11 Hastie's Close\, EH1 1HJ\, Edinburgh
+URL:https://edinburgh-latin-events.sumupstore.com/products
+END:VEVENT
+END:VCALENDAR
