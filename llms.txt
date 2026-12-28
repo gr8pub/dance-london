@@ -1,6 +1,6 @@
 # Forefoot Dance
 
-> Free, independent calendar and map of classes and socials in London, Edinburgh, Hong Kong, Manchester, Paris, Redhill, Singapore, gathered from organisers' own public pages. No account needed, no tracking.
+> Free, independent calendar and map of classes and socials in London, Brighton, Edinburgh, Hong Kong, Manchester, Paris, Redhill, Singapore, gathered from organisers' own public pages. No account needed, no tracking.
 
 Every listing says where its details came from and when they were checked. Always check with the organiser before you go.
 
@@ -19,6 +19,7 @@ Every listing says where its details came from and when they were checked. Alway
 - [Ritmo Latino Dance Studio](https://dance.forefoot.org/clubs/ritmo-latino-dance-studio/): 3 regular sessions, Albert Embankment, Vauxhall
 - [Rumba Latina UK](https://dance.forefoot.org/clubs/rumba-latina-uk/): 1 regular session, 12-18 Ragstone Street
 - [Salsa Freedom Manchester](https://dance.forefoot.org/clubs/salsa-freedom-manchester/): 1 regular session, Liverpool Road
+- [Salsa Zone](https://dance.forefoot.org/clubs/salsa-zone/): 2 regular sessions, 81 Denmark Villas
 - [Salsateca Dance School](https://dance.forefoot.org/clubs/salsateca-dance-school/): 1 regular session, Moorgate
 - [Sambroso Sambroso](https://dance.forefoot.org/clubs/sambroso-sambroso/): 1 regular session, East London
 - [SBK Singapore](https://dance.forefoot.org/clubs/sbk-singapore/): 1 regular session, 112 Middle Road
