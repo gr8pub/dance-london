@@ -677,5 +677,152 @@
   "link": "https://www.bosdance.co.uk/event/bos-bachata-on-saturday-copy-copy-copy-copy-copy-copy-2",
   "checks": [],
   "kind": "oneoff"
- }
+ },
+{
+ "id": "salsa-freedom-manchester",
+ "title": "Salsa Freedom weekly classes",
+ "organiser": "Salsa Freedom Manchester",
+ "styles": [
+  "salsa",
+  "salsa-on2",
+  "bachata"
+ ],
+ "rule": {
+  "weekly": [
+   2,
+   3,
+   5,
+   6
+  ]
+ },
+ "start": "19:00",
+ "end": "21:00",
+ "detail": "Drop in, no partner or booking needed. Tuesday: salsa On2. Wednesday: salsa (runs to 9:20pm). Friday and Saturday: bachata and salsa.",
+ "venue": "The Castlefield Hotel",
+ "address": "Liverpool Road",
+ "postcode": "M3 4JR",
+ "city": "Manchester",
+ "price": "£12 a class, cash",
+ "discounts": [],
+ "link": "https://salsafreedom.co.uk/",
+ "checks": [
+  "Another listing site shows different Wednesday and Friday class times"
+ ],
+ "source": "Organiser's website, read 28 Dec 2026",
+ "kind": "series"
+},
+{
+ "id": "latin-roots-edinburgh",
+ "title": "Latin Roots salsa and bachata classes",
+ "organiser": "Latin Roots",
+ "styles": [
+  "salsa",
+  "bachata"
+ ],
+ "rule": {
+  "weekly": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "start": "19:00",
+ "end": "22:00",
+ "detail": "Courses by level, 45 minutes salsa and 45 minutes bachata. Beginners start in 4-week blocks (Tuesday or Wednesday 7 to 8:30pm, or Sunday 5 to 6:30pm), so check the next start date.",
+ "venue": "Shanghai Club, Le Monde Hotel",
+ "address": "16a George Street",
+ "postcode": "EH2 2PF",
+ "city": "Edinburgh",
+ "price": "Price on the organiser's site",
+ "discounts": [],
+ "link": "https://latinroots.co.uk/salsa-bachata-classes-edinburgh/",
+ "checks": [
+  "Holiday break dates not published"
+ ],
+ "source": "Organiser's website, read 28 Dec 2026",
+ "kind": "series"
+},
+{
+ "id": "balajo-mardi-paris",
+ "title": "Mardis Salsa au Balajo",
+ "organiser": "Le Balajo",
+ "styles": [
+  "cuban",
+  "salsa",
+  "bachata",
+  "kizomba"
+ ],
+ "rule": {
+  "weekly": 2
+ },
+ "start": "19:30",
+ "end": "02:00",
+ "detail": "Cuban salsa classes at 7:30pm (beginners) and 8:30pm (intermediate), then salsa, bachata and kizomba social.",
+ "venue": "Le Balajo",
+ "address": "9 rue de Lappe",
+ "postcode": "75011",
+ "city": "Paris",
+ "price": "€10 soft drink or €12 alcoholic, plus €2 cloakroom",
+ "discounts": [],
+ "link": "https://www.balajo.fr/mardis",
+ "checks": [
+  "The venue page gives both 9:30pm and 10pm for the social start"
+ ],
+ "source": "Venue's website, read 28 Dec 2026",
+ "kind": "series"
+},
+{
+ "id": "agozar-friday-hk",
+ "title": "Agozar Friday Salsa Fiesta",
+ "organiser": "Agozar Dance Company",
+ "styles": [
+  "salsa"
+ ],
+ "rule": {
+  "weekly": 5
+ },
+ "start": "19:30",
+ "end": "23:30",
+ "detail": "Classes early in the evening, then a salsa-only party.",
+ "venue": "DANCETRINITY Studio, 8/F Fung Woo Centre",
+ "address": "279-281 Des Voeux Road Central",
+ "postcode": "",
+ "city": "Hong Kong",
+ "price": "HK$150 party, HK$180 class only, HK$250 both",
+ "discounts": [],
+ "link": "https://www.agozar.com/",
+ "checks": [],
+ "source": "Organiser's website, read 28 Dec 2026; class-only and both prices from Salsa Vida",
+ "kind": "series"
+},
+{
+ "id": "sbk-monday-singapore",
+ "title": "SBK on Mondays",
+ "organiser": "SBK Singapore",
+ "styles": [
+  "salsa",
+  "salsa-on2",
+  "bachata",
+  "kizomba"
+ ],
+ "rule": {
+  "weekly": 1
+ },
+ "start": "20:00",
+ "end": "00:30",
+ "detail": "Open-level salsa and bachata workshops, then a social with a separate bachata room.",
+ "venue": "Midland House, level 7",
+ "address": "112 Middle Road",
+ "postcode": "188970",
+ "city": "Singapore",
+ "price": "About S$12 to S$25",
+ "discounts": [],
+ "link": "https://salsabachatasingapore.com/sbk/",
+ "checks": [
+  "Times and price are from a listing site, not the organiser"
+ ],
+ "source": "Salsa Vida listing, read 28 Dec 2026; venue confirmed on the organiser's site",
+ "kind": "series"
+}
 ]

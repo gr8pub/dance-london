@@ -8,6 +8,24 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
+TZID:Asia/Hong_Kong
+BEGIN:STANDARD
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:HKT
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:Asia/Singapore
+BEGIN:STANDARD
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:SGT
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
 TZID:Europe/London
 BEGIN:DAYLIGHT
 TZOFFSETFROM:+0000
@@ -24,9 +42,26 @@ DTSTART:19701025T020000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:rumba-latina-thu@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20270204T190000
 DTEND;TZID=Europe/London:20270204T230000
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -44,7 +79,7 @@ URL:https://www.eventbrite.com/e/free-noche-de-carnaval-rumba-latina-dance
 END:VEVENT
 BEGIN:VEVENT
 UID:elb-canary@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:East London Bachata classes resume\, Canary Wharf
@@ -58,7 +93,7 @@ URL:https://beacons.ai/eastlondonbachata
 END:VEVENT
 BEGIN:VEVENT
 UID:elb-blackheath@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:East London Bachata classes resume\, Blackheath
@@ -72,7 +107,7 @@ URL:https://beacons.ai/eastlondonbachata
 END:VEVENT
 BEGIN:VEVENT
 UID:abcd-2027@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270215
 SUMMARY:ABCD Festival (Any Body Can Dance)
@@ -86,7 +121,7 @@ URL:https://www.abcdsalsa.com
 END:VEVENT
 BEGIN:VEVENT
 UID:bachata-flow-mon@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20261228T190000
 DTEND;TZID=Europe/London:20261228T230000
 RRULE:FREQ=WEEKLY;BYDAY=MO
@@ -101,7 +136,7 @@ LOCATION:Be At One Regent Street\, 10 Beak St\, W1F 9RA\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:dt-level0@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20261229T190000
 DTEND;TZID=Europe/London:20261229T203000
 RRULE:FREQ=WEEKLY;BYDAY=TU
@@ -115,7 +150,7 @@ LOCATION:Art House Studios\, Camden Town\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:dt-level1@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20270102T150000
 DTEND;TZID=Europe/London:20270102T180000
 RRULE:FREQ=WEEKLY;BYDAY=SA
@@ -128,7 +163,7 @@ LOCATION:Step Studios\, Shoreditch\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:ritmo-tropical-thu@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20261231T190000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -145,7 +180,7 @@ LOCATION:Ritmo Latino\, Albert Embankment\, SE1 7TP\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:cuban-nights@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20261231T193000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -161,7 +196,7 @@ URL:https://www.cubanschool.co.uk
 END:VEVENT
 BEGIN:VEVENT
 UID:h5-nye@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:High Five Salsa NYE Cuban Party (grape challenge)
@@ -174,7 +209,7 @@ URL:https://www.highfivesalsa.co.uk
 END:VEVENT
 BEGIN:VEVENT
 UID:timba-casino@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Timba y Casino\, first night of 2027
@@ -187,7 +222,7 @@ URL:https://timbaycasino.com
 END:VEVENT
 BEGIN:VEVENT
 UID:incognito-course@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:12-week salsa performance and technique course (Jeff and Francesca
@@ -202,7 +237,7 @@ URL:https://www.incognitodance.com
 END:VEVENT
 BEGIN:VEVENT
 UID:incognito-hammersmith-wed@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20270106T190000
 DTEND;TZID=Europe/London:20270106T230000
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -219,7 +254,7 @@ LOCATION:Hammersmith Salsa & Bachata Club\, 11 Rutland Grove\, Hammersmith
 END:VEVENT
 BEGIN:VEVENT
 UID:bachata-tuesdays-ritmo@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20261229T190000
 DTEND;TZID=Europe/London:20261229T230000
 RRULE:FREQ=WEEKLY;BYDAY=TU
@@ -239,7 +274,7 @@ URL:https://www.eventbrite.co.uk/e/1647514152179
 END:VEVENT
 BEGIN:VEVENT
 UID:ritmo-sbk-wednesdays@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20261230T180000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -259,7 +294,7 @@ URL:https://www.tickettailor.com/events/ritmolatinodance/2341546
 END:VEVENT
 BEGIN:VEVENT
 UID:ritmo-islands-thursdays@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20261231T180000
 DTEND;TZID=Europe/London:20261231T230000
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -279,7 +314,7 @@ URL:https://www.tickettailor.com/events/ritmolatinodance/2370442
 END:VEVENT
 BEGIN:VEVENT
 UID:latin-collective-todo-latino-tue@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20261229T190000
 DURATION:PT420M
 RRULE:FREQ=WEEKLY;BYDAY=TU
@@ -297,7 +332,7 @@ URL:https://ma.to/venue/thelatincollective
 END:VEVENT
 BEGIN:VEVENT
 UID:latin-collective-fuego-sun@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20270103T170000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=SU
@@ -316,7 +351,7 @@ URL:https://ma.to/venue/thelatincollective
 END:VEVENT
 BEGIN:VEVENT
 UID:soy-salsa-on2@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20270111T180000
 DTEND;TZID=Europe/London:20270111T220000
 RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH
@@ -337,7 +372,7 @@ URL:https://www.soysalsa.co.uk/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:sambroso-cuban-sundays-elys-yard@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20270103T160000
 DTEND;TZID=Europe/London:20270103T230000
 RRULE:FREQ=WEEKLY;BYDAY=SU
@@ -356,7 +391,7 @@ URL:https://www.sambroso-sambroso.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:salsateca-cuban-thursdays-moorgate@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20261231T190000
 DTEND;TZID=Europe/London:20261231T230000
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -374,7 +409,7 @@ URL:https://www.salsateca.co.uk/cuban-salsa-thursdays-moorgate-liverpoolst
 END:VEVENT
 BEGIN:VEVENT
 UID:bos-wild-bachata-thu@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;TZID=Europe/London:20261231T193000
 DURATION:PT270M
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -389,7 +424,7 @@ URL:https://dancetrack.app/org/dance-station/s/wild-bachata-thursdays
 END:VEVENT
 BEGIN:VEVENT
 UID:bos-5050-2027-01-02@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:5050 Salsa and Bachata special edition (BOS)
@@ -403,7 +438,7 @@ URL:https://dancetrack.app/org/fkdance/e/5050jan-welcome-party
 END:VEVENT
 BEGIN:VEVENT
 UID:bos-saturday-2027-01-09@dance.forefoot.org
-DTSTAMP:20261228T070403Z
+DTSTAMP:20261228T090012Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Bachata On Saturday: Daniel's birthday
@@ -415,5 +450,87 @@ DESCRIPTION:Classes and party at the air-conditioned Vault. Online tickets
 LOCATION:The Vault\, Bush House SE Wing\, 300 Strand\, WC2R 1AE\, London
 URL:https://www.bosdance.co.uk/event/bos-bachata-on-saturday-copy-copy-cop
  y-copy-copy-copy-2
+END:VEVENT
+BEGIN:VEVENT
+UID:salsa-freedom-manchester@dance.forefoot.org
+DTSTAMP:20261228T090012Z
+DTSTART;TZID=Europe/London:20261229T190000
+DTEND;TZID=Europe/London:20261229T210000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,FR,SA
+SUMMARY:Salsa Freedom weekly classes
+DESCRIPTION:Drop in\, no partner or booking needed. Tuesday: salsa On2. We
+ dnesday: salsa (runs to 9:20pm). Friday and Saturday: bachata and salsa.\
+ nOrganiser: Salsa Freedom Manchester\nCheck with the organiser before you
+  go: details change. Book only through the organiser's own page.\nTo chec
+ k: Another listing site shows different Wednesday and Friday class times\
+ nListed on Forefoot Dance: https://dance.forefoot.org/#ev-salsa-freedom-m
+ anchester
+LOCATION:The Castlefield Hotel\, Liverpool Road\, M3 4JR\, Manchester
+URL:https://salsafreedom.co.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:latin-roots-edinburgh@dance.forefoot.org
+DTSTAMP:20261228T090012Z
+DTSTART;TZID=Europe/London:20261228T190000
+DTEND;TZID=Europe/London:20261228T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH
+SUMMARY:Latin Roots salsa and bachata classes
+DESCRIPTION:Courses by level\, 45 minutes salsa and 45 minutes bachata. Be
+ ginners start in 4-week blocks (Tuesday or Wednesday 7 to 8:30pm\, or Sun
+ day 5 to 6:30pm)\, so check the next start date.\nOrganiser: Latin Roots\
+ nCheck with the organiser before you go: details change. Book only throug
+ h the organiser's own page.\nTo check: Holiday break dates not published\
+ nListed on Forefoot Dance: https://dance.forefoot.org/#ev-latin-roots-edi
+ nburgh
+LOCATION:Shanghai Club\, Le Monde Hotel\, 16a George Street\, EH2 2PF\, Ed
+ inburgh
+URL:https://latinroots.co.uk/salsa-bachata-classes-edinburgh/
+END:VEVENT
+BEGIN:VEVENT
+UID:balajo-mardi-paris@dance.forefoot.org
+DTSTAMP:20261228T090012Z
+DTSTART;TZID=Europe/Paris:20261229T193000
+DURATION:PT390M
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Mardis Salsa au Balajo
+DESCRIPTION:Cuban salsa classes at 7:30pm (beginners) and 8:30pm (intermed
+ iate)\, then salsa\, bachata and kizomba social.\nOrganiser: Le Balajo\nC
+ heck with the organiser before you go: details change. Book only through 
+ the organiser's own page.\nTo check: The venue page gives both 9:30pm and
+  10pm for the social start\nListed on Forefoot Dance: https://dance.foref
+ oot.org/#ev-balajo-mardi-paris
+LOCATION:Le Balajo\, 9 rue de Lappe\, 75011\, Paris
+URL:https://www.balajo.fr/mardis
+END:VEVENT
+BEGIN:VEVENT
+UID:agozar-friday-hk@dance.forefoot.org
+DTSTAMP:20261228T090012Z
+DTSTART;TZID=Asia/Hong_Kong:20270101T193000
+DTEND;TZID=Asia/Hong_Kong:20270101T233000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Agozar Friday Salsa Fiesta
+DESCRIPTION:Classes early in the evening\, then a salsa-only party.\nOrgan
+ iser: Agozar Dance Company\nCheck with the organiser before you go: detai
+ ls change. Book only through the organiser's own page.\nListed on Forefoo
+ t Dance: https://dance.forefoot.org/#ev-agozar-friday-hk
+LOCATION:DANCETRINITY Studio\, 8/F Fung Woo Centre\, 279-281 Des Voeux Roa
+ d Central\, Hong Kong
+URL:https://www.agozar.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:sbk-monday-singapore@dance.forefoot.org
+DTSTAMP:20261228T090012Z
+DTSTART;TZID=Asia/Singapore:20261228T200000
+DURATION:PT270M
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:SBK on Mondays
+DESCRIPTION:Open-level salsa and bachata workshops\, then a social with a 
+ separate bachata room.\nOrganiser: SBK Singapore\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nTo check: Times and price are from a listing site\, not the organise
+ r\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-sbk-monday-si
+ ngapore
+LOCATION:Midland House\, level 7\, 112 Middle Road\, 188970\, Singapore
+URL:https://salsabachatasingapore.com/sbk/
 END:VEVENT
 END:VCALENDAR
