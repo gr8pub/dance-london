@@ -826,5 +826,141 @@
  "kind": "series"
 },
  {"id": "sigue-bailando-2027-01-09", "title": "Sigue Bailando, Brighton", "organiser": "Salsa Zone", "styles": ["salsa", "cuban", "bachata", "kizomba"], "start": "18:30", "end": "00:00", "detail": "Monthly Saturday: class, then social dancing.", "venue": "Ralli Hall", "address": "81 Denmark Villas", "postcode": "BN3 3TH", "city": "Brighton", "price": "£10", "discounts": [], "link": "https://www.salsavida.com/fr/event/united-kingdom/england/brighton/sigue-bailando/", "checks": ["Times vary between dates: confirm with Salsa Zone"], "source": "Salsa Vida listing. Read 28 Dec 2026.", "kind": "", "date": "2027-01-09"},
- {"id": "sigue-bailando-2027-02-06", "title": "Sigue Bailando, Brighton", "organiser": "Salsa Zone", "styles": ["salsa", "cuban", "bachata", "kizomba"], "start": "18:30", "end": "00:00", "detail": "Monthly Saturday: class, then social dancing.", "venue": "Ralli Hall", "address": "81 Denmark Villas", "postcode": "BN3 3TH", "city": "Brighton", "price": "£10", "discounts": [], "link": "https://www.salsavida.com/fr/event/united-kingdom/england/brighton/sigue-bailando/", "checks": ["Times vary between dates: confirm with Salsa Zone"], "source": "Salsa Vida listing. Read 28 Dec 2026.", "kind": "", "date": "2027-02-06"}
+ {"id": "sigue-bailando-2027-02-06", "title": "Sigue Bailando, Brighton", "organiser": "Salsa Zone", "styles": ["salsa", "cuban", "bachata", "kizomba"], "start": "18:30", "end": "00:00", "detail": "Monthly Saturday: class, then social dancing.", "venue": "Ralli Hall", "address": "81 Denmark Villas", "postcode": "BN3 3TH", "city": "Brighton", "price": "£10", "discounts": [], "link": "https://www.salsavida.com/fr/event/united-kingdom/england/brighton/sigue-bailando/", "checks": ["Times vary between dates: confirm with Salsa Zone"], "source": "Salsa Vida listing. Read 28 Dec 2026.", "kind": "", "date": "2027-02-06"},
+ {
+  "city": "Edinburgh",
+  "discounts": [],
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "id": "orlando-og-el-barrio",
+  "title": "Salsa and bachata at El Barrio with Orlando OG",
+  "organiser": "Orlando OG",
+  "rule": {
+   "weekly": [
+    2,
+    4,
+    6
+   ]
+  },
+  "start": "19:00",
+  "end": "",
+  "detail": "Salsa and bachata classes from 7pm on Tuesdays, Thursdays and Saturdays.",
+  "venue": "El Barrio Latino",
+  "address": "47 Hanover Street",
+  "postcode": "EH2 2PJ",
+  "price": "Up to £10 on the door",
+  "link": "https://www.instagram.com/orlandosalsa/",
+  "checks": [
+   "Class levels and finish times not confirmed",
+   "Holiday dates not published",
+   "Saturday format and price may differ"
+  ],
+  "source": "Organiser's Instagram profile text and public listings, read 28 Dec 2026",
+  "kind": "series"
+ },
+ {
+  "city": "Edinburgh",
+  "discounts": [],
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "id": "lde-wednesday",
+  "title": "Wednesday classes and party (Ami, Latin Dance Edinburgh)",
+  "organiser": "Latin Dance Edinburgh",
+  "rule": {
+   "weekly": 3,
+   "from": "2027-01-06"
+  },
+  "start": "19:00",
+  "end": "00:00",
+  "detail": "Bachata beginners and improvers 7pm, bachata intermediate and advanced 7:45pm, salsa all levels 8:30pm, then party with DJ Ami from 9:30pm.",
+  "price": "£8 one class, £13 two classes and party, £14 three classes and party. Party only £5 before 9:30pm, £7 after",
+  "link": "https://www.meetup.com/edinburgh-latin-dance-salsa-and-bachata-meetup/events/",
+  "checks": [
+   "First time? The organiser asks you to message them to check availability"
+  ],
+  "source": "Organiser's Meetup listings, read 28 Dec 2026",
+  "kind": "series",
+  "venue": "La Belle Angele",
+  "address": "11 Hastie's Close",
+  "postcode": "EH1 1HJ"
+ },
+ {
+  "city": "Edinburgh",
+  "discounts": [],
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "id": "lde-friday",
+  "title": "Friday salsa and bachata, two rooms (Ami, Latin Dance Edinburgh)",
+  "organiser": "Latin Dance Edinburgh",
+  "rule": {
+   "weekly": 5,
+   "from": "2027-01-08"
+  },
+  "start": "20:00",
+  "end": "03:00",
+  "detail": "Bachata classes 8pm and salsa classes 9pm at three levels, then party from 10pm in a salsa room and a bachata room with DJ Ami and DJ Orlando.",
+  "price": "£10 one class or party only, £15 classes and party, £12 cash-only full pass",
+  "link": "https://www.meetup.com/edinburgh-latin-dance-salsa-and-bachata-meetup/events/",
+  "checks": [],
+  "source": "Organiser's Meetup listings, read 28 Dec 2026",
+  "kind": "series",
+  "venue": "WU Club & Events Venue",
+  "address": "5 Queen Street",
+  "postcode": "EH2 1JE"
+ },
+ {
+  "city": "Edinburgh",
+  "discounts": [],
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "id": "lde-nye-2026",
+  "title": "New Year's Eve salsa and bachata party (Latin Dance Edinburgh)",
+  "organiser": "Latin Dance Edinburgh",
+  "date": "2026-12-31",
+  "start": "20:00",
+  "end": "03:00",
+  "detail": "New Year's Eve countdown party with the bells.",
+  "price": "£15 to £55",
+  "link": "https://edinburgh-latin-events.sumupstore.com/products",
+  "checks": [
+   "Organiser's listing shows both 7pm and 8pm as the start",
+   "Price range from a third-party listing"
+  ],
+  "source": "Organiser's Meetup listings, read 28 Dec 2026",
+  "kind": "oneoff",
+  "venue": "WU Club & Events Venue",
+  "address": "5 Queen Street",
+  "postcode": "EH2 1JE"
+ },
+ {
+  "city": "Edinburgh",
+  "discounts": [],
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "id": "lde-habana-2027-01-02",
+  "title": "Habana Night with live band (Latin Dance Edinburgh)",
+  "organiser": "Latin Dance Edinburgh",
+  "date": "2027-01-02",
+  "start": "19:00",
+  "end": "03:00",
+  "detail": "Bachata classes 7pm, salsa classes 8pm, live salsa and son from Conjunto Malecon at 9pm, then party with DJ Ami from 10:30pm.",
+  "price": "£12 early online, £20 on the door",
+  "link": "https://edinburgh-latin-events.sumupstore.com/products",
+  "checks": [],
+  "source": "Organiser's Meetup listings, read 28 Dec 2026",
+  "kind": "oneoff",
+  "venue": "La Belle Angele",
+  "address": "11 Hastie's Close",
+  "postcode": "EH1 1HJ"
+ }
 ]
