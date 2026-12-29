@@ -14,8 +14,10 @@ window.SITE = {
   verb: 'Dance',   // heading becomes 'Dance <city>' or 'Dance near you'
   pin: '#d9482b',
   styleWord: 'Styles',
+  /* Choosing the first also shows the others. */
+  families: {salsa: ['salsa-on1', 'salsa-on2', 'cuban', 'rueda', 'timba'], cuban: ['rueda', 'timba', 'son'], bachata: ['bachata-dominican', 'bachata-sensual']},
   styles: {
-    salsa: 'Salsa', 'salsa-on1': 'Salsa On1 (cross-body)', 'salsa-on2': 'Salsa On2 (New York)', cuban: 'Cuban salsa', son: 'Son', timba: 'Timba', rueda: 'Rueda',
+    salsa: 'Salsa', 'salsa-on1': 'Salsa On1 (cross-body)', 'salsa-on2': 'Salsa On2 (New York)', cuban: 'Cuban salsa (casino)', son: 'Son', timba: 'Timba', rueda: 'Rueda de casino',
     bachata: 'Bachata', 'bachata-dominican': 'Dominican bachata', 'bachata-sensual': 'Sensual bachata',
     merengue: 'Merengue', reggaeton: 'Reggaeton', reparto: 'Reparto', kizomba: 'Kizomba', zouk: 'Zouk'
   },
