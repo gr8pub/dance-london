@@ -1246,5 +1246,31 @@
   ],
   "source": "Organiser's ticket page, read 29 Dec 2026",
   "kind": "festival"
+ },
+ {
+  "id": "havana-soiree-nye-2026",
+  "title": "Havana Soirée: New Year's Eve Cuban party",
+  "organiser": "Salseros Friends and Ola Latina",
+  "styles": [
+   "cuban",
+   "salsa",
+   "bachata"
+  ],
+  "date": "2026-12-31",
+  "start": "20:00",
+  "end": "03:00",
+  "detail": "Cuban salsa classes, canapés and finger food, Cuban music with some bachata, and a midnight countdown. Limited capacity.",
+  "venue": "PATCH St Paul's",
+  "address": "58-60 Carter Lane",
+  "postcode": "EC4V 5EA",
+  "city": "London",
+  "price": "£35 plus £1.50 booking fee in advance; £45 on the day if available",
+  "discounts": [],
+  "link": "https://buytickets.at/salserosfriends/2541471",
+  "checks": [
+   "Times differ: ticket page says 8pm to 3am, the organisers' post says 8:30pm to 4am"
+  ],
+  "source": "Organisers' ticket page, read 29 Dec 2026",
+  "kind": "oneoff"
  }
 ]
