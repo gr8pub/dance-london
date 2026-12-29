@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Camana Club (Forefoot Dance)
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:milan-camana-fri-sat@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/Rome:20270101T223000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA
+SUMMARY:Friday and Saturday latin nights at Camana
+DESCRIPTION:Salsa and bachata dancing on Fridays and Saturdays in Buccinas
+ co\, just outside Milan.\nOrganiser: Camana Club\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nTo check: General entry price unclear\; one Friday shows €12 with 
+ drink\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-milan-cam
+ ana-fri-sat
+LOCATION:Camana Club\, Via Palermo 10\, Buccinasco\, 20090\, Milan
+URL:https://www.camanaclub.it/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:milan-camana-domingo-latino@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/Rome:20270103T210000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Domingo Latino at Camana
+DESCRIPTION:Sunday music from 21:00\, dancing from 21:30\, with a buffet d
+ inner beforehand from 19:30. In Buccinasco\, just outside Milan.\nOrganis
+ er: Camana Club\nCheck with the organiser before you go: details change. 
+ Book only through the organiser's own page.\nTo check: Price not confirme
+ d\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-milan-camana-
+ domingo-latino
+LOCATION:Camana Club\, Via Palermo 10\, Buccinasco\, 20090\, Milan
+URL:https://www.camanaclub.it/en/
+END:VEVENT
+END:VCALENDAR

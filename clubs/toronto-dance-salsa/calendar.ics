@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Toronto Dance Salsa (Forefoot Dance)
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:toronto-tds-salsa-loves-bachata@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=America/Toronto:20270102T191500
+DTEND;TZID=America/Toronto:20270102T233000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Salsa Loves Bachata
+DESCRIPTION:Saturday night with two lessons and social dancing. Listed dat
+ es 2\, 9\, 16 and 23 January 2027.\nOrganiser: Toronto Dance Salsa\nCheck
+  with the organiser before you go: details change. Book only through the 
+ organiser's own page.\nTo check: Only dated to 23 January\nListed on Fore
+ foot Dance: https://dance.forefoot.org/#ev-toronto-tds-salsa-loves-bachat
+ a
+LOCATION:TDS Uptown Studio\, Empress Walk\, 5095 Yonge St\, 2nd floor\, No
+ rth York\, M2N 6Z4\, Toronto
+URL:https://torontodancesalsa.ca/parties-socials/
+END:VEVENT
+BEGIN:VEVENT
+UID:toronto-tds-sunday-salsalicious@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Sunday Salsalicious
+DESCRIPTION:Social dancing only\, no lessons.\nOrganiser: Toronto Dance Sa
+ lsa\nCheck with the organiser before you go: details change. Book only th
+ rough the organiser's own page.\nTo check: Confirm whether other styles a
+ re played\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-toron
+ to-tds-sunday-salsalicious
+LOCATION:TDS Uptown Studio\, Empress Walk\, 5095 Yonge St\, 2nd floor\, No
+ rth York\, M2N 6Z4\, Toronto
+URL:https://torontodancesalsa.ca/parties-socials/
+END:VEVENT
+END:VCALENDAR

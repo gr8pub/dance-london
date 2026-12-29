@@ -1,43 +1,82 @@
 # Forefoot Dance
 
-> Free, independent calendar and map of classes and socials in London, Brighton, Edinburgh, Hong Kong, Manchester, Paris, Redhill, Singapore, gathered from organisers' own public pages. No account needed, no tracking.
+> Free, independent calendar and map of classes and socials in London, Amsterdam, Barcelona, Berlin, Birmingham, Brighton, Bristol, Cardiff, Dubai, Dublin, Edinburgh, Glasgow, Hong Kong, Leeds, Lisbon, Los Angeles, Manchester, Melbourne, Miami, Milan, New York, Newcastle, Paris, Redhill, Rome, Santa Susanna, Singapore, Stockholm, Sydney, Tokyo, Toronto, Vienna, gathered from organisers' own public pages. No account needed, no tracking.
 
 Every listing says where its details came from and when they were checked. Always check with the organiser before you go.
 
 ## Clubs and organisers
 - [Agozar Dance Company](https://dance.forefoot.org/clubs/agozar-dance-company/): 1 regular session, 279-281 Des Voeux Road Central
+- [Amity Salsa](https://dance.forefoot.org/clubs/amity-salsa/): 1 regular session, Redcliffe
+- [Amsterdam International Salsa Festival](https://dance.forefoot.org/clubs/amsterdam-international-salsa-festival/): 1 regular session
+- [ARMANDO SALSA CUBANA](https://dance.forefoot.org/clubs/armando-salsa-cubana/): 2 regular sessions, Minato-ku, Shinjuku-ku
 - [Bachata Tuesdays](https://dance.forefoot.org/clubs/bachata-tuesdays/): 1 regular session, Vauxhall
+- [Bachata Viva HK](https://dance.forefoot.org/clubs/bachata-viva-hk/): 1 regular session, West Kowloon Cultural District
+- [Bachatabox](https://dance.forefoot.org/clubs/bachatabox/): 1 regular session, Isolatorweg 28
+- [Baila Bachata](https://dance.forefoot.org/clubs/baila-bachata/): 1 regular session, 1-3 Hunslet Road
+- [BD Congress](https://dance.forefoot.org/clubs/bd-congress/): 1 regular session, Paseo Marítimo s/n
+- [Berlin Salsacongress](https://dance.forefoot.org/clubs/berlin-salsacongress/): 1 regular session, Möckernstrasse 10
+- [BIG Salsa Festival](https://dance.forefoot.org/clubs/big-salsa-festival/): 1 regular session, San Donato Milanese
 - [BOS Dance](https://dance.forefoot.org/clubs/bos-dance/): 3 regular sessions, 300 Strand, 80 Leadenhall Street
 - [Cabaret Sauvage](https://dance.forefoot.org/clubs/cabaret-sauvage/): 1 regular session, 59 boulevard Macdonald
 - [Café Oz Châtelet](https://dance.forefoot.org/clubs/caf-oz-ch-telet/): 1 regular session, 18 rue Saint-Denis
+- [Camana Club](https://dance.forefoot.org/clubs/camana-club/): 2 regular sessions, Buccinasco
+- [Cuba Ilá Viena](https://dance.forefoot.org/clubs/cuba-il-viena/): 1 regular session, Donau-City-Straße 11
 - [Cubana Café](https://dance.forefoot.org/clubs/cubana-caf/): 1 regular session, 45-47 rue Vavin
 - [Dalston Salsa Social Club](https://dance.forefoot.org/clubs/dalston-salsa-social-club/): 1 regular session, 576 Kingsland Road
+- [Dance Amor](https://dance.forefoot.org/clubs/dance-amor/): 1 regular session, Rooty Hill NSW
+- [Dance City](https://dance.forefoot.org/clubs/dance-city/): 2 regular sessions
 - [Dominican Touch Academy](https://dance.forefoot.org/clubs/dominican-touch-academy/): 2 regular sessions, Camden Town, Shoreditch
 - [East London Bachata](https://dance.forefoot.org/clubs/east-london-bachata/): 2 regular sessions, Blackheath, Canary Wharf
 - [Fadi K](https://dance.forefoot.org/clubs/fadi-k/): 1 regular session
+- [Fiesta Elegante](https://dance.forefoot.org/clubs/fiesta-elegante/): 1 regular session, Stephanstraße 41
+- [Floridita Dance](https://dance.forefoot.org/clubs/floridita-dance/): 3 regular sessions, 100 Chapel Street, 46 Canal Street
+- [Havanna Berlin](https://dance.forefoot.org/clubs/havanna-berlin/): 1 regular session, Berlin-Schöneberg
 - [High Five Salsa](https://dance.forefoot.org/clubs/high-five-salsa/): 1 regular session, Redhill
+- [HT Dance Glasgow](https://dance.forefoot.org/clubs/ht-dance-glasgow/): 2 regular sessions
+- [iDance Studio](https://dance.forefoot.org/clubs/idance-studio/): 5 regular sessions, Rökerigatan 21
 - [Incognito Dance](https://dance.forefoot.org/clubs/incognito-dance/): 2 regular sessions, Hammersmith
+- [Kalalú Sentimiento](https://dance.forefoot.org/clubs/kalal-sentimiento/): 1 regular session, C/ Bassols 4
+- [Kizombada](https://dance.forefoot.org/clubs/kizombada/): 1 regular session
+- [Latin Crazy Tribe](https://dance.forefoot.org/clubs/latin-crazy-tribe/): 3 regular sessions, JLT, Jumeirah Lakes Towers, Palm Jumeirah
 - [Latin Dance Edinburgh](https://dance.forefoot.org/clubs/latin-dance-edinburgh/): 4 regular sessions, 11 Hastie's Close, 5 Queen Street
 - [Latin Roots](https://dance.forefoot.org/clubs/latin-roots/): 1 regular session, 16a George Street
+- [Latin Tokyo (Tokyo Latin Connection)](https://dance.forefoot.org/clubs/latin-tokyo-tokyo-latin-connection/): 1 regular session, Shibuya
 - [Le Balajo](https://dance.forefoot.org/clubs/le-balajo/): 1 regular session, 9 rue de Lappe
 - [London Loves Bachata and Bachata Musketeers](https://dance.forefoot.org/clubs/london-loves-bachata-and-bachata-musketeers/): 1 regular session, 10 Beak St
+- [Los Angeles Salsa & Bachata Dance Academy](https://dance.forefoot.org/clubs/los-angeles-salsa-and-bachata-dance-academy/): 1 regular session, Santa Monica
+- [Me Salsa Dance](https://dance.forefoot.org/clubs/me-salsa-dance/): 4 regular sessions, 92-95 Livery Street
+- [Midlands Arts Centre (mac)](https://dance.forefoot.org/clubs/midlands-arts-centre-mac/): 1 regular session
+- [Milano Sensual Congress](https://dance.forefoot.org/clubs/milano-sensual-congress/): 1 regular session
+- [New York SBKZ Congress](https://dance.forefoot.org/clubs/new-york-sbkz-congress/): 2 regular sessions, 38 W 32nd St #404
+- [Noche Divina](https://dance.forefoot.org/clubs/noche-divina/): 2 regular sessions, North Miami Beach
+- [Noche Salsera](https://dance.forefoot.org/clubs/noche-salsera/): 1 regular session, Dublin 1
+- [Obsesion Latina](https://dance.forefoot.org/clubs/obsesion-latina/): 2 regular sessions, Prahran, South Melbourne
 - [Orlando OG](https://dance.forefoot.org/clubs/orlando-og/): 1 regular session, 47 Hanover Street
 - [PISC](https://dance.forefoot.org/clubs/pisc/): 1 regular session, 20 rue du Colonel Pierre Avia
+- [Ritmo de Bachata](https://dance.forefoot.org/clubs/ritmo-de-bachata/): 1 regular session
 - [Ritmo Latino Dance Studio](https://dance.forefoot.org/clubs/ritmo-latino-dance-studio/): 3 regular sessions, Albert Embankment, Vauxhall
 - [Rosa Bonheur with Baky Salsa Dance](https://dance.forefoot.org/clubs/rosa-bonheur-with-baky-salsa-dance/): 1 regular session, Asnières-sur-Seine
 - [Rumba Latina UK](https://dance.forefoot.org/clubs/rumba-latina-uk/): 1 regular session, 12-18 Ragstone Street
 - [Salsa Freedom Manchester](https://dance.forefoot.org/clubs/salsa-freedom-manchester/): 1 regular session, Liverpool Road
 - [Salsa Paris Night](https://dance.forefoot.org/clubs/salsa-paris-night/): 2 regular sessions, 69 boulevard Victor, Gentilly
+- [Salsa United LA](https://dance.forefoot.org/clubs/salsa-united-la/): 1 regular session
 - [Salsa Zone](https://dance.forefoot.org/clubs/salsa-zone/): 2 regular sessions, 81 Denmark Villas
 - [Salsa4Every1 France](https://dance.forefoot.org/clubs/salsa4every1-france/): 1 regular session, 94 boulevard Auguste Blanqui
+- [Salsa4Fun](https://dance.forefoot.org/clubs/salsa4fun/): 1 regular session, Klaprozenweg 19a
+- [Salsabuena](https://dance.forefoot.org/clubs/salsabuena/): 4 regular sessions
+- [SalsaHouse](https://dance.forefoot.org/clubs/salsahouse/): 4 regular sessions, Top 50/Hofhaus
 - [Salsateca Dance School](https://dance.forefoot.org/clubs/salsateca-dance-school/): 1 regular session, Moorgate
 - [Salseros Friends and Ola Latina](https://dance.forefoot.org/clubs/salseros-friends-and-ola-latina/): 1 regular session, 58-60 Carter Lane
 - [Sambroso Sambroso](https://dance.forefoot.org/clubs/sambroso-sambroso/): 1 regular session, East London
 - [SBK Singapore](https://dance.forefoot.org/clubs/sbk-singapore/): 1 regular session, 112 Middle Road
+- [Soda Club Berlin](https://dance.forefoot.org/clubs/soda-club-berlin/): 1 regular session, Schönhauser Allee 36
 - [Soy Salsa](https://dance.forefoot.org/clubs/soy-salsa/): 1 regular session, Bermondsey
+- [Stockholm Salsa Dance](https://dance.forefoot.org/clubs/stockholm-salsa-dance/): 1 regular session, Adolf Fredriks Kyrkogata 13
 - [The Cuban School of Arts](https://dance.forefoot.org/clubs/the-cuban-school-of-arts/): 1 regular session, Finsbury Park
+- [The Dance House](https://dance.forefoot.org/clubs/the-dance-house/): 1 regular session
 - [The Latin Collective](https://dance.forefoot.org/clubs/the-latin-collective/): 2 regular sessions, Holborn
 - [Timba y Casino](https://dance.forefoot.org/clubs/timba-y-casino/): 1 regular session, St Thomas Street
+- [Toronto Dance Salsa](https://dance.forefoot.org/clubs/toronto-dance-salsa/): 2 regular sessions, North York
 
 ## Data
 - [All listings as JSON](https://dance.forefoot.org/events.json)

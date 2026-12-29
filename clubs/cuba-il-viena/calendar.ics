@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cuba Ilá Viena (Forefoot Dance)
+X-WR-TIMEZONE:Europe/Vienna
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:vienna-meneate-2027@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:¡Menéate Viena! Cuban Dance Festival
+DESCRIPTION:Cuban dance festival\, 19 to 21 March 2027\; Sunday's farewell
+  party is at Casa Mestiza\, Münzwardeingasse 2.\nOrganiser: Cuba Ilá Vi
+ ena\nCheck with the organiser before you go: details change. Book only th
+ rough the organiser's own page.\nTo check: Several tiers shown as sold ou
+ t\; Confirm organiser name\nListed on Forefoot Dance: https://dance.foref
+ oot.org/#ev-vienna-meneate-2027
+LOCATION:wolke19\, Ares Tower\, Donau-City-Straße 11\, 1220\, Vienna
+URL:https://cubailaviena.at/en/events/meneate27/
+END:VEVENT
+END:VCALENDAR

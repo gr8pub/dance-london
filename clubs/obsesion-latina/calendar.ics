@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Obsesion Latina (Forefoot Dance)
+X-WR-TIMEZONE:Australia/Melbourne
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:melbourne-obsesion-latina-friday@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Australia/Melbourne:20270101T190000
+DURATION:PT390M
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Free Friday salsa and bachata\, South Melbourne
+DESCRIPTION:Beginner classes from 7pm and social from 9pm\, with a late La
+ tin party from 11pm.\nOrganiser: Obsesion Latina\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-melbourne-o
+ bsesion-latina-friday
+LOCATION:The Albion Rooftop\, 172 York St\, South Melbourne\, 3205\, Melbo
+ urne
+URL:https://www.eventbrite.com.au/e/free-salsa-bachata-classes-social-ever
+ y-friday-in-south-melbourne-tickets-2007884997077
+END:VEVENT
+BEGIN:VEVENT
+UID:melbourne-latin-obsession-2027-01-09@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Latin Obsession: bachata\, salsa and zouk room
+DESCRIPTION:Beginner classes then social\, with a separate zouk room.\nOrg
+ aniser: Obsesion Latina\nCheck with the organiser before you go: details 
+ change. Book only through the organiser's own page.\nListed on Forefoot D
+ ance: https://dance.forefoot.org/#ev-melbourne-latin-obsession-2027-01-09
+LOCATION:The Space Dance & Arts Centre\, 318 Chapel Street\, Prahran\, 318
+ 1\, Melbourne
+URL:https://www.eventbrite.com.au/e/latin-obsession-bachata-salsa-zouk-roo
+ m-sat-9th-jan-tickets-2007767485597
+END:VEVENT
+END:VCALENDAR

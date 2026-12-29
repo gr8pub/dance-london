@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Latin Crazy Tribe (Forefoot Dance)
+X-WR-TIMEZONE:Asia/Dubai
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dubai-lct-monday-bachata@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Asia/Dubai:20270104T200000
+DTEND;TZID=Asia/Dubai:20270104T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Bachata Practice Night
+DESCRIPTION:Monday bachata practice for all levels.\nOrganiser: Latin Craz
+ y Tribe\nCheck with the organiser before you go: details change. Book onl
+ y through the organiser's own page.\nTo check: Dates listed to 1 Feb 2027
+ \; 11 Jan not listed\nListed on Forefoot Dance: https://dance.forefoot.or
+ g/#ev-dubai-lct-monday-bachata
+LOCATION:D World Dance Studio\, Cluster C\, JLT\, Dubai
+URL:https://www.latincrazytribe.com/parties
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-lct-caliente-wednesdays@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Asia/Dubai:20261230T203000
+DURATION:PT210M
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Caliente Wednesdays
+DESCRIPTION:Midweek Latin social.\nOrganiser: Latin Crazy Tribe\nCheck wit
+ h the organiser before you go: details change. Book only through the orga
+ niser's own page.\nTo check: 6 Jan not in listed dates\; Confirm styles p
+ layed\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-dubai-lct
+ -caliente-wednesdays
+LOCATION:TJs\, Taj Hotel JLT\, Jumeirah Lakes Towers\, Dubai
+URL:https://www.latincrazytribe.com/parties
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-lct-la-grande-friday@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Asia/Dubai:20270101T220000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:La Grande Friday
+DESCRIPTION:Friday late night Latin social on the Palm.\nOrganiser: Latin 
+ Crazy Tribe\nCheck with the organiser before you go: details change. Book
+  only through the organiser's own page.\nTo check: 8 Jan not in listed da
+ tes\; Confirm styles played\nListed on Forefoot Dance: https://dance.fore
+ foot.org/#ev-dubai-lct-la-grande-friday
+LOCATION:SoBe Rooftop\, Palm Jumeirah\, Dubai
+URL:https://www.latincrazytribe.com/parties
+END:VEVENT
+END:VCALENDAR

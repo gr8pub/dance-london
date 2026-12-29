@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Me Salsa Dance (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:me-salsa-tuesday-birmingham@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/London:20270105T180000
+DTEND;TZID=Europe/London:20270105T213000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Me Salsa Tuesday classes
+DESCRIPTION:Three one-hour levels: Improvers A\, Intermediate and Advanced
+ .\nOrganiser: Me Salsa Dance\nCheck with the organiser before you go: det
+ ails change. Book only through the organiser's own page.\nTo check: Confi
+ rm whether style is Cuban salsa\nListed on Forefoot Dance: https://dance.
+ forefoot.org/#ev-me-salsa-tuesday-birmingham
+LOCATION:Malacuna\, 92-95 Livery Street\, B3 1RJ\, Birmingham
+URL:https://www.mesalsadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:me-salsa-wednesday-beginners-birmingham@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/London:20270113T180000
+DTEND;TZID=Europe/London:20270113T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Me Salsa beginners course
+DESCRIPTION:Ten-week beginners course from 13 January to 17 March 2027\, w
+ ith a free taster on 6 January.\nOrganiser: Me Salsa Dance\nCheck with th
+ e organiser before you go: details change. Book only through the organise
+ r's own page.\nTo check: Course ends 17 March 2027\; Confirm whether styl
+ e is Cuban salsa\nListed on Forefoot Dance: https://dance.forefoot.org/#e
+ v-me-salsa-wednesday-beginners-birmingham
+LOCATION:Malacuna\, 92-95 Livery Street\, B3 1RJ\, Birmingham
+URL:https://www.mesalsadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:me-salsa-anniversary-2027-01-16@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Me Salsa 5th anniversary with Eduardo Moreno live
+DESCRIPTION:Anniversary social with a live set.\nOrganiser: Me Salsa Dance
+ \nCheck with the organiser before you go: details change. Book only throu
+ gh the organiser's own page.\nTo check: Venue address and postcode needed
+ \; Style tags inferred from artist and organiser\nListed on Forefoot Danc
+ e: https://dance.forefoot.org/#ev-me-salsa-anniversary-2027-01-16
+LOCATION:CFC Studio\, Birmingham
+URL:https://www.mesalsadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:me-salsa-fest-2027@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Me Salsa Fest 2027
+DESCRIPTION:Festival from 12 to 15 March 2027 with a live concert by Los V
+ an Van.\nOrganiser: Me Salsa Dance\nCheck with the organiser before you g
+ o: details change. Book only through the organiser's own page.\nTo check:
+  Venue postcode and daily times needed\nListed on Forefoot Dance: https:/
+ /dance.forefoot.org/#ev-me-salsa-fest-2027
+LOCATION:The Bond\, Digbeth\, Birmingham
+URL:https://www.mesalsadance.com/
+END:VEVENT
+END:VCALENDAR

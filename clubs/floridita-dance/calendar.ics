@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Floridita Dance (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:floridita-monday-crossbody-manchester@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/London:20270111T183000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Floridita Crossbody Salsa taster class
+DESCRIPTION:Weekly taster class\; the timetable resumes in the week of 11 
+ January 2027.\nOrganiser: Floridita Dance\nCheck with the organiser befor
+ e you go: details change. Book only through the organiser's own page.\nTo
+  check: End time needed\; Four-week beginner courses at 7pm: days and pri
+ ce not shown\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-fl
+ oridita-monday-crossbody-manchester
+LOCATION:OnBar\, 46 Canal Street\, M1 3WD\, Manchester
+URL:https://floriditadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:floridita-tuesday-bachata-manchester@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/London:20270112T183000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Floridita Bachata Fusion taster class
+DESCRIPTION:Weekly taster class\; the timetable resumes in the week of 11 
+ January 2027.\nOrganiser: Floridita Dance\nCheck with the organiser befor
+ e you go: details change. Book only through the organiser's own page.\nTo
+  check: End time needed\; Four-week beginner courses at 7pm: days and pri
+ ce not shown\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-fl
+ oridita-tuesday-bachata-manchester
+LOCATION:OnBar\, 46 Canal Street\, M1 3WD\, Manchester
+URL:https://floriditadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:floridita-thursday-cuban-manchester@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/London:20270114T183000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Floridita Cuban Salsa taster class
+DESCRIPTION:Weekly taster class\; the timetable resumes in the week of 11 
+ January 2027.\nOrganiser: Floridita Dance\nCheck with the organiser befor
+ e you go: details change. Book only through the organiser's own page.\nTo
+  check: End time needed\; Four-week beginner courses at 7pm: days and pri
+ ce not shown\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-fl
+ oridita-thursday-cuban-manchester
+LOCATION:Maracas\, 100 Chapel Street\, M3 5DW\, Manchester
+URL:https://floriditadance.com/
+END:VEVENT
+END:VCALENDAR

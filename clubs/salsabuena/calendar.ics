@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Salsabuena (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:salsabuena-monday-cardiff@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/London:20270104T193000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Salsabuena Mondays
+DESCRIPTION:Weekly Latin dance night with classes\, booked online by the n
+ ight.\nOrganiser: Salsabuena\nCheck with the organiser before you go: det
+ ails change. Book only through the organiser's own page.\nTo check: Postc
+ ode needed\; Confirm styles taught on this night\; Price from salsabuena.
+ co.uk\; no cash at the door\nListed on Forefoot Dance: https://dance.fore
+ foot.org/#ev-salsabuena-monday-cardiff
+LOCATION:Rhiwbina Rec Club\, Cardiff
+URL:https://bookwhen.com/salsabuena-classes
+END:VEVENT
+BEGIN:VEVENT
+UID:salsabuena-tuesday-cardiff@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/London:20270105T193000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Hot Latin Tuesdays
+DESCRIPTION:Weekly Latin dance night with classes\, booked online by the n
+ ight.\nOrganiser: Salsabuena\nCheck with the organiser before you go: det
+ ails change. Book only through the organiser's own page.\nTo check: Postc
+ ode needed\; Confirm styles taught on this night\; Price from salsabuena.
+ co.uk\; no cash at the door\nListed on Forefoot Dance: https://dance.fore
+ foot.org/#ev-salsabuena-tuesday-cardiff
+LOCATION:Upstairs at The Philharmonic\, Cardiff
+URL:https://bookwhen.com/salsabuena-classes
+END:VEVENT
+BEGIN:VEVENT
+UID:salsabuena-thursday-cardiff@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/London:20270107T190000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Latin Revolution Thursdays
+DESCRIPTION:Weekly Latin dance night with classes\, booked online by the n
+ ight.\nOrganiser: Salsabuena\nCheck with the organiser before you go: det
+ ails change. Book only through the organiser's own page.\nTo check: Postc
+ ode needed\; Confirm styles taught on this night\; Price from salsabuena.
+ co.uk\; no cash at the door\; salsabuena.co.uk also names O'Neills for Th
+ ursdays\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-salsabu
+ ena-thursday-cardiff
+LOCATION:Upstairs at Peppermint Bar\, Cardiff
+URL:https://bookwhen.com/salsabuena-classes
+END:VEVENT
+BEGIN:VEVENT
+UID:salsabuena-welcome-back-2027-01-08@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:SBK Welcome Back Party
+DESCRIPTION:New year salsa\, bachata and kizomba party in the city centre.
+ \nOrganiser: Salsabuena\nCheck with the organiser before you go: details 
+ change. Book only through the organiser's own page.\nTo check: Venue\, po
+ stcode and price needed\nListed on Forefoot Dance: https://dance.forefoot
+ .org/#ev-salsabuena-welcome-back-2027-01-08
+LOCATION:Cardiff
+URL:https://bookwhen.com/salsabuena-events
+END:VEVENT
+END:VCALENDAR

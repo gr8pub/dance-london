@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Noche Divina (Forefoot Dance)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:miami-noche-divina-2027-01-08@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Noche Divina: January Salsa Bachata Social
+DESCRIPTION:Monthly social on the 2nd Friday.\nOrganiser: Noche Divina\nCh
+ eck with the organiser before you go: details change. Book only through t
+ he organiser's own page.\nTo check: Start time and price not shown for th
+ is date\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-miami-n
+ oche-divina-2027-01-08
+LOCATION:Powerumba\, 16117 Biscayne Blvd\, North Miami Beach\, 33160\, Mia
+ mi
+URL:https://nochedivina.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-noche-divina-2027-02-12@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Noche Divina: February Salsa Bachata Social
+DESCRIPTION:Monthly social on the 2nd Friday.\nOrganiser: Noche Divina\nCh
+ eck with the organiser before you go: details change. Book only through t
+ he organiser's own page.\nTo check: Start time and price not shown for th
+ is date\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-miami-n
+ oche-divina-2027-02-12
+LOCATION:Powerumba\, 16117 Biscayne Blvd\, North Miami Beach\, 33160\, Mia
+ mi
+URL:https://nochedivina.com/
+END:VEVENT
+END:VCALENDAR

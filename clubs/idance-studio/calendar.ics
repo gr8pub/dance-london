@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:iDance Studio (Forefoot Dance)
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:stockholm-idance-sunday-2027-01-03@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:iDance Sundays
+DESCRIPTION:Drop-in class 18:00 to 19:00\, then social dancing to 22:00.\n
+ Organiser: iDance Studio\nCheck with the organiser before you go: details
+  change. Book only through the organiser's own page.\nTo check: Venue for
+  Sundays not stated\; Price not stated\; Weekly pattern after 3 Jan not c
+ onfirmed\; Styles: confirm\nListed on Forefoot Dance: https://dance.foref
+ oot.org/#ev-stockholm-idance-sunday-2027-01-03
+LOCATION:Stockholm
+URL:https://www.idance.se/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-el-grande-2027-01-23@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:El Grande: Fire and Ice
+DESCRIPTION:Workshops 20:00 to 22:00\, then social dancing on separate sal
+ sa and bachata floors.\nOrganiser: iDance Studio\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nTo check: Postcode needed\nListed on Forefoot Dance: https://dance.f
+ orefoot.org/#ev-stockholm-el-grande-2027-01-23
+LOCATION:Epic Studios\, Rökerigatan 21\, Stockholm
+URL:https://idance.se/en/el-grande-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-el-grande-2027-03-06@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:El Grande: Casino Royale
+DESCRIPTION:Workshops 20:00 to 22:00\, then social dancing on separate sal
+ sa and bachata floors.\nOrganiser: iDance Studio\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nTo check: Postcode needed\nListed on Forefoot Dance: https://dance.f
+ orefoot.org/#ev-stockholm-el-grande-2027-03-06
+LOCATION:Epic Studios\, Rökerigatan 21\, Stockholm
+URL:https://idance.se/en/el-grande-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-el-grande-2027-03-27@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:El Grande: Colors\, Easter edition
+DESCRIPTION:Workshops 20:00 to 22:00\, then social dancing on separate sal
+ sa and bachata floors.\nOrganiser: iDance Studio\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nTo check: Postcode needed\nListed on Forefoot Dance: https://dance.f
+ orefoot.org/#ev-stockholm-el-grande-2027-03-27
+LOCATION:Epic Studios\, Rökerigatan 21\, Stockholm
+URL:https://idance.se/en/el-grande-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-el-grande-2027-05-29@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:El Grande: Caribbean Summer
+DESCRIPTION:Workshops 20:00 to 22:00\, then social dancing on separate sal
+ sa and bachata floors.\nOrganiser: iDance Studio\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nTo check: Postcode needed\nListed on Forefoot Dance: https://dance.f
+ orefoot.org/#ev-stockholm-el-grande-2027-05-29
+LOCATION:Epic Studios\, Rökerigatan 21\, Stockholm
+URL:https://idance.se/en/el-grande-events/
+END:VEVENT
+END:VCALENDAR

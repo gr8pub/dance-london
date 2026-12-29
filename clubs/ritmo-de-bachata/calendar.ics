@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ritmo de Bachata (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ritmo-de-bachata-festival-2027@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Ritmo de Bachata Festival 2027
+DESCRIPTION:Three-day bachata festival\, 5 to 7 February 2027\, ending 22:
+ 30 on the Sunday.\nOrganiser: Ritmo de Bachata\nCheck with the organiser 
+ before you go: details change. Book only through the organiser's own page
+ .\nTo check: Price needed\nListed on Forefoot Dance: https://dance.forefo
+ ot.org/#ev-ritmo-de-bachata-festival-2027
+LOCATION:Holiday Inn Birmingham M6 Junction 7\, B43 7BG\, Birmingham
+URL:https://www.tickettailor.com/events/ritmodebachata
+END:VEVENT
+END:VCALENDAR

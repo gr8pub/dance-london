@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bachatabox (Forefoot Dance)
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:amsterdam-bachatabox-weekender-jan-2027@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Bachatabox Weekender
+DESCRIPTION:Bachata weekender from 1 to 3 January 2027.\nOrganiser: Bachat
+ abox\nCheck with the organiser before you go: details change. Book only t
+ hrough the organiser's own page.\nTo check: Page title says Jan 1-2 but e
+ nd date listed is 3 Jan\; Price not shown\; Address comes from https://ca
+ ndance.nl/en/dance-calendar-amsterdam\nListed on Forefoot Dance: https://
+ dance.forefoot.org/#ev-amsterdam-bachatabox-weekender-jan-2027
+LOCATION:CanDance Studios\, Isolatorweg 28\, 1014 AS\, Amsterdam
+URL:https://bachatabox.nl/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HT Dance Glasgow (Forefoot Dance)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ht-dance-beginners-tue-glasgow@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/London:20270119T191500
+DTEND;TZID=Europe/London:20270119T211500
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:HT Dance salsa and bachata beginners\, Tuesdays
+DESCRIPTION:Complete beginners bundle of salsa and bachata\, 14 hours\, st
+ arting 19 January 2027.\nOrganiser: HT Dance Glasgow\nCheck with the orga
+ niser before you go: details change. Book only through the organiser's ow
+ n page.\nTo check: Venue not given on booking page (past Meetup events us
+ ed 22 Jamaica Street or Move Studios\, Stockwell Place)\; Course end date
+  needed\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-ht-danc
+ e-beginners-tue-glasgow
+LOCATION:City centre studio (confirm)\, Glasgow
+URL:https://www.htdanceglasgow.co.uk/book-online
+END:VEVENT
+BEGIN:VEVENT
+UID:ht-dance-beginners-thu-glasgow@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Europe/London:20270121T191500
+DTEND;TZID=Europe/London:20270121T211500
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:HT Dance salsa and bachata beginners\, Thursdays
+DESCRIPTION:Complete beginners bundle of salsa and bachata\, 14 hours\, st
+ arting 21 January 2027.\nOrganiser: HT Dance Glasgow\nCheck with the orga
+ niser before you go: details change. Book only through the organiser's ow
+ n page.\nTo check: Venue not given on booking page (past Meetup events us
+ ed 22 Jamaica Street or Move Studios\, Stockwell Place)\; Course end date
+  needed\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-ht-danc
+ e-beginners-thu-glasgow
+LOCATION:City centre studio (confirm)\, Glasgow
+URL:https://www.htdanceglasgow.co.uk/book-online
+END:VEVENT
+END:VCALENDAR

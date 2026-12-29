@@ -8,6 +8,57 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
 TZID:Asia/Hong_Kong
 BEGIN:STANDARD
 TZOFFSETFROM:+0800
@@ -26,6 +77,32 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
 TZID:Europe/London
 BEGIN:DAYLIGHT
 TZOFFSETFROM:+0000
@@ -39,6 +116,23 @@ TZOFFSETFROM:+0100
 TZOFFSETTO:+0000
 TZNAME:GMT
 DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
@@ -61,7 +155,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:rumba-latina-thu@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20270204T190000
 DTEND;TZID=Europe/London:20270204T230000
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -79,7 +173,7 @@ URL:https://www.eventbrite.com/e/free-noche-de-carnaval-rumba-latina-dance
 END:VEVENT
 BEGIN:VEVENT
 UID:elb-canary@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:East London Bachata classes resume\, Canary Wharf
@@ -93,7 +187,7 @@ URL:https://beacons.ai/eastlondonbachata
 END:VEVENT
 BEGIN:VEVENT
 UID:elb-blackheath@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:East London Bachata classes resume\, Blackheath
@@ -107,7 +201,7 @@ URL:https://beacons.ai/eastlondonbachata
 END:VEVENT
 BEGIN:VEVENT
 UID:abcd-2027@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270215
 SUMMARY:ABCD Festival (Any Body Can Dance)
@@ -121,7 +215,7 @@ URL:https://www.abcdsalsa.com
 END:VEVENT
 BEGIN:VEVENT
 UID:bachata-flow-mon@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20270104T190000
 DTEND;TZID=Europe/London:20270104T230000
 RRULE:FREQ=WEEKLY;BYDAY=MO
@@ -136,7 +230,7 @@ LOCATION:Be At One Regent Street\, 10 Beak St\, W1F 9RA\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:dt-level0@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261229T190000
 DTEND;TZID=Europe/London:20261229T203000
 RRULE:FREQ=WEEKLY;BYDAY=TU
@@ -150,7 +244,7 @@ LOCATION:Art House Studios\, Camden Town\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:dt-level1@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20270102T150000
 DTEND;TZID=Europe/London:20270102T180000
 RRULE:FREQ=WEEKLY;BYDAY=SA
@@ -163,7 +257,7 @@ LOCATION:Step Studios\, Shoreditch\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:ritmo-tropical-thu@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261231T190000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -180,7 +274,7 @@ LOCATION:Ritmo Latino\, Albert Embankment\, SE1 7TP\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:cuban-nights@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261231T193000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -196,7 +290,7 @@ URL:https://www.cubanschool.co.uk
 END:VEVENT
 BEGIN:VEVENT
 UID:h5-nye@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:High Five Salsa NYE Cuban Party (grape challenge)
@@ -209,7 +303,7 @@ URL:https://www.highfivesalsa.co.uk
 END:VEVENT
 BEGIN:VEVENT
 UID:timba-casino@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Timba y Casino\, January 2027
@@ -228,7 +322,7 @@ URL:https://www.eventbrite.co.uk/e/timba-y-casino-january-27-edition-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:incognito-course@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:12-week salsa performance and technique course (Jeff and Francesca
@@ -243,7 +337,7 @@ URL:https://www.incognitodance.com
 END:VEVENT
 BEGIN:VEVENT
 UID:incognito-hammersmith-wed@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20270106T190000
 DTEND;TZID=Europe/London:20270106T230000
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -260,7 +354,7 @@ LOCATION:Hammersmith Salsa & Bachata Club\, 11 Rutland Grove\, Hammersmith
 END:VEVENT
 BEGIN:VEVENT
 UID:bachata-tuesdays-ritmo@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261229T190000
 DTEND;TZID=Europe/London:20261229T230000
 RRULE:FREQ=WEEKLY;BYDAY=TU
@@ -280,7 +374,7 @@ URL:https://www.eventbrite.co.uk/e/1647514152179
 END:VEVENT
 BEGIN:VEVENT
 UID:ritmo-sbk-wednesdays@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261230T180000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -300,7 +394,7 @@ URL:https://www.tickettailor.com/events/ritmolatinodance/2341546
 END:VEVENT
 BEGIN:VEVENT
 UID:ritmo-islands-thursdays@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261231T180000
 DTEND;TZID=Europe/London:20261231T230000
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -320,7 +414,7 @@ URL:https://www.tickettailor.com/events/ritmolatinodance/2370442
 END:VEVENT
 BEGIN:VEVENT
 UID:latin-collective-todo-latino-tue@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261229T190000
 DURATION:PT420M
 RRULE:FREQ=WEEKLY;BYDAY=TU
@@ -338,7 +432,7 @@ URL:https://ma.to/venue/thelatincollective
 END:VEVENT
 BEGIN:VEVENT
 UID:latin-collective-fuego-sun@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20270103T170000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=SU
@@ -357,7 +451,7 @@ URL:https://ma.to/venue/thelatincollective
 END:VEVENT
 BEGIN:VEVENT
 UID:soy-salsa-on2@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20270111T180000
 DTEND;TZID=Europe/London:20270111T220000
 RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH
@@ -378,7 +472,7 @@ URL:https://www.soysalsa.co.uk/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:sambroso-cuban-sundays-elys-yard@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20270103T160000
 DTEND;TZID=Europe/London:20270103T230000
 RRULE:FREQ=WEEKLY;BYDAY=SU
@@ -397,7 +491,7 @@ URL:https://www.sambroso-sambroso.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:salsateca-cuban-thursdays-moorgate@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261231T190000
 DTEND;TZID=Europe/London:20261231T230000
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -415,7 +509,7 @@ URL:https://www.salsateca.co.uk/cuban-salsa-thursdays-moorgate-liverpoolst
 END:VEVENT
 BEGIN:VEVENT
 UID:bos-wild-bachata-thu@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261231T193000
 DURATION:PT270M
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -430,7 +524,7 @@ URL:https://dancetrack.app/org/dance-station/s/wild-bachata-thursdays
 END:VEVENT
 BEGIN:VEVENT
 UID:bos-5050-2027-01-02@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:5050 Salsa and Bachata special edition (BOS)
@@ -444,7 +538,7 @@ URL:https://dancetrack.app/org/fkdance/e/5050jan-welcome-party
 END:VEVENT
 BEGIN:VEVENT
 UID:bos-saturday-2027-01-09@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Bachata On Saturday: Daniel's birthday
@@ -459,7 +553,7 @@ URL:https://www.bosdance.co.uk/event/bos-bachata-on-saturday-copy-copy-cop
 END:VEVENT
 BEGIN:VEVENT
 UID:salsa-freedom-manchester@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261229T190000
 DTEND;TZID=Europe/London:20261229T210000
 RRULE:FREQ=WEEKLY;BYDAY=TU,WE,FR,SA
@@ -476,7 +570,7 @@ URL:https://salsafreedom.co.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:latin-roots-edinburgh@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261229T190000
 DTEND;TZID=Europe/London:20261229T220000
 RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH
@@ -494,7 +588,7 @@ URL:https://latinroots.co.uk/salsa-bachata-classes-edinburgh/
 END:VEVENT
 BEGIN:VEVENT
 UID:balajo-mardi-paris@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/Paris:20261229T193000
 DURATION:PT390M
 RRULE:FREQ=WEEKLY;BYDAY=TU
@@ -510,7 +604,7 @@ URL:https://www.balajo.fr/mardis
 END:VEVENT
 BEGIN:VEVENT
 UID:agozar-friday-hk@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Asia/Hong_Kong:20270101T193000
 DTEND;TZID=Asia/Hong_Kong:20270101T233000
 RRULE:FREQ=WEEKLY;BYDAY=FR
@@ -525,7 +619,7 @@ URL:https://www.agozar.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sbk-monday-singapore@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Asia/Singapore:20270104T200000
 DURATION:PT270M
 RRULE:FREQ=WEEKLY;BYDAY=MO
@@ -541,7 +635,7 @@ URL:https://salsabachatasingapore.com/sbk/
 END:VEVENT
 BEGIN:VEVENT
 UID:sigue-bailando-2027-01-09@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Sigue Bailando\, Brighton
@@ -556,7 +650,7 @@ URL:https://www.salsavida.com/fr/event/united-kingdom/england/brighton/sig
 END:VEVENT
 BEGIN:VEVENT
 UID:sigue-bailando-2027-02-06@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Sigue Bailando\, Brighton
@@ -571,7 +665,7 @@ URL:https://www.salsavida.com/fr/event/united-kingdom/england/brighton/sig
 END:VEVENT
 BEGIN:VEVENT
 UID:orlando-og-el-barrio@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20261229T190000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=TU,TH,SA
@@ -587,7 +681,7 @@ URL:https://www.instagram.com/orlandosalsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:lde-wednesday@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20270106T190000
 DURATION:PT300M
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -605,7 +699,7 @@ URL:https://www.meetup.com/edinburgh-latin-dance-salsa-and-bachata-meetup/
 END:VEVENT
 BEGIN:VEVENT
 UID:lde-friday@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/London:20270108T200000
 DURATION:PT420M
 RRULE:FREQ=WEEKLY;BYDAY=FR
@@ -621,7 +715,7 @@ URL:https://www.meetup.com/edinburgh-latin-dance-salsa-and-bachata-meetup/
 END:VEVENT
 BEGIN:VEVENT
 UID:lde-nye-2026@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve salsa and bachata party (Latin Dance Edinburgh)
@@ -636,7 +730,7 @@ URL:https://edinburgh-latin-events.sumupstore.com/products
 END:VEVENT
 BEGIN:VEVENT
 UID:lde-habana-2027-01-02@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Habana Night with live band (Latin Dance Edinburgh)
@@ -650,7 +744,7 @@ URL:https://edinburgh-latin-events.sumupstore.com/products
 END:VEVENT
 BEGIN:VEVENT
 UID:noche-habanera-gentilly@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/Paris:20261229T190000
 DTEND;TZID=Europe/Paris:20261229T233000
 RRULE:FREQ=WEEKLY;BYDAY=TU
@@ -666,7 +760,7 @@ URL:https://salsaparisnight.com/havana-social-paris/noche-habanera
 END:VEVENT
 BEGIN:VEVENT
 UID:cubana-cafe-mardi@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/Paris:20270105T200000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=TU
@@ -682,7 +776,7 @@ URL:https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/artic
 END:VEVENT
 BEGIN:VEVENT
 UID:cafe-oz-jeudi-paris@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/Paris:20270107T200000
 DURATION:PT285M
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -697,7 +791,7 @@ URL:https://salsa-paris.fr/agenda/jeudi-soiree-salsa-cafe-oz-chatelet/
 END:VEVENT
 BEGIN:VEVENT
 UID:rosa-bonheur-asnieres-dimanche@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;TZID=Europe/Paris:20270110T173000
 DTEND;TZID=Europe/Paris:20270110T220000
 RRULE:FREQ=WEEKLY;BYDAY=SU
@@ -714,7 +808,7 @@ URL:https://www.rosabonheur.fr/rosa-a-louest
 END:VEVENT
 BEGIN:VEVENT
 UID:havana-prestige-2026-12-30@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Havana Prestige\, full black Cuban salsa night
@@ -729,7 +823,7 @@ URL:https://salsaparisnight.com/havana-prestige
 END:VEVENT
 BEGIN:VEVENT
 UID:cabaret-sauvage-nye-2026@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Nouvel An Latino at Cabaret Sauvage
@@ -744,7 +838,7 @@ URL:https://shotgun.live/fr/events/nouvel-an-latino-du-cabaret-sauvage-fel
 END:VEVENT
 BEGIN:VEVENT
 UID:paris-salsa-atelier-2027@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:Paris Salsa Atelier Festival
@@ -758,7 +852,7 @@ URL:https://www.helloasso.com/associations/salsa4every1-france/evenements/
 END:VEVENT
 BEGIN:VEVENT
 UID:paris-salsa-congress-2027@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270413
 SUMMARY:Paris International Salsa Congress\, 10th edition
@@ -772,7 +866,7 @@ URL:https://www.billetweb.fr/paris-international-salsa-congress-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:havana-soiree-nye-2026@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Havana Soirée: New Year's Eve Cuban party
@@ -788,7 +882,7 @@ URL:https://buytickets.at/salserosfriends/2541471
 END:VEVENT
 BEGIN:VEVENT
 UID:dssc-nye@dance.forefoot.org
-DTSTAMP:20261229T113559Z
+DTSTAMP:20261229T115305Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:The Salsa Social Club NYE
@@ -801,5 +895,984 @@ DESCRIPTION:New Year's Eve at Copper Cats. 6:45 to 7:45pm: Level 1 (Hannah
   Forefoot Dance: https://dance.forefoot.org/#ev-dssc-nye
 LOCATION:Copper Cats\, 576 Kingsland Road\, E8 4AP\, London
 URL:https://fienta.com/the-salsa-social-club-nye
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-havanna-weekly@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20261230
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR,SA
+SUMMARY:Salsa and bachata nights at Havanna
+DESCRIPTION:Club with three dance floors\, open Wednesdays from 20:00 and 
+ Fridays and Saturdays from 22:00\, open end. Also plays non-Latin music.\
+ nOrganiser: Havanna Berlin\nCheck with the organiser before you go: detai
+ ls change. Book only through the organiser's own page.\nTo check: Start t
+ ime differs: Wednesday 20:00\, Friday and Saturday 22:00\; Entry price no
+ t on page\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-berli
+ n-havanna-weekly
+LOCATION:Havanna\, Hauptstr. 30\, Berlin-Schöneberg\, 10827\, Berlin
+URL:https://www.havanna-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-soda-social-club@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/Berlin:20261231T190000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TH,SU
+SUMMARY:Soda Social Club
+DESCRIPTION:Lesson 19:00 to 20:00\, then social from 20:00 on Thursdays an
+ d Sundays. Rueda is on Sundays\; 18+.\nOrganiser: Soda Club Berlin\nCheck
+  with the organiser before you go: details change. Book only through the 
+ organiser's own page.\nTo check: Address and the 3 Jan 2027 date come fro
+ m https://www.soda-berlin.de/\nListed on Forefoot Dance: https://dance.fo
+ refoot.org/#ev-berlin-soda-social-club
+LOCATION:Soda Club\, Schönhauser Allee 36\, 10435\, Berlin
+URL:https://www.soda-berlin.de/soda-social-club
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-salsacongress-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Berlin Salsacongress 2027
+DESCRIPTION:Four-day salsa congress\, 26 to 29 August 2027.\nOrganiser: Be
+ rlin Salsacongress\nCheck with the organiser before you go: details chang
+ e. Book only through the organiser's own page.\nTo check: Prices rise ove
+ r time\; Other styles on the programme not confirmed\nListed on Forefoot 
+ Dance: https://dance.forefoot.org/#ev-berlin-salsacongress-2027
+LOCATION:Tempodrom\, Möckernstrasse 10\, 10963\, Berlin
+URL:https://berlinsalsacongress.co/
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-salsa-festival-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Berlin Salsa Festival: Fiesta Elegante
+DESCRIPTION:Weekend festival from Friday 2 April to the early hours of Mon
+ day 5 April 2027.\nOrganiser: Fiesta Elegante\nCheck with the organiser b
+ efore you go: details change. Book only through the organiser's own page.
+ \nTo check: Ticket page header shows postcode 10118\, body shows 10559\; 
+ Price not shown\nListed on Forefoot Dance: https://dance.forefoot.org/#ev
+ -berlin-salsa-festival-2027
+LOCATION:MOA Berlin Conference Hotel\, Stephanstraße 41\, 10559\, Berlin
+URL:https://www.tickettailor.com/events/fiestaelegante/2145580
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-club-mystique-fridays@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/Amsterdam:20270115T210000
+DURATION:PT180M
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Club Mystique Fridays
+DESCRIPTION:Friday latin party at the Salsa4Fun school in Amsterdam Noord\
+ , resuming 15 January 2027. Some nights add a short workshop.\nOrganiser:
+  Salsa4Fun\nCheck with the organiser before you go: details change. Book 
+ only through the organiser's own page.\nTo check: Dates listed to 26 Marc
+ h 2027\; styles beyond salsa and rueda not stated\nListed on Forefoot Dan
+ ce: https://dance.forefoot.org/#ev-amsterdam-club-mystique-fridays
+LOCATION:Salsa4Fun\, Klaprozenweg 19a\, 1032 KK\, Amsterdam
+URL:https://salsa4fun.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-international-salsa-festival-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Amsterdam International Salsa Festival
+DESCRIPTION:Salsa-only festival\, 25 to 28 February 2027\, with socials ru
+ nning late.\nOrganiser: Amsterdam International Salsa Festival\nCheck wit
+ h the organiser before you go: details change. Book only through the orga
+ niser's own page.\nTo check: Venue street address and postcode needed\nLi
+ sted on Forefoot Dance: https://dance.forefoot.org/#ev-amsterdam-internat
+ ional-salsa-festival-2027
+LOCATION:De Koning\, Amsterdam
+URL:https://amsterdam.internationalsalsafestival.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-bachatabox-weekender-jan-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Bachatabox Weekender
+DESCRIPTION:Bachata weekender from 1 to 3 January 2027.\nOrganiser: Bachat
+ abox\nCheck with the organiser before you go: details change. Book only t
+ hrough the organiser's own page.\nTo check: Page title says Jan 1-2 but e
+ nd date listed is 3 Jan\; Price not shown\; Address comes from https://ca
+ ndance.nl/en/dance-calendar-amsterdam\nListed on Forefoot Dance: https://
+ dance.forefoot.org/#ev-amsterdam-bachatabox-weekender-jan-2027
+LOCATION:CanDance Studios\, Isolatorweg 28\, 1014 AS\, Amsterdam
+URL:https://bachatabox.nl/
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-kalalu-social-2027-01-15@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Evento Social at Kalalú
+DESCRIPTION:Friday social with salsa\, bachata and more in El Clot.\nOrgan
+ iser: Kalalú Sentimiento\nCheck with the organiser before you go: detail
+ s change. Book only through the organiser's own page.\nTo check: Poster m
+ arked provisional\nListed on Forefoot Dance: https://dance.forefoot.org/#
+ ev-barcelona-kalalu-social-2027-01-15
+LOCATION:Kalalú\, C/ Bassols 4\, 08026\, Barcelona
+URL:https://kalalusentimiento.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-bd-congress-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Barcelona Dance Congress
+DESCRIPTION:Bachata and salsa congress\, 2 to 4 April 2027\, on the coast 
+ about 50 minutes from Barcelona.\nOrganiser: BD Congress\nCheck with the 
+ organiser before you go: details change. Book only through the organiser'
+ s own page.\nTo check: Outside Barcelona city\; Price not shown\nListed o
+ n Forefoot Dance: https://dance.forefoot.org/#ev-barcelona-bd-congress-20
+ 27
+LOCATION:Hotel Don Ángel\, Paseo Marítimo s/n\, 08398\, Santa Susanna
+URL:https://www.bdcongress.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:lisbon-kizombada-festival-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Kizombada: The Kizomba Festival
+DESCRIPTION:Kizomba festival from 10 to 13 June 2027 in Santos.\nOrganiser
+ : Kizombada\nCheck with the organiser before you go: details change. Book
+  only through the organiser's own page.\nTo check: Street address needed\
+ ; page gives postcode 1600-207\, which does not match other Santos listin
+ gs (1200-109)\; Price not shown\nListed on Forefoot Dance: https://dance.
+ forefoot.org/#ev-lisbon-kizombada-festival-2027
+LOCATION:Jazzy Dance Studios\, Santos\, Lisbon
+URL:https://www.tickettailor.com/events/kizombada/2266473
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-mambo-italiano-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Mambo Italiano Rome
+DESCRIPTION:Mambo festival\, 1 to 4 April 2027.\nOrganiser: The Dance Hous
+ e\nCheck with the organiser before you go: details change. Book only thro
+ ugh the organiser's own page.\nTo check: Venue and address needed\; Style
+ s taken from the event name\nListed on Forefoot Dance: https://dance.fore
+ foot.org/#ev-rome-mambo-italiano-2027
+LOCATION:Rome
+URL:https://thedancehouse.eu/product-category/rome/
+END:VEVENT
+BEGIN:VEVENT
+UID:milan-camana-fri-sat@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/Rome:20270101T223000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA
+SUMMARY:Friday and Saturday latin nights at Camana
+DESCRIPTION:Salsa and bachata dancing on Fridays and Saturdays in Buccinas
+ co\, just outside Milan.\nOrganiser: Camana Club\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nTo check: General entry price unclear\; one Friday shows €12 with 
+ drink\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-milan-cam
+ ana-fri-sat
+LOCATION:Camana Club\, Via Palermo 10\, Buccinasco\, 20090\, Milan
+URL:https://www.camanaclub.it/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:milan-camana-domingo-latino@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/Rome:20270103T210000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Domingo Latino at Camana
+DESCRIPTION:Sunday music from 21:00\, dancing from 21:30\, with a buffet d
+ inner beforehand from 19:30. In Buccinasco\, just outside Milan.\nOrganis
+ er: Camana Club\nCheck with the organiser before you go: details change. 
+ Book only through the organiser's own page.\nTo check: Price not confirme
+ d\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-milan-camana-
+ domingo-latino
+LOCATION:Camana Club\, Via Palermo 10\, Buccinasco\, 20090\, Milan
+URL:https://www.camanaclub.it/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:milan-big-international-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:BIG International Milan
+DESCRIPTION:Salsa and bachata festival from 26 March to the early hours of
+  29 March 2027.\nOrganiser: BIG Salsa Festival\nCheck with the organiser 
+ before you go: details change. Book only through the organiser's own page
+ .\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-milan-big-int
+ ernational-2027
+LOCATION:Crowne Plaza San Donato Milanese\, Via K. Adenauer 3\, San Donato
+  Milanese\, 20097\, Milan
+URL:https://www.bigsalsafestival.com/event-details/big-international-milan
+ -italy-eur-currency-1
+END:VEVENT
+BEGIN:VEVENT
+UID:milan-sensual-congress-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Milano Sensual Congress
+DESCRIPTION:Bachata congress\, 19 to 21 November 2027\, in Cavenago di Bri
+ anza outside Milan.\nOrganiser: Milano Sensual Congress\nCheck with the o
+ rganiser before you go: details change. Book only through the organiser's
+  own page.\nTo check: Street address needed\nListed on Forefoot Dance: ht
+ tps://dance.forefoot.org/#ev-milan-sensual-congress-2027
+LOCATION:Devero Hotel\, Cavenago di Brianza\, Milan
+URL:https://milanosensualcongress.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-salsahouse-2027-01-12@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:SalsaHouse Season Opening Party
+DESCRIPTION:Tuesday salsa party with a bachata sensual floor from 21:00. N
+ o registration needed.\nOrganiser: SalsaHouse\nCheck with the organiser b
+ efore you go: details change. Book only through the organiser's own page.
+ \nListed on Forefoot Dance: https://dance.forefoot.org/#ev-vienna-salsaho
+ use-2027-01-12
+LOCATION:SalsaHouse\, Märzstraße 105\, Top 50/Hofhaus\, 1150\, Vienna
+URL:https://salsahouse.at/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-salsahouse-2027-01-19@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:SalsaHouse Neon Party
+DESCRIPTION:Tuesday salsa party with a bachata sensual floor from 21:00. N
+ o registration needed.\nOrganiser: SalsaHouse\nCheck with the organiser b
+ efore you go: details change. Book only through the organiser's own page.
+ \nListed on Forefoot Dance: https://dance.forefoot.org/#ev-vienna-salsaho
+ use-2027-01-19
+LOCATION:SalsaHouse\, Märzstraße 105\, Top 50/Hofhaus\, 1150\, Vienna
+URL:https://salsahouse.at/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-salsahouse-2027-01-26@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:SalsaHouse Punsch Party
+DESCRIPTION:Tuesday salsa party with a bachata sensual floor from 21:00. N
+ o registration needed.\nOrganiser: SalsaHouse\nCheck with the organiser b
+ efore you go: details change. Book only through the organiser's own page.
+ \nListed on Forefoot Dance: https://dance.forefoot.org/#ev-vienna-salsaho
+ use-2027-01-26
+LOCATION:SalsaHouse\, Märzstraße 105\, Top 50/Hofhaus\, 1150\, Vienna
+URL:https://salsahouse.at/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-salsahouse-2027-02-02@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:SalsaHouse Black and White Party
+DESCRIPTION:Tuesday salsa party with a bachata sensual floor from 21:00. N
+ o registration needed.\nOrganiser: SalsaHouse\nCheck with the organiser b
+ efore you go: details change. Book only through the organiser's own page.
+ \nListed on Forefoot Dance: https://dance.forefoot.org/#ev-vienna-salsaho
+ use-2027-02-02
+LOCATION:SalsaHouse\, Märzstraße 105\, Top 50/Hofhaus\, 1150\, Vienna
+URL:https://salsahouse.at/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-meneate-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:¡Menéate Viena! Cuban Dance Festival
+DESCRIPTION:Cuban dance festival\, 19 to 21 March 2027\; Sunday's farewell
+  party is at Casa Mestiza\, Münzwardeingasse 2.\nOrganiser: Cuba Ilá Vi
+ ena\nCheck with the organiser before you go: details change. Book only th
+ rough the organiser's own page.\nTo check: Several tiers shown as sold ou
+ t\; Confirm organiser name\nListed on Forefoot Dance: https://dance.foref
+ oot.org/#ev-vienna-meneate-2027
+LOCATION:wolke19\, Ares Tower\, Donau-City-Straße 11\, 1220\, Vienna
+URL:https://cubailaviena.at/en/events/meneate27/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-idance-sunday-2027-01-03@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:iDance Sundays
+DESCRIPTION:Drop-in class 18:00 to 19:00\, then social dancing to 22:00.\n
+ Organiser: iDance Studio\nCheck with the organiser before you go: details
+  change. Book only through the organiser's own page.\nTo check: Venue for
+  Sundays not stated\; Price not stated\; Weekly pattern after 3 Jan not c
+ onfirmed\; Styles: confirm\nListed on Forefoot Dance: https://dance.foref
+ oot.org/#ev-stockholm-idance-sunday-2027-01-03
+LOCATION:Stockholm
+URL:https://www.idance.se/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-el-grande-2027-01-23@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:El Grande: Fire and Ice
+DESCRIPTION:Workshops 20:00 to 22:00\, then social dancing on separate sal
+ sa and bachata floors.\nOrganiser: iDance Studio\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nTo check: Postcode needed\nListed on Forefoot Dance: https://dance.f
+ orefoot.org/#ev-stockholm-el-grande-2027-01-23
+LOCATION:Epic Studios\, Rökerigatan 21\, Stockholm
+URL:https://idance.se/en/el-grande-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-el-grande-2027-03-06@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:El Grande: Casino Royale
+DESCRIPTION:Workshops 20:00 to 22:00\, then social dancing on separate sal
+ sa and bachata floors.\nOrganiser: iDance Studio\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nTo check: Postcode needed\nListed on Forefoot Dance: https://dance.f
+ orefoot.org/#ev-stockholm-el-grande-2027-03-06
+LOCATION:Epic Studios\, Rökerigatan 21\, Stockholm
+URL:https://idance.se/en/el-grande-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-el-grande-2027-03-27@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:El Grande: Colors\, Easter edition
+DESCRIPTION:Workshops 20:00 to 22:00\, then social dancing on separate sal
+ sa and bachata floors.\nOrganiser: iDance Studio\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nTo check: Postcode needed\nListed on Forefoot Dance: https://dance.f
+ orefoot.org/#ev-stockholm-el-grande-2027-03-27
+LOCATION:Epic Studios\, Rökerigatan 21\, Stockholm
+URL:https://idance.se/en/el-grande-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-el-grande-2027-05-29@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:El Grande: Caribbean Summer
+DESCRIPTION:Workshops 20:00 to 22:00\, then social dancing on separate sal
+ sa and bachata floors.\nOrganiser: iDance Studio\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nTo check: Postcode needed\nListed on Forefoot Dance: https://dance.f
+ orefoot.org/#ev-stockholm-el-grande-2027-05-29
+LOCATION:Epic Studios\, Rökerigatan 21\, Stockholm
+URL:https://idance.se/en/el-grande-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-bachata-cuban-weekend-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Bachata and Cuban Weekend
+DESCRIPTION:Workshops and two parties\, 2 to 4 April 2027.\nOrganiser: Sto
+ ckholm Salsa Dance\nCheck with the organiser before you go: details chang
+ e. Book only through the organiser's own page.\nTo check: Day pass and si
+ ngle prices still to be confirmed for 2027\nListed on Forefoot Dance: htt
+ ps://dance.forefoot.org/#ev-stockholm-bachata-cuban-weekend-2027
+LOCATION:Stockholm Salsa Dance\, Adolf Fredriks Kyrkogata 13\, 111 37\, St
+ ockholm
+URL:https://bachataandcubanweekend.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:me-salsa-tuesday-birmingham@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270105T180000
+DTEND;TZID=Europe/London:20270105T213000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Me Salsa Tuesday classes
+DESCRIPTION:Three one-hour levels: Improvers A\, Intermediate and Advanced
+ .\nOrganiser: Me Salsa Dance\nCheck with the organiser before you go: det
+ ails change. Book only through the organiser's own page.\nTo check: Confi
+ rm whether style is Cuban salsa\nListed on Forefoot Dance: https://dance.
+ forefoot.org/#ev-me-salsa-tuesday-birmingham
+LOCATION:Malacuna\, 92-95 Livery Street\, B3 1RJ\, Birmingham
+URL:https://www.mesalsadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:me-salsa-wednesday-beginners-birmingham@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270113T180000
+DTEND;TZID=Europe/London:20270113T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Me Salsa beginners course
+DESCRIPTION:Ten-week beginners course from 13 January to 17 March 2027\, w
+ ith a free taster on 6 January.\nOrganiser: Me Salsa Dance\nCheck with th
+ e organiser before you go: details change. Book only through the organise
+ r's own page.\nTo check: Course ends 17 March 2027\; Confirm whether styl
+ e is Cuban salsa\nListed on Forefoot Dance: https://dance.forefoot.org/#e
+ v-me-salsa-wednesday-beginners-birmingham
+LOCATION:Malacuna\, 92-95 Livery Street\, B3 1RJ\, Birmingham
+URL:https://www.mesalsadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:me-salsa-anniversary-2027-01-16@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Me Salsa 5th anniversary with Eduardo Moreno live
+DESCRIPTION:Anniversary social with a live set.\nOrganiser: Me Salsa Dance
+ \nCheck with the organiser before you go: details change. Book only throu
+ gh the organiser's own page.\nTo check: Venue address and postcode needed
+ \; Style tags inferred from artist and organiser\nListed on Forefoot Danc
+ e: https://dance.forefoot.org/#ev-me-salsa-anniversary-2027-01-16
+LOCATION:CFC Studio\, Birmingham
+URL:https://www.mesalsadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:me-salsa-fest-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Me Salsa Fest 2027
+DESCRIPTION:Festival from 12 to 15 March 2027 with a live concert by Los V
+ an Van.\nOrganiser: Me Salsa Dance\nCheck with the organiser before you g
+ o: details change. Book only through the organiser's own page.\nTo check:
+  Venue postcode and daily times needed\nListed on Forefoot Dance: https:/
+ /dance.forefoot.org/#ev-me-salsa-fest-2027
+LOCATION:The Bond\, Digbeth\, Birmingham
+URL:https://www.mesalsadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:mac-birmingham-salsa-beginners-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270104T200000
+DTEND;TZID=Europe/London:20270104T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Salsa for beginners at mac
+DESCRIPTION:Adult beginners course of 12 Monday sessions in two blocks\, 4
+  January to 22 March 2027.\nOrganiser: Midlands Arts Centre (mac)\nCheck 
+ with the organiser before you go: details change. Book only through the o
+ rganiser's own page.\nTo check: Course ends 22 March 2027\; Venue address
+  and postcode not on the page read\; Check there is no half-term gap\nLis
+ ted on Forefoot Dance: https://dance.forefoot.org/#ev-mac-birmingham-sals
+ a-beginners-2027
+LOCATION:mac Birmingham\, Birmingham
+URL:https://macbirmingham.co.uk/courses/salsa-da29-spring
+END:VEVENT
+BEGIN:VEVENT
+UID:ritmo-de-bachata-festival-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Ritmo de Bachata Festival 2027
+DESCRIPTION:Three-day bachata festival\, 5 to 7 February 2027\, ending 22:
+ 30 on the Sunday.\nOrganiser: Ritmo de Bachata\nCheck with the organiser 
+ before you go: details change. Book only through the organiser's own page
+ .\nTo check: Price needed\nListed on Forefoot Dance: https://dance.forefo
+ ot.org/#ev-ritmo-de-bachata-festival-2027
+LOCATION:Holiday Inn Birmingham M6 Junction 7\, B43 7BG\, Birmingham
+URL:https://www.tickettailor.com/events/ritmodebachata
+END:VEVENT
+BEGIN:VEVENT
+UID:amity-salsa-thursday-bristol@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270107T193000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Amity Salsa beginners courses
+DESCRIPTION:Beginners and Beginners Plus courses in four-week blocks start
+ ing 7 January and 4 February 2027.\nOrganiser: Amity Salsa\nCheck with th
+ e organiser before you go: details change. Book only through the organise
+ r's own page.\nTo check: Price for this course needed\; Listed blocks run
+  to 3 March 2027\nListed on Forefoot Dance: https://dance.forefoot.org/#e
+ v-amity-salsa-thursday-bristol
+LOCATION:Faithspace\, Prewett Street\, Redcliffe\, BS1 6PB\, Bristol
+URL:https://www.tickettailor.com/events/amitysalsa
+END:VEVENT
+BEGIN:VEVENT
+UID:baila-bachata-mondays-leeds@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270104T190000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Baila Bachata Mondays
+DESCRIPTION:Drop-in bachata classes across five levels with a social\; fir
+ st session is a free taster.\nOrganiser: Baila Bachata\nCheck with the or
+ ganiser before you go: details change. Book only through the organiser's 
+ own page.\nTo check: Price needed\; Confirm restart date after Christmas\
+ nListed on Forefoot Dance: https://dance.forefoot.org/#ev-baila-bachata-m
+ ondays-leeds
+LOCATION:The Adelphi\, 1-3 Hunslet Road\, LS10 1JQ\, Leeds
+URL:https://bailabachataevents.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ht-dance-beginners-tue-glasgow@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270119T191500
+DTEND;TZID=Europe/London:20270119T211500
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:HT Dance salsa and bachata beginners\, Tuesdays
+DESCRIPTION:Complete beginners bundle of salsa and bachata\, 14 hours\, st
+ arting 19 January 2027.\nOrganiser: HT Dance Glasgow\nCheck with the orga
+ niser before you go: details change. Book only through the organiser's ow
+ n page.\nTo check: Venue not given on booking page (past Meetup events us
+ ed 22 Jamaica Street or Move Studios\, Stockwell Place)\; Course end date
+  needed\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-ht-danc
+ e-beginners-tue-glasgow
+LOCATION:City centre studio (confirm)\, Glasgow
+URL:https://www.htdanceglasgow.co.uk/book-online
+END:VEVENT
+BEGIN:VEVENT
+UID:ht-dance-beginners-thu-glasgow@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270121T191500
+DTEND;TZID=Europe/London:20270121T211500
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:HT Dance salsa and bachata beginners\, Thursdays
+DESCRIPTION:Complete beginners bundle of salsa and bachata\, 14 hours\, st
+ arting 21 January 2027.\nOrganiser: HT Dance Glasgow\nCheck with the orga
+ niser before you go: details change. Book only through the organiser's ow
+ n page.\nTo check: Venue not given on booking page (past Meetup events us
+ ed 22 Jamaica Street or Move Studios\, Stockwell Place)\; Course end date
+  needed\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-ht-danc
+ e-beginners-thu-glasgow
+LOCATION:City centre studio (confirm)\, Glasgow
+URL:https://www.htdanceglasgow.co.uk/book-online
+END:VEVENT
+BEGIN:VEVENT
+UID:dance-city-salsa-improvers-newcastle@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270104T190000
+DTEND;TZID=Europe/London:20270104T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Dance City Salsa Improvers
+DESCRIPTION:Adult Monday salsa class\, next dated session 4 January 2027.\
+ nOrganiser: Dance City\nCheck with the organiser before you go: details c
+ hange. Book only through the organiser's own page.\nTo check: Address and
+  postcode needed\; 2027 term end date not shown\nListed on Forefoot Dance
+ : https://dance.forefoot.org/#ev-dance-city-salsa-improvers-newcastle
+LOCATION:Dance City Newcastle\, Newcastle
+URL:https://www.dancecity.co.uk/classes-workshops
+END:VEVENT
+BEGIN:VEVENT
+UID:dance-city-salsa-beginners-newcastle@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270104T200000
+DTEND;TZID=Europe/London:20270104T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Dance City Salsa Beginners
+DESCRIPTION:Adult Monday salsa class\, next dated session 4 January 2027.\
+ nOrganiser: Dance City\nCheck with the organiser before you go: details c
+ hange. Book only through the organiser's own page.\nTo check: Address and
+  postcode needed\; 2027 term end date not shown\nListed on Forefoot Dance
+ : https://dance.forefoot.org/#ev-dance-city-salsa-beginners-newcastle
+LOCATION:Dance City Newcastle\, Newcastle
+URL:https://www.dancecity.co.uk/classes-workshops
+END:VEVENT
+BEGIN:VEVENT
+UID:salsabuena-monday-cardiff@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270104T193000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Salsabuena Mondays
+DESCRIPTION:Weekly Latin dance night with classes\, booked online by the n
+ ight.\nOrganiser: Salsabuena\nCheck with the organiser before you go: det
+ ails change. Book only through the organiser's own page.\nTo check: Postc
+ ode needed\; Confirm styles taught on this night\; Price from salsabuena.
+ co.uk\; no cash at the door\nListed on Forefoot Dance: https://dance.fore
+ foot.org/#ev-salsabuena-monday-cardiff
+LOCATION:Rhiwbina Rec Club\, Cardiff
+URL:https://bookwhen.com/salsabuena-classes
+END:VEVENT
+BEGIN:VEVENT
+UID:salsabuena-tuesday-cardiff@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270105T193000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Hot Latin Tuesdays
+DESCRIPTION:Weekly Latin dance night with classes\, booked online by the n
+ ight.\nOrganiser: Salsabuena\nCheck with the organiser before you go: det
+ ails change. Book only through the organiser's own page.\nTo check: Postc
+ ode needed\; Confirm styles taught on this night\; Price from salsabuena.
+ co.uk\; no cash at the door\nListed on Forefoot Dance: https://dance.fore
+ foot.org/#ev-salsabuena-tuesday-cardiff
+LOCATION:Upstairs at The Philharmonic\, Cardiff
+URL:https://bookwhen.com/salsabuena-classes
+END:VEVENT
+BEGIN:VEVENT
+UID:salsabuena-thursday-cardiff@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270107T190000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Latin Revolution Thursdays
+DESCRIPTION:Weekly Latin dance night with classes\, booked online by the n
+ ight.\nOrganiser: Salsabuena\nCheck with the organiser before you go: det
+ ails change. Book only through the organiser's own page.\nTo check: Postc
+ ode needed\; Confirm styles taught on this night\; Price from salsabuena.
+ co.uk\; no cash at the door\; salsabuena.co.uk also names O'Neills for Th
+ ursdays\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-salsabu
+ ena-thursday-cardiff
+LOCATION:Upstairs at Peppermint Bar\, Cardiff
+URL:https://bookwhen.com/salsabuena-classes
+END:VEVENT
+BEGIN:VEVENT
+UID:salsabuena-welcome-back-2027-01-08@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:SBK Welcome Back Party
+DESCRIPTION:New year salsa\, bachata and kizomba party in the city centre.
+ \nOrganiser: Salsabuena\nCheck with the organiser before you go: details 
+ change. Book only through the organiser's own page.\nTo check: Venue\, po
+ stcode and price needed\nListed on Forefoot Dance: https://dance.forefoot
+ .org/#ev-salsabuena-welcome-back-2027-01-08
+LOCATION:Cardiff
+URL:https://bookwhen.com/salsabuena-events
+END:VEVENT
+BEGIN:VEVENT
+UID:floridita-monday-crossbody-manchester@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270111T183000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Floridita Crossbody Salsa taster class
+DESCRIPTION:Weekly taster class\; the timetable resumes in the week of 11 
+ January 2027.\nOrganiser: Floridita Dance\nCheck with the organiser befor
+ e you go: details change. Book only through the organiser's own page.\nTo
+  check: End time needed\; Four-week beginner courses at 7pm: days and pri
+ ce not shown\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-fl
+ oridita-monday-crossbody-manchester
+LOCATION:OnBar\, 46 Canal Street\, M1 3WD\, Manchester
+URL:https://floriditadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:floridita-tuesday-bachata-manchester@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270112T183000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Floridita Bachata Fusion taster class
+DESCRIPTION:Weekly taster class\; the timetable resumes in the week of 11 
+ January 2027.\nOrganiser: Floridita Dance\nCheck with the organiser befor
+ e you go: details change. Book only through the organiser's own page.\nTo
+  check: End time needed\; Four-week beginner courses at 7pm: days and pri
+ ce not shown\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-fl
+ oridita-tuesday-bachata-manchester
+LOCATION:OnBar\, 46 Canal Street\, M1 3WD\, Manchester
+URL:https://floriditadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:floridita-thursday-cuban-manchester@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/London:20270114T183000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Floridita Cuban Salsa taster class
+DESCRIPTION:Weekly taster class\; the timetable resumes in the week of 11 
+ January 2027.\nOrganiser: Floridita Dance\nCheck with the organiser befor
+ e you go: details change. Book only through the organiser's own page.\nTo
+  check: End time needed\; Four-week beginner courses at 7pm: days and pri
+ ce not shown\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-fl
+ oridita-thursday-cuban-manchester
+LOCATION:Maracas\, 100 Chapel Street\, M3 5DW\, Manchester
+URL:https://floriditadance.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:noche-salsera-wednesdays-dublin@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Europe/Dublin:20270113T193000
+DTEND;TZID=Europe/Dublin:20270113T223000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Noche Salsera Wednesdays
+DESCRIPTION:Bachata and salsa classes at several levels\, then a social. F
+ ree beginner open day on 13 January 2027.\nOrganiser: Noche Salsera\nChec
+ k with the organiser before you go: details change. Book only through the
+  organiser's own page.\nTo check: Class prices needed\; Eircode taken fro
+ m the organiser's Meetup page\; Coordinates not found\nListed on Forefoot
+  Dance: https://dance.forefoot.org/#ev-noche-salsera-wednesdays-dublin
+LOCATION:Teachers' Club\, 36 Parnell Square West\, Dublin 1\, D01 T6V6\, D
+ ublin
+URL:https://www.nochesalsera.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-the-social-2027-01-17@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:The Social
+DESCRIPTION:Salsa social on selected Sundays\; further dates through Decem
+ ber 2027 are on the organiser's page.\nOrganiser: New York SBKZ Congress\
+ nCheck with the organiser before you go: details change. Book only throug
+ h the organiser's own page.\nTo check: Price not shown\; tickets online o
+ r at the door\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-n
+ yc-the-social-2027-01-17
+LOCATION:KTown Dance Studio\, 38 W 32nd St #404\, 10001\, New York
+URL:https://nysbkzcongress.com/about/thesocial/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-the-social-2027-02-21@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:The Social
+DESCRIPTION:Salsa social on selected Sundays\; further dates through Decem
+ ber 2027 are on the organiser's page.\nOrganiser: New York SBKZ Congress\
+ nCheck with the organiser before you go: details change. Book only throug
+ h the organiser's own page.\nTo check: Price not shown\; tickets online o
+ r at the door\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-n
+ yc-the-social-2027-02-21
+LOCATION:KTown Dance Studio\, 38 W 32nd St #404\, 10001\, New York
+URL:https://nysbkzcongress.com/about/thesocial/
+END:VEVENT
+BEGIN:VEVENT
+UID:la-lasbda-monday-intro-salsa@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=America/Los_Angeles:20270111T180000
+DTEND;TZID=America/Los_Angeles:20270111T185000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Intro to Salsa drop-in (Mondays)
+DESCRIPTION:Beginner drop-in class. Listed Mondays: 11 and 25 Jan\, 1\, 8 
+ and 22 Feb\, 1\, 8 and 15 Mar 2027.\nOrganiser: Los Angeles Salsa & Bacha
+ ta Dance Academy\nCheck with the organiser before you go: details change.
+  Book only through the organiser's own page.\nTo check: No class on 18 Ja
+ n or 15 Feb per listed dates\; Price not shown\nListed on Forefoot Dance:
+  https://dance.forefoot.org/#ev-la-lasbda-monday-intro-salsa
+LOCATION:LA Salsa & Bachata Dance Academy\, 1247 Lincoln Blvd\, Santa Moni
+ ca\, 90401\, Los Angeles
+URL:https://www.eventbrite.com/e/intro-to-salsa-drop-in-mondays-santa-moni
+ ca-salsa-class-tickets-2007060595269
+END:VEVENT
+BEGIN:VEVENT
+UID:la-salsa-united-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Salsa United 2027
+DESCRIPTION:Three day dance weekend\, 5 to 7 March 2027.\nOrganiser: Salsa
+  United LA\nCheck with the organiser before you go: details change. Book 
+ only through the organiser's own page.\nTo check: Start time and street a
+ ddress not shown\; Confirm which styles beyond salsa\nListed on Forefoot 
+ Dance: https://dance.forefoot.org/#ev-la-salsa-united-2027
+LOCATION:Sheraton Gateway Los Angeles (LAX)\, Los Angeles
+URL:https://www.salsaunitedla.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-noche-divina-2027-01-08@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Noche Divina: January Salsa Bachata Social
+DESCRIPTION:Monthly social on the 2nd Friday.\nOrganiser: Noche Divina\nCh
+ eck with the organiser before you go: details change. Book only through t
+ he organiser's own page.\nTo check: Start time and price not shown for th
+ is date\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-miami-n
+ oche-divina-2027-01-08
+LOCATION:Powerumba\, 16117 Biscayne Blvd\, North Miami Beach\, 33160\, Mia
+ mi
+URL:https://nochedivina.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-noche-divina-2027-02-12@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Noche Divina: February Salsa Bachata Social
+DESCRIPTION:Monthly social on the 2nd Friday.\nOrganiser: Noche Divina\nCh
+ eck with the organiser before you go: details change. Book only through t
+ he organiser's own page.\nTo check: Start time and price not shown for th
+ is date\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-miami-n
+ oche-divina-2027-02-12
+LOCATION:Powerumba\, 16117 Biscayne Blvd\, North Miami Beach\, 33160\, Mia
+ mi
+URL:https://nochedivina.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:toronto-tds-salsa-loves-bachata@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=America/Toronto:20270102T191500
+DTEND;TZID=America/Toronto:20270102T233000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Salsa Loves Bachata
+DESCRIPTION:Saturday night with two lessons and social dancing. Listed dat
+ es 2\, 9\, 16 and 23 January 2027.\nOrganiser: Toronto Dance Salsa\nCheck
+  with the organiser before you go: details change. Book only through the 
+ organiser's own page.\nTo check: Only dated to 23 January\nListed on Fore
+ foot Dance: https://dance.forefoot.org/#ev-toronto-tds-salsa-loves-bachat
+ a
+LOCATION:TDS Uptown Studio\, Empress Walk\, 5095 Yonge St\, 2nd floor\, No
+ rth York\, M2N 6Z4\, Toronto
+URL:https://torontodancesalsa.ca/parties-socials/
+END:VEVENT
+BEGIN:VEVENT
+UID:toronto-tds-sunday-salsalicious@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Sunday Salsalicious
+DESCRIPTION:Social dancing only\, no lessons.\nOrganiser: Toronto Dance Sa
+ lsa\nCheck with the organiser before you go: details change. Book only th
+ rough the organiser's own page.\nTo check: Confirm whether other styles a
+ re played\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-toron
+ to-tds-sunday-salsalicious
+LOCATION:TDS Uptown Studio\, Empress Walk\, 5095 Yonge St\, 2nd floor\, No
+ rth York\, M2N 6Z4\, Toronto
+URL:https://torontodancesalsa.ca/parties-socials/
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-bachata-viva-sun-outdoor@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Asia/Hong_Kong:20270103T163000
+DTEND;TZID=Asia/Hong_Kong:20270103T190000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Sunday outdoor bachata
+DESCRIPTION:Free intro at 4:30pm\, then open social outdoors. Good first s
+ tep for beginners.\nOrganiser: Bachata Viva HK\nCheck with the organiser 
+ before you go: details change. Book only through the organiser's own page
+ .\nTo check: Weekly from 8 Nov 2026\; check weather and holiday breaks\nL
+ isted on Forefoot Dance: https://dance.forefoot.org/#ev-hk-bachata-viva-s
+ un-outdoor
+LOCATION:Grand Staircase next to M+\, West Kowloon Cultural District\, Hon
+ g Kong
+URL:https://bachatahk.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-latin-connection-lips-wed@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Asia/Tokyo:20261230T193000
+DTEND;TZID=Asia/Tokyo:20261230T230000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:LIPS Wednesday Latin night\, Shibuya
+DESCRIPTION:Beginner lesson at 7:30pm\, party from 8:30pm. Some weeks focu
+ s on bachata.\nOrganiser: Latin Tokyo (Tokyo Latin Connection)\nCheck wit
+ h the organiser before you go: details change. Book only through the orga
+ niser's own page.\nTo check: End time shown only for 13 Jan\nListed on Fo
+ refoot Dance: https://dance.forefoot.org/#ev-tokyo-latin-connection-lips-
+ wed
+LOCATION:Event Lounge Warp Shibuya\, 7F Shibuya Brother Building\, 17-1 Ud
+ agawacho\, Shibuya\, Tokyo
+URL:https://meetup.com/tokyo-latin-connection-%E6%9D%B1%E4%BA%AC%E3%83%A9%
+ E3%83%86%E3%83%B3%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-armando-tuesday-class@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Asia/Tokyo:20270105T193000
+DTEND;TZID=Asia/Tokyo:20270105T213000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Cuban salsa Tuesdays\, Shinjuku
+DESCRIPTION:Weekly Cuban salsa lessons\, resuming 5 January after the year
+  end break.\nOrganiser: ARMANDO SALSA CUBANA\nCheck with the organiser be
+ fore you go: details change. Book only through the organiser's own page.\
+ nListed on Forefoot Dance: https://dance.forefoot.org/#ev-tokyo-armando-t
+ uesday-class
+LOCATION:Monkey Gym\, 1-4-13 Shinjuku\, Mizorogi No.2 Building 2F\, Shinju
+ ku-ku\, Tokyo
+URL:https://www.kokuchpro.com/event/373b2c2aaec7593128116c5093c00262
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-armando-fiesta-2027-01-08@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Armando Fiesta Cubana
+DESCRIPTION:Cuban salsa lesson followed by a party from 8:30pm.\nOrganiser
+ : ARMANDO SALSA CUBANA\nCheck with the organiser before you go: details c
+ hange. Book only through the organiser's own page.\nListed on Forefoot Da
+ nce: https://dance.forefoot.org/#ev-tokyo-armando-fiesta-2027-01-08
+LOCATION:Bar Quest Roppongi\, 5-3-1 Roppongi\, Reine Dai-2 Building 3F\, M
+ inato-ku\, Tokyo
+URL:https://www.kokuchpro.com/event/591ff9430495ba36d1495086d514fbd2
+END:VEVENT
+BEGIN:VEVENT
+UID:sydney-intl-bachata-festival-2027@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Sydney International Bachata Festival
+DESCRIPTION:Bachata festival\, 30 April to 2 May 2027.\nOrganiser: Dance A
+ mor\nCheck with the organiser before you go: details change. Book only th
+ rough the organiser's own page.\nTo check: Price and start time not shown
+ \; Organiser name taken from the site domain\; confirm\nListed on Forefoo
+ t Dance: https://dance.forefoot.org/#ev-sydney-intl-bachata-festival-2027
+LOCATION:West HQ\, 33 Railway St\, Rooty Hill NSW\, Sydney
+URL:https://www.danceamor.com.au/pages/sydney-international-bachata-festiv
+ al
+END:VEVENT
+BEGIN:VEVENT
+UID:melbourne-obsesion-latina-friday@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Australia/Melbourne:20270101T190000
+DURATION:PT390M
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Free Friday salsa and bachata\, South Melbourne
+DESCRIPTION:Beginner classes from 7pm and social from 9pm\, with a late La
+ tin party from 11pm.\nOrganiser: Obsesion Latina\nCheck with the organise
+ r before you go: details change. Book only through the organiser's own pa
+ ge.\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-melbourne-o
+ bsesion-latina-friday
+LOCATION:The Albion Rooftop\, 172 York St\, South Melbourne\, 3205\, Melbo
+ urne
+URL:https://www.eventbrite.com.au/e/free-salsa-bachata-classes-social-ever
+ y-friday-in-south-melbourne-tickets-2007884997077
+END:VEVENT
+BEGIN:VEVENT
+UID:melbourne-latin-obsession-2027-01-09@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Latin Obsession: bachata\, salsa and zouk room
+DESCRIPTION:Beginner classes then social\, with a separate zouk room.\nOrg
+ aniser: Obsesion Latina\nCheck with the organiser before you go: details 
+ change. Book only through the organiser's own page.\nListed on Forefoot D
+ ance: https://dance.forefoot.org/#ev-melbourne-latin-obsession-2027-01-09
+LOCATION:The Space Dance & Arts Centre\, 318 Chapel Street\, Prahran\, 318
+ 1\, Melbourne
+URL:https://www.eventbrite.com.au/e/latin-obsession-bachata-salsa-zouk-roo
+ m-sat-9th-jan-tickets-2007767485597
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-lct-monday-bachata@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Asia/Dubai:20270104T200000
+DTEND;TZID=Asia/Dubai:20270104T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Bachata Practice Night
+DESCRIPTION:Monday bachata practice for all levels.\nOrganiser: Latin Craz
+ y Tribe\nCheck with the organiser before you go: details change. Book onl
+ y through the organiser's own page.\nTo check: Dates listed to 1 Feb 2027
+ \; 11 Jan not listed\nListed on Forefoot Dance: https://dance.forefoot.or
+ g/#ev-dubai-lct-monday-bachata
+LOCATION:D World Dance Studio\, Cluster C\, JLT\, Dubai
+URL:https://www.latincrazytribe.com/parties
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-lct-caliente-wednesdays@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Asia/Dubai:20261230T203000
+DURATION:PT210M
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Caliente Wednesdays
+DESCRIPTION:Midweek Latin social.\nOrganiser: Latin Crazy Tribe\nCheck wit
+ h the organiser before you go: details change. Book only through the orga
+ niser's own page.\nTo check: 6 Jan not in listed dates\; Confirm styles p
+ layed\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-dubai-lct
+ -caliente-wednesdays
+LOCATION:TJs\, Taj Hotel JLT\, Jumeirah Lakes Towers\, Dubai
+URL:https://www.latincrazytribe.com/parties
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-lct-la-grande-friday@dance.forefoot.org
+DTSTAMP:20261229T115305Z
+DTSTART;TZID=Asia/Dubai:20270101T220000
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:La Grande Friday
+DESCRIPTION:Friday late night Latin social on the Palm.\nOrganiser: Latin 
+ Crazy Tribe\nCheck with the organiser before you go: details change. Book
+  only through the organiser's own page.\nTo check: 8 Jan not in listed da
+ tes\; Confirm styles played\nListed on Forefoot Dance: https://dance.fore
+ foot.org/#ev-dubai-lct-la-grande-friday
+LOCATION:SoBe Rooftop\, Palm Jumeirah\, Dubai
+URL:https://www.latincrazytribe.com/parties
 END:VEVENT
 END:VCALENDAR

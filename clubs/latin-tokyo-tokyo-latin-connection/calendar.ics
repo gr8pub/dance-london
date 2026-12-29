@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Latin Tokyo (Tokyo Latin Connection) (Forefoot Dance)
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:tokyo-latin-connection-lips-wed@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Asia/Tokyo:20261230T193000
+DTEND;TZID=Asia/Tokyo:20261230T230000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:LIPS Wednesday Latin night\, Shibuya
+DESCRIPTION:Beginner lesson at 7:30pm\, party from 8:30pm. Some weeks focu
+ s on bachata.\nOrganiser: Latin Tokyo (Tokyo Latin Connection)\nCheck wit
+ h the organiser before you go: details change. Book only through the orga
+ niser's own page.\nTo check: End time shown only for 13 Jan\nListed on Fo
+ refoot Dance: https://dance.forefoot.org/#ev-tokyo-latin-connection-lips-
+ wed
+LOCATION:Event Lounge Warp Shibuya\, 7F Shibuya Brother Building\, 17-1 Ud
+ agawacho\, Shibuya\, Tokyo
+URL:https://meetup.com/tokyo-latin-connection-%E6%9D%B1%E4%BA%AC%E3%83%A9%
+ E3%83%86%E3%83%B3%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3
+END:VEVENT
+END:VCALENDAR

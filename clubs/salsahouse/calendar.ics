@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SalsaHouse (Forefoot Dance)
+X-WR-TIMEZONE:Europe/Vienna
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:vienna-salsahouse-2027-01-12@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:SalsaHouse Season Opening Party
+DESCRIPTION:Tuesday salsa party with a bachata sensual floor from 21:00. N
+ o registration needed.\nOrganiser: SalsaHouse\nCheck with the organiser b
+ efore you go: details change. Book only through the organiser's own page.
+ \nListed on Forefoot Dance: https://dance.forefoot.org/#ev-vienna-salsaho
+ use-2027-01-12
+LOCATION:SalsaHouse\, Märzstraße 105\, Top 50/Hofhaus\, 1150\, Vienna
+URL:https://salsahouse.at/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-salsahouse-2027-01-19@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:SalsaHouse Neon Party
+DESCRIPTION:Tuesday salsa party with a bachata sensual floor from 21:00. N
+ o registration needed.\nOrganiser: SalsaHouse\nCheck with the organiser b
+ efore you go: details change. Book only through the organiser's own page.
+ \nListed on Forefoot Dance: https://dance.forefoot.org/#ev-vienna-salsaho
+ use-2027-01-19
+LOCATION:SalsaHouse\, Märzstraße 105\, Top 50/Hofhaus\, 1150\, Vienna
+URL:https://salsahouse.at/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-salsahouse-2027-01-26@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:SalsaHouse Punsch Party
+DESCRIPTION:Tuesday salsa party with a bachata sensual floor from 21:00. N
+ o registration needed.\nOrganiser: SalsaHouse\nCheck with the organiser b
+ efore you go: details change. Book only through the organiser's own page.
+ \nListed on Forefoot Dance: https://dance.forefoot.org/#ev-vienna-salsaho
+ use-2027-01-26
+LOCATION:SalsaHouse\, Märzstraße 105\, Top 50/Hofhaus\, 1150\, Vienna
+URL:https://salsahouse.at/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-salsahouse-2027-02-02@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:SalsaHouse Black and White Party
+DESCRIPTION:Tuesday salsa party with a bachata sensual floor from 21:00. N
+ o registration needed.\nOrganiser: SalsaHouse\nCheck with the organiser b
+ efore you go: details change. Book only through the organiser's own page.
+ \nListed on Forefoot Dance: https://dance.forefoot.org/#ev-vienna-salsaho
+ use-2027-02-02
+LOCATION:SalsaHouse\, Märzstraße 105\, Top 50/Hofhaus\, 1150\, Vienna
+URL:https://salsahouse.at/events/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bachata Viva HK (Forefoot Dance)
+X-WR-TIMEZONE:Asia/Hong_Kong
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Asia/Hong_Kong
+BEGIN:STANDARD
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:HKT
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hk-bachata-viva-sun-outdoor@dance.forefoot.org
+DTSTAMP:20261229T115304Z
+DTSTART;TZID=Asia/Hong_Kong:20270103T163000
+DTEND;TZID=Asia/Hong_Kong:20270103T190000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Sunday outdoor bachata
+DESCRIPTION:Free intro at 4:30pm\, then open social outdoors. Good first s
+ tep for beginners.\nOrganiser: Bachata Viva HK\nCheck with the organiser 
+ before you go: details change. Book only through the organiser's own page
+ .\nTo check: Weekly from 8 Nov 2026\; check weather and holiday breaks\nL
+ isted on Forefoot Dance: https://dance.forefoot.org/#ev-hk-bachata-viva-s
+ un-outdoor
+LOCATION:Grand Staircase next to M+\, West Kowloon Cultural District\, Hon
+ g Kong
+URL:https://bachatahk.com/
+END:VEVENT
+END:VCALENDAR
