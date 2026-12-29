@@ -678,155 +678,209 @@
   "checks": [],
   "kind": "oneoff"
  },
-{
- "id": "salsa-freedom-manchester",
- "title": "Salsa Freedom weekly classes",
- "organiser": "Salsa Freedom Manchester",
- "styles": [
-  "salsa",
-  "salsa-on2",
-  "bachata"
- ],
- "rule": {
-  "weekly": [
-   2,
-   3,
-   5,
-   6
-  ]
+ {
+  "id": "salsa-freedom-manchester",
+  "title": "Salsa Freedom weekly classes",
+  "organiser": "Salsa Freedom Manchester",
+  "styles": [
+   "salsa",
+   "salsa-on2",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": [
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  "start": "19:00",
+  "end": "21:00",
+  "detail": "Drop in, no partner or booking needed. Tuesday: salsa On2. Wednesday: salsa (runs to 9:20pm). Friday and Saturday: bachata and salsa.",
+  "venue": "The Castlefield Hotel",
+  "address": "Liverpool Road",
+  "postcode": "M3 4JR",
+  "city": "Manchester",
+  "price": "£12 a class, cash",
+  "discounts": [],
+  "link": "https://salsafreedom.co.uk/",
+  "checks": [
+   "Another listing site shows different Wednesday and Friday class times"
+  ],
+  "source": "Organiser's website, read 28 Dec 2026",
+  "kind": "series"
  },
- "start": "19:00",
- "end": "21:00",
- "detail": "Drop in, no partner or booking needed. Tuesday: salsa On2. Wednesday: salsa (runs to 9:20pm). Friday and Saturday: bachata and salsa.",
- "venue": "The Castlefield Hotel",
- "address": "Liverpool Road",
- "postcode": "M3 4JR",
- "city": "Manchester",
- "price": "£12 a class, cash",
- "discounts": [],
- "link": "https://salsafreedom.co.uk/",
- "checks": [
-  "Another listing site shows different Wednesday and Friday class times"
- ],
- "source": "Organiser's website, read 28 Dec 2026",
- "kind": "series"
-},
-{
- "id": "latin-roots-edinburgh",
- "title": "Latin Roots salsa and bachata classes",
- "organiser": "Latin Roots",
- "styles": [
-  "salsa",
-  "bachata"
- ],
- "rule": {
-  "weekly": [
-   1,
-   2,
-   3,
-   4
-  ]
+ {
+  "id": "latin-roots-edinburgh",
+  "title": "Latin Roots salsa and bachata classes",
+  "organiser": "Latin Roots",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "start": "19:00",
+  "end": "22:00",
+  "detail": "Courses by level, 45 minutes salsa and 45 minutes bachata. Beginners start in 4-week blocks (Tuesday or Wednesday 7 to 8:30pm, or Sunday 5 to 6:30pm), so check the next start date.",
+  "venue": "Shanghai Club, Le Monde Hotel",
+  "address": "16a George Street",
+  "postcode": "EH2 2PF",
+  "city": "Edinburgh",
+  "price": "Price on the organiser's site",
+  "discounts": [],
+  "link": "https://latinroots.co.uk/salsa-bachata-classes-edinburgh/",
+  "checks": [
+   "Holiday break dates not published"
+  ],
+  "source": "Organiser's website, read 28 Dec 2026",
+  "kind": "series"
  },
- "start": "19:00",
- "end": "22:00",
- "detail": "Courses by level, 45 minutes salsa and 45 minutes bachata. Beginners start in 4-week blocks (Tuesday or Wednesday 7 to 8:30pm, or Sunday 5 to 6:30pm), so check the next start date.",
- "venue": "Shanghai Club, Le Monde Hotel",
- "address": "16a George Street",
- "postcode": "EH2 2PF",
- "city": "Edinburgh",
- "price": "Price on the organiser's site",
- "discounts": [],
- "link": "https://latinroots.co.uk/salsa-bachata-classes-edinburgh/",
- "checks": [
-  "Holiday break dates not published"
- ],
- "source": "Organiser's website, read 28 Dec 2026",
- "kind": "series"
-},
-{
- "id": "balajo-mardi-paris",
- "title": "Mardis Salsa au Balajo",
- "organiser": "Le Balajo",
- "styles": [
-  "cuban",
-  "salsa",
-  "bachata",
-  "kizomba"
- ],
- "rule": {
-  "weekly": 2
+ {
+  "id": "balajo-mardi-paris",
+  "title": "Mardis Salsa au Balajo",
+  "organiser": "Le Balajo",
+  "styles": [
+   "cuban",
+   "salsa",
+   "bachata",
+   "kizomba"
+  ],
+  "rule": {
+   "weekly": 2
+  },
+  "start": "19:30",
+  "end": "02:00",
+  "detail": "Cuban salsa classes at 7:30pm (beginners) and 8:30pm (intermediate), then salsa, bachata and kizomba social.",
+  "venue": "Le Balajo",
+  "address": "9 rue de Lappe",
+  "postcode": "75011",
+  "city": "Paris",
+  "price": "€10 soft drink or €12 alcoholic, plus €2 cloakroom",
+  "discounts": [],
+  "link": "https://www.balajo.fr/mardis",
+  "checks": [
+   "The venue page gives both 9:30pm and 10pm for the social start"
+  ],
+  "source": "Venue's website, read 28 Dec 2026",
+  "kind": "series",
+  "lat": 48.854015,
+  "lng": 2.372152
  },
- "start": "19:30",
- "end": "02:00",
- "detail": "Cuban salsa classes at 7:30pm (beginners) and 8:30pm (intermediate), then salsa, bachata and kizomba social.",
- "venue": "Le Balajo",
- "address": "9 rue de Lappe",
- "postcode": "75011",
- "city": "Paris",
- "price": "€10 soft drink or €12 alcoholic, plus €2 cloakroom",
- "discounts": [],
- "link": "https://www.balajo.fr/mardis",
- "checks": [
-  "The venue page gives both 9:30pm and 10pm for the social start"
- ],
- "source": "Venue's website, read 28 Dec 2026",
- "kind": "series"
-},
-{
- "id": "agozar-friday-hk",
- "title": "Agozar Friday Salsa Fiesta",
- "organiser": "Agozar Dance Company",
- "styles": [
-  "salsa"
- ],
- "rule": {
-  "weekly": 5
+ {
+  "id": "agozar-friday-hk",
+  "title": "Agozar Friday Salsa Fiesta",
+  "organiser": "Agozar Dance Company",
+  "styles": [
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 5
+  },
+  "start": "19:30",
+  "end": "23:30",
+  "detail": "Classes early in the evening, then a salsa-only party.",
+  "venue": "DANCETRINITY Studio, 8/F Fung Woo Centre",
+  "address": "279-281 Des Voeux Road Central",
+  "postcode": "",
+  "city": "Hong Kong",
+  "price": "HK$150 party, HK$180 class only, HK$250 both",
+  "discounts": [],
+  "link": "https://www.agozar.com/",
+  "checks": [],
+  "source": "Organiser's website, read 28 Dec 2026; class-only and both prices from Salsa Vida",
+  "kind": "series"
  },
- "start": "19:30",
- "end": "23:30",
- "detail": "Classes early in the evening, then a salsa-only party.",
- "venue": "DANCETRINITY Studio, 8/F Fung Woo Centre",
- "address": "279-281 Des Voeux Road Central",
- "postcode": "",
- "city": "Hong Kong",
- "price": "HK$150 party, HK$180 class only, HK$250 both",
- "discounts": [],
- "link": "https://www.agozar.com/",
- "checks": [],
- "source": "Organiser's website, read 28 Dec 2026; class-only and both prices from Salsa Vida",
- "kind": "series"
-},
-{
- "id": "sbk-monday-singapore",
- "title": "SBK on Mondays",
- "organiser": "SBK Singapore",
- "styles": [
-  "salsa",
-  "salsa-on2",
-  "bachata",
-  "kizomba"
- ],
- "rule": {
-  "weekly": 1
+ {
+  "id": "sbk-monday-singapore",
+  "title": "SBK on Mondays",
+  "organiser": "SBK Singapore",
+  "styles": [
+   "salsa",
+   "salsa-on2",
+   "bachata",
+   "kizomba"
+  ],
+  "rule": {
+   "weekly": 1
+  },
+  "start": "20:00",
+  "end": "00:30",
+  "detail": "Open-level salsa and bachata workshops, then a social with a separate bachata room.",
+  "venue": "Midland House, level 7",
+  "address": "112 Middle Road",
+  "postcode": "188970",
+  "city": "Singapore",
+  "price": "About S$12 to S$25",
+  "discounts": [],
+  "link": "https://salsabachatasingapore.com/sbk/",
+  "checks": [
+   "Times and price are from a listing site, not the organiser"
+  ],
+  "source": "Salsa Vida listing, read 28 Dec 2026; venue confirmed on the organiser's site",
+  "kind": "series"
  },
- "start": "20:00",
- "end": "00:30",
- "detail": "Open-level salsa and bachata workshops, then a social with a separate bachata room.",
- "venue": "Midland House, level 7",
- "address": "112 Middle Road",
- "postcode": "188970",
- "city": "Singapore",
- "price": "About S$12 to S$25",
- "discounts": [],
- "link": "https://salsabachatasingapore.com/sbk/",
- "checks": [
-  "Times and price are from a listing site, not the organiser"
- ],
- "source": "Salsa Vida listing, read 28 Dec 2026; venue confirmed on the organiser's site",
- "kind": "series"
-},
- {"id": "sigue-bailando-2027-01-09", "title": "Sigue Bailando, Brighton", "organiser": "Salsa Zone", "styles": ["salsa", "cuban", "bachata", "kizomba"], "start": "18:30", "end": "00:00", "detail": "Monthly Saturday: class, then social dancing.", "venue": "Ralli Hall", "address": "81 Denmark Villas", "postcode": "BN3 3TH", "city": "Brighton", "price": "£10", "discounts": [], "link": "https://www.salsavida.com/fr/event/united-kingdom/england/brighton/sigue-bailando/", "checks": ["Times vary between dates: confirm with Salsa Zone"], "source": "Salsa Vida listing. Read 28 Dec 2026.", "kind": "", "date": "2027-01-09"},
- {"id": "sigue-bailando-2027-02-06", "title": "Sigue Bailando, Brighton", "organiser": "Salsa Zone", "styles": ["salsa", "cuban", "bachata", "kizomba"], "start": "18:30", "end": "00:00", "detail": "Monthly Saturday: class, then social dancing.", "venue": "Ralli Hall", "address": "81 Denmark Villas", "postcode": "BN3 3TH", "city": "Brighton", "price": "£10", "discounts": [], "link": "https://www.salsavida.com/fr/event/united-kingdom/england/brighton/sigue-bailando/", "checks": ["Times vary between dates: confirm with Salsa Zone"], "source": "Salsa Vida listing. Read 28 Dec 2026.", "kind": "", "date": "2027-02-06"},
+ {
+  "id": "sigue-bailando-2027-01-09",
+  "title": "Sigue Bailando, Brighton",
+  "organiser": "Salsa Zone",
+  "styles": [
+   "salsa",
+   "cuban",
+   "bachata",
+   "kizomba"
+  ],
+  "start": "18:30",
+  "end": "00:00",
+  "detail": "Monthly Saturday: class, then social dancing.",
+  "venue": "Ralli Hall",
+  "address": "81 Denmark Villas",
+  "postcode": "BN3 3TH",
+  "city": "Brighton",
+  "price": "£10",
+  "discounts": [],
+  "link": "https://www.salsavida.com/fr/event/united-kingdom/england/brighton/sigue-bailando/",
+  "checks": [
+   "Times vary between dates: confirm with Salsa Zone"
+  ],
+  "source": "Salsa Vida listing. Read 28 Dec 2026.",
+  "kind": "",
+  "date": "2027-01-09"
+ },
+ {
+  "id": "sigue-bailando-2027-02-06",
+  "title": "Sigue Bailando, Brighton",
+  "organiser": "Salsa Zone",
+  "styles": [
+   "salsa",
+   "cuban",
+   "bachata",
+   "kizomba"
+  ],
+  "start": "18:30",
+  "end": "00:00",
+  "detail": "Monthly Saturday: class, then social dancing.",
+  "venue": "Ralli Hall",
+  "address": "81 Denmark Villas",
+  "postcode": "BN3 3TH",
+  "city": "Brighton",
+  "price": "£10",
+  "discounts": [],
+  "link": "https://www.salsavida.com/fr/event/united-kingdom/england/brighton/sigue-bailando/",
+  "checks": [
+   "Times vary between dates: confirm with Salsa Zone"
+  ],
+  "source": "Salsa Vida listing. Read 28 Dec 2026.",
+  "kind": "",
+  "date": "2027-02-06"
+ },
  {
   "city": "Edinburgh",
   "discounts": [],
@@ -962,5 +1016,235 @@
   "venue": "La Belle Angele",
   "address": "11 Hastie's Close",
   "postcode": "EH1 1HJ"
+ },
+ {
+  "id": "noche-habanera-gentilly",
+  "title": "Noche Habanera: Cuban salsa Tuesdays",
+  "organiser": "Salsa Paris Night",
+  "styles": [
+   "cuban",
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 2,
+   "from": "2026-12-29"
+  },
+  "start": "19:00",
+  "end": "23:30",
+  "detail": "Cuban salsa class 7:30pm to 8:30pm, then social dancing.",
+  "venue": "JO&JOE Paris Gentilly",
+  "address": "89-93 avenue Paul Vaillant Couturier, Gentilly",
+  "postcode": "94250",
+  "city": "Paris",
+  "lat": 48.816421,
+  "lng": 2.338317,
+  "price": "Class €8 online or €12 on the door; social free",
+  "discounts": [],
+  "link": "https://salsaparisnight.com/havana-social-paris/noche-habanera",
+  "checks": [
+   "Some dates run later than 11:30pm and some fall on a Monday"
+  ],
+  "source": "Organiser's website (copy from October 2026), read 29 Dec 2026",
+  "kind": "series"
+ },
+ {
+  "id": "cubana-cafe-mardi",
+  "title": "Salsa Tuesdays at Cubana Café",
+  "organiser": "Cubana Café",
+  "styles": [
+   "cuban",
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 2,
+   "from": "2027-01-05"
+  },
+  "start": "20:00",
+  "detail": "Free beginners' salsa lesson from 8pm with a Cuban bar and restaurant atmosphere.",
+  "venue": "Cubana Café",
+  "address": "45-47 rue Vavin",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": 48.842699,
+  "lng": 2.328893,
+  "price": "Free beginners' lesson; drinks paid",
+  "discounts": [],
+  "link": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/319766-cubana-cafe-bar-restaurant-fumoir-montparnasse-paris-6",
+  "checks": [
+   "January dates not yet published",
+   "Finish time not published"
+  ],
+  "source": "Venue's sponsored announcements for autumn 2026, read 29 Dec 2026",
+  "kind": "series"
+ },
+ {
+  "id": "cafe-oz-jeudi-paris",
+  "title": "Thursday Cuban salsa at Café Oz Châtelet",
+  "organiser": "Café Oz Châtelet",
+  "styles": [
+   "cuban",
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 4,
+   "from": "2027-01-07"
+  },
+  "start": "20:00",
+  "end": "00:45",
+  "detail": "Classes at 8pm and 9pm, then Cuban salsa social.",
+  "venue": "Café Oz Châtelet",
+  "address": "18 rue Saint-Denis",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": 48.859381,
+  "lng": 2.347964,
+  "price": "Free",
+  "discounts": [],
+  "link": "https://salsa-paris.fr/agenda/jeudi-soiree-salsa-cafe-oz-chatelet/",
+  "checks": [
+   "Not confirmed on the venue's own page",
+   "Finish time given as 12:45am or 1am"
+  ],
+  "source": "Third-party Paris salsa listings, read 29 Dec 2026",
+  "kind": "series"
+ },
+ {
+  "id": "rosa-bonheur-asnieres-dimanche",
+  "title": "Sunday SBK at Rosa Bonheur à l'Ouest",
+  "organiser": "Rosa Bonheur with Baky Salsa Dance",
+  "styles": [
+   "salsa",
+   "bachata",
+   "kizomba"
+  ],
+  "rule": {
+   "weekly": 0,
+   "from": "2027-01-10"
+  },
+  "start": "17:30",
+  "end": "22:00",
+  "detail": "Lessons and salsa, bachata and kizomba social on the barge.",
+  "venue": "Rosa Bonheur à l'Ouest",
+  "address": "20 quai du Docteur Dervaux, Asnières-sur-Seine",
+  "postcode": "92600",
+  "city": "Paris",
+  "lat": 48.904323,
+  "lng": 2.286714,
+  "price": "Free",
+  "discounts": [],
+  "link": "https://www.rosabonheur.fr/rosa-a-louest",
+  "checks": [
+   "Venue closed for holidays 21 December to 7 January",
+   "Times and free entry from third-party listings"
+  ],
+  "source": "Venue's website, read 29 Dec 2026",
+  "kind": "series"
+ },
+ {
+  "id": "havana-prestige-2026-12-30",
+  "title": "Havana Prestige, full black Cuban salsa night",
+  "organiser": "Salsa Paris Night",
+  "styles": [
+   "cuban",
+   "salsa"
+  ],
+  "date": "2026-12-30",
+  "start": "19:30",
+  "end": "02:00",
+  "detail": "Lesson 7:30pm, party from 8:30pm. Full black dress code. Book online: no door sales, 200 places.",
+  "venue": "Hôtel Mercure Paris Vaugirard",
+  "address": "69 boulevard Victor",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": 48.833061,
+  "lng": 2.287973,
+  "price": "€16 online until 29 December, €18 on 30 December; drinks not included",
+  "discounts": [],
+  "link": "https://salsaparisnight.com/havana-prestige",
+  "checks": [],
+  "source": "Organiser's website, read 29 Dec 2026",
+  "kind": "oneoff"
+ },
+ {
+  "id": "cabaret-sauvage-nye-2026",
+  "title": "Nouvel An Latino at Cabaret Sauvage",
+  "organiser": "Cabaret Sauvage",
+  "styles": [
+   "salsa",
+   "bachata",
+   "reggaeton",
+   "merengue"
+  ],
+  "date": "2026-12-31",
+  "start": "22:00",
+  "end": "05:30",
+  "detail": "New Year's Eve with live salsa, DJs and shows.",
+  "venue": "Cabaret Sauvage",
+  "address": "59 boulevard Macdonald",
+  "postcode": "75019",
+  "city": "Paris",
+  "lat": 48.89732,
+  "lng": 2.389018,
+  "price": "€40 to €50 plus booking fee",
+  "discounts": [],
+  "link": "https://shotgun.live/fr/events/nouvel-an-latino-du-cabaret-sauvage-feliz-ano-2027",
+  "checks": [
+   "Check ticket availability"
+  ],
+  "source": "Organiser's ticket page and listings, read 29 Dec 2026",
+  "kind": "oneoff"
+ },
+ {
+  "id": "paris-salsa-atelier-2027",
+  "title": "Paris Salsa Atelier Festival",
+  "organiser": "Salsa4Every1 France",
+  "styles": [
+   "salsa"
+  ],
+  "date": "2027-02-26",
+  "until": "2027-02-28",
+  "start": "17:00",
+  "end": "03:00",
+  "detail": "Second edition: workshops, shows and parties over the weekend.",
+  "venue": "Salle Colonne",
+  "address": "94 boulevard Auguste Blanqui",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": 48.831051,
+  "lng": 2.345102,
+  "price": "Full passes €120 to €220",
+  "discounts": [],
+  "link": "https://www.helloasso.com/associations/salsa4every1-france/evenements/paris-salsa-atelier-festival",
+  "checks": [],
+  "source": "Organiser's ticket page, read 29 Dec 2026",
+  "kind": "festival"
+ },
+ {
+  "id": "paris-salsa-congress-2027",
+  "title": "Paris International Salsa Congress, 10th edition",
+  "organiser": "PISC",
+  "styles": [
+   "salsa",
+   "bachata",
+   "zouk"
+  ],
+  "date": "2027-04-06",
+  "until": "2027-04-12",
+  "start": "19:00",
+  "detail": "Salsa congress with a second room for bachata, zouk and konpa.",
+  "venue": "La Palmeraie",
+  "address": "20 rue du Colonel Pierre Avia",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": 48.83002,
+  "lng": 2.275688,
+  "price": "See the organiser's ticket page",
+  "discounts": [],
+  "link": "https://www.billetweb.fr/paris-international-salsa-congress-2027",
+  "checks": [
+   "Start time differs between listings"
+  ],
+  "source": "Organiser's ticket page, read 29 Dec 2026",
+  "kind": "festival"
  }
 ]
