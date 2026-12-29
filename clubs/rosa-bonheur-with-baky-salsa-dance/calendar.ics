@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forefoot//dance calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rosa Bonheur with Baky Salsa Dance (Forefoot Dance)
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:rosa-bonheur-asnieres-dimanche@dance.forefoot.org
+DTSTAMP:20261229T002132Z
+DTSTART;TZID=Europe/Paris:20270110T173000
+DTEND;TZID=Europe/Paris:20270110T220000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Sunday SBK at Rosa Bonheur à l'Ouest
+DESCRIPTION:Lessons and salsa\, bachata and kizomba social on the barge.\n
+ Organiser: Rosa Bonheur with Baky Salsa Dance\nCheck with the organiser b
+ efore you go: details change. Book only through the organiser's own page.
+ \nTo check: Venue closed for holidays 21 December to 7 January\; Times an
+ d free entry from third-party listings\nListed on Forefoot Dance: https:/
+ /dance.forefoot.org/#ev-rosa-bonheur-asnieres-dimanche
+LOCATION:Rosa Bonheur à l'Ouest\, 20 quai du Docteur Dervaux\, Asnières-
+ sur-Seine\, 92600\, Paris
+URL:https://www.rosabonheur.fr/rosa-a-louest
+END:VEVENT
+END:VCALENDAR

@@ -8,6 +8,9 @@ Every listing says where its details came from and when they were checked. Alway
 - [Agozar Dance Company](https://dance.forefoot.org/clubs/agozar-dance-company/): 1 regular session, 279-281 Des Voeux Road Central
 - [Bachata Tuesdays](https://dance.forefoot.org/clubs/bachata-tuesdays/): 1 regular session, Vauxhall
 - [BOS Dance](https://dance.forefoot.org/clubs/bos-dance/): 3 regular sessions, 300 Strand, 80 Leadenhall Street
+- [Cabaret Sauvage](https://dance.forefoot.org/clubs/cabaret-sauvage/): 1 regular session, 59 boulevard Macdonald
+- [Café Oz Châtelet](https://dance.forefoot.org/clubs/caf-oz-ch-telet/): 1 regular session, 18 rue Saint-Denis
+- [Cubana Café](https://dance.forefoot.org/clubs/cubana-caf/): 1 regular session, 45-47 rue Vavin
 - [Dominican Touch Academy](https://dance.forefoot.org/clubs/dominican-touch-academy/): 2 regular sessions, Camden Town, Shoreditch
 - [East London Bachata](https://dance.forefoot.org/clubs/east-london-bachata/): 2 regular sessions, Blackheath, Canary Wharf
 - [Fadi K](https://dance.forefoot.org/clubs/fadi-k/): 1 regular session
@@ -18,10 +21,14 @@ Every listing says where its details came from and when they were checked. Alway
 - [Le Balajo](https://dance.forefoot.org/clubs/le-balajo/): 1 regular session, 9 rue de Lappe
 - [London Loves Bachata and Bachata Musketeers](https://dance.forefoot.org/clubs/london-loves-bachata-and-bachata-musketeers/): 1 regular session, 10 Beak St
 - [Orlando OG](https://dance.forefoot.org/clubs/orlando-og/): 1 regular session, 47 Hanover Street
+- [PISC](https://dance.forefoot.org/clubs/pisc/): 1 regular session, 20 rue du Colonel Pierre Avia
 - [Ritmo Latino Dance Studio](https://dance.forefoot.org/clubs/ritmo-latino-dance-studio/): 3 regular sessions, Albert Embankment, Vauxhall
+- [Rosa Bonheur with Baky Salsa Dance](https://dance.forefoot.org/clubs/rosa-bonheur-with-baky-salsa-dance/): 1 regular session, Asnières-sur-Seine
 - [Rumba Latina UK](https://dance.forefoot.org/clubs/rumba-latina-uk/): 1 regular session, 12-18 Ragstone Street
 - [Salsa Freedom Manchester](https://dance.forefoot.org/clubs/salsa-freedom-manchester/): 1 regular session, Liverpool Road
+- [Salsa Paris Night](https://dance.forefoot.org/clubs/salsa-paris-night/): 2 regular sessions, 69 boulevard Victor, Gentilly
 - [Salsa Zone](https://dance.forefoot.org/clubs/salsa-zone/): 2 regular sessions, 81 Denmark Villas
+- [Salsa4Every1 France](https://dance.forefoot.org/clubs/salsa4every1-france/): 1 regular session, 94 boulevard Auguste Blanqui
 - [Salsateca Dance School](https://dance.forefoot.org/clubs/salsateca-dance-school/): 1 regular session, Moorgate
 - [Sambroso Sambroso](https://dance.forefoot.org/clubs/sambroso-sambroso/): 1 regular session, East London
 - [SBK Singapore](https://dance.forefoot.org/clubs/sbk-singapore/): 1 regular session, 112 Middle Road
