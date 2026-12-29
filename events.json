@@ -280,27 +280,25 @@
  },
  {
   "id": "timba-casino",
-  "title": "Timba y Casino, first night of 2027",
+  "title": "Timba y Casino, January 2027",
   "organiser": "Timba y Casino",
   "styles": [
    "cuban",
    "timba"
   ],
   "date": "2027-01-30",
-  "start": "",
-  "end": "",
-  "detail": "",
-  "venue": "",
-  "address": "",
-  "postcode": "",
+  "start": "20:00",
+  "end": "02:00",
+  "detail": "A new year, more music, more dancing, more memories to make. Familiar face or new to Timba y Casino, there's a place for you on the floor. Doors 7:30pm, class with Oscle Orduñez 8 to 9pm, then social dancing to 2am with DJs Rich, RicaFed and Sandylicious. Hosted by Richard and Sandra Fallon. Ages 18+.",
+  "venue": "Guy's Bar, Boland House, Guy's Campus",
+  "address": "St Thomas Street",
+  "postcode": "SE1 9RT",
   "city": "London",
-  "price": "",
+  "price": "£7 early bird to 17 Jan, £9 to 24 Jan, £11 online to midday on 30 Jan, £15 on the door",
   "discounts": [],
-  "link": "https://timbaycasino.com",
-  "checks": [
-   "Only the date and website were in the video"
-  ],
-  "source": "WhatsApp video",
+  "link": "https://www.eventbrite.co.uk/e/timba-y-casino-january-27-edition-tickets-2006383849103",
+  "checks": [],
+  "source": "Organiser's announcement, and the Eventbrite page read 29 Dec 2026",
   "kind": "oneoff"
  },
  {
