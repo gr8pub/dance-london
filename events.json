@@ -299,7 +299,9 @@
   "link": "https://www.eventbrite.co.uk/e/timba-y-casino-january-27-edition-tickets-2006383849103",
   "checks": [],
   "source": "Organiser's announcement, and the Eventbrite page read 29 Dec 2026",
-  "kind": "oneoff"
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
  },
  {
   "id": "incognito-course",
@@ -1294,6 +1296,1920 @@
    "Some class tickets were nearly sold out on 29 Dec"
   ],
   "source": "Organiser's Fienta page, read 29 Dec 2026",
-  "kind": "oneoff"
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "berlin-havanna-weekly",
+  "title": "Salsa and bachata nights at Havanna",
+  "organiser": "Havanna Berlin",
+  "styles": [
+   "salsa",
+   "bachata",
+   "kizomba",
+   "reggaeton"
+  ],
+  "rule": {
+   "weekly": [
+    3,
+    5,
+    6
+   ]
+  },
+  "start": "",
+  "end": "",
+  "detail": "Club with three dance floors, open Wednesdays from 20:00 and Fridays and Saturdays from 22:00, open end. Also plays non-Latin music.",
+  "venue": "Havanna",
+  "address": "Hauptstr. 30, Berlin-Schöneberg",
+  "postcode": "10827",
+  "city": "Berlin",
+  "tz": "Europe/Berlin",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.havanna-berlin.de/",
+  "checks": [
+   "Start time differs: Wednesday 20:00, Friday and Saturday 22:00",
+   "Entry price not on page"
+  ],
+  "source": "https://www.havanna-berlin.de/, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "berlin-soda-social-club",
+  "title": "Soda Social Club",
+  "organiser": "Soda Club Berlin",
+  "styles": [
+   "salsa",
+   "bachata",
+   "kizomba",
+   "rueda"
+  ],
+  "rule": {
+   "weekly": [
+    4,
+    0
+   ]
+  },
+  "start": "19:00",
+  "end": "",
+  "detail": "Lesson 19:00 to 20:00, then social from 20:00 on Thursdays and Sundays. Rueda is on Sundays; 18+.",
+  "venue": "Soda Club",
+  "address": "Schönhauser Allee 36",
+  "postcode": "10435",
+  "city": "Berlin",
+  "tz": "Europe/Berlin",
+  "price": "€8 (party-only entry includes a €3 drink voucher)",
+  "discounts": [],
+  "link": "https://www.soda-berlin.de/soda-social-club",
+  "checks": [
+   "Address and the 3 Jan 2027 date come from https://www.soda-berlin.de/"
+  ],
+  "source": "https://www.soda-berlin.de/soda-social-club, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "berlin-salsacongress-2027",
+  "title": "Berlin Salsacongress 2027",
+  "organiser": "Berlin Salsacongress",
+  "styles": [
+   "salsa"
+  ],
+  "date": "2027-08-26",
+  "start": "",
+  "end": "",
+  "detail": "Four-day salsa congress, 26 to 29 August 2027.",
+  "venue": "Tempodrom",
+  "address": "Möckernstrasse 10",
+  "postcode": "10963",
+  "city": "Berlin",
+  "tz": "Europe/Berlin",
+  "price": "Passes from €79; 3 Day Basic €179",
+  "discounts": [],
+  "link": "https://berlinsalsacongress.co/",
+  "checks": [
+   "Prices rise over time",
+   "Other styles on the programme not confirmed"
+  ],
+  "source": "https://berlinsalsacongress.co/ and /tickets, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "berlin-salsa-festival-2027",
+  "title": "Berlin Salsa Festival: Fiesta Elegante",
+  "organiser": "Fiesta Elegante",
+  "styles": [
+   "salsa"
+  ],
+  "date": "2027-04-02",
+  "start": "15:00",
+  "end": "",
+  "detail": "Weekend festival from Friday 2 April to the early hours of Monday 5 April 2027.",
+  "venue": "MOA Berlin Conference Hotel",
+  "address": "Stephanstraße 41",
+  "postcode": "10559",
+  "city": "Berlin",
+  "tz": "Europe/Berlin",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.tickettailor.com/events/fiestaelegante/2145580",
+  "checks": [
+   "Ticket page header shows postcode 10118, body shows 10559",
+   "Price not shown"
+  ],
+  "source": "https://www.tickettailor.com/events/fiestaelegante/2145580, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "amsterdam-club-mystique-fridays",
+  "title": "Club Mystique Fridays",
+  "organiser": "Salsa4Fun",
+  "styles": [
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 5,
+   "from": "2027-01-15"
+  },
+  "start": "21:00",
+  "end": "00:00",
+  "detail": "Friday latin party at the Salsa4Fun school in Amsterdam Noord, resuming 15 January 2027. Some nights add a short workshop.",
+  "venue": "Salsa4Fun",
+  "address": "Klaprozenweg 19a",
+  "postcode": "1032 KK",
+  "city": "Amsterdam",
+  "tz": "Europe/Amsterdam",
+  "price": "From €7",
+  "discounts": [],
+  "link": "https://salsa4fun.com/events/",
+  "checks": [
+   "Dates listed to 26 March 2027; styles beyond salsa and rueda not stated"
+  ],
+  "source": "https://salsa4fun.com/events/, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "amsterdam-international-salsa-festival-2027",
+  "title": "Amsterdam International Salsa Festival",
+  "organiser": "Amsterdam International Salsa Festival",
+  "styles": [
+   "salsa"
+  ],
+  "date": "2027-02-25",
+  "start": "",
+  "end": "",
+  "detail": "Salsa-only festival, 25 to 28 February 2027, with socials running late.",
+  "venue": "De Koning",
+  "address": "",
+  "postcode": "",
+  "city": "Amsterdam",
+  "tz": "Europe/Amsterdam",
+  "price": "Full pass €200 until 31 Dec 2026, €230 at the door; party tickets €35 to €45",
+  "discounts": [],
+  "link": "https://amsterdam.internationalsalsafestival.com/",
+  "checks": [
+   "Venue street address and postcode needed"
+  ],
+  "source": "https://amsterdam.internationalsalsafestival.com/ and /tickets/, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "amsterdam-bachatabox-weekender-jan-2027",
+  "title": "Bachatabox Weekender",
+  "organiser": "Bachatabox",
+  "styles": [
+   "bachata"
+  ],
+  "date": "2027-01-01",
+  "start": "20:00",
+  "end": "",
+  "detail": "Bachata weekender from 1 to 3 January 2027.",
+  "venue": "CanDance Studios",
+  "address": "Isolatorweg 28",
+  "postcode": "1014 AS",
+  "city": "Amsterdam",
+  "tz": "Europe/Amsterdam",
+  "price": "",
+  "discounts": [],
+  "link": "https://bachatabox.nl/",
+  "checks": [
+   "Page title says Jan 1-2 but end date listed is 3 Jan",
+   "Price not shown",
+   "Address comes from https://candance.nl/en/dance-calendar-amsterdam"
+  ],
+  "source": "https://bachatabox.nl/, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "barcelona-kalalu-social-2027-01-15",
+  "title": "Evento Social at Kalalú",
+  "organiser": "Kalalú Sentimiento",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "date": "2027-01-15",
+  "start": "21:00",
+  "end": "",
+  "detail": "Friday social with salsa, bachata and more in El Clot.",
+  "venue": "Kalalú",
+  "address": "C/ Bassols 4",
+  "postcode": "08026",
+  "city": "Barcelona",
+  "tz": "Europe/Madrid",
+  "price": "€8; €3 members",
+  "discounts": [],
+  "link": "https://kalalusentimiento.com/",
+  "checks": [
+   "Poster marked provisional"
+  ],
+  "source": "https://kalalusentimiento.com/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "barcelona-bd-congress-2027",
+  "title": "Barcelona Dance Congress",
+  "organiser": "BD Congress",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "date": "2027-04-02",
+  "start": "",
+  "end": "",
+  "detail": "Bachata and salsa congress, 2 to 4 April 2027, on the coast about 50 minutes from Barcelona.",
+  "venue": "Hotel Don Ángel",
+  "address": "Paseo Marítimo s/n",
+  "postcode": "08398",
+  "city": "Santa Susanna",
+  "tz": "Europe/Madrid",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.bdcongress.com/",
+  "checks": [
+   "Outside Barcelona city",
+   "Price not shown"
+  ],
+  "source": "https://www.bdcongress.com/, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "lisbon-kizombada-festival-2027",
+  "title": "Kizombada: The Kizomba Festival",
+  "organiser": "Kizombada",
+  "styles": [
+   "kizomba"
+  ],
+  "date": "2027-06-10",
+  "start": "15:00",
+  "end": "",
+  "detail": "Kizomba festival from 10 to 13 June 2027 in Santos.",
+  "venue": "Jazzy Dance Studios, Santos",
+  "address": "",
+  "postcode": "",
+  "city": "Lisbon",
+  "tz": "Europe/Lisbon",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.tickettailor.com/events/kizombada/2266473",
+  "checks": [
+   "Street address needed; page gives postcode 1600-207, which does not match other Santos listings (1200-109)",
+   "Price not shown"
+  ],
+  "source": "https://www.tickettailor.com/events/kizombada/2266473, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "rome-mambo-italiano-2027",
+  "title": "Mambo Italiano Rome",
+  "organiser": "The Dance House",
+  "styles": [
+   "salsa"
+  ],
+  "date": "2027-04-01",
+  "start": "",
+  "end": "",
+  "detail": "Mambo festival, 1 to 4 April 2027.",
+  "venue": "",
+  "address": "",
+  "postcode": "",
+  "city": "Rome",
+  "tz": "Europe/Rome",
+  "price": "Parties passes from €180; full pass €220",
+  "discounts": [],
+  "link": "https://thedancehouse.eu/product-category/rome/",
+  "checks": [
+   "Venue and address needed",
+   "Styles taken from the event name"
+  ],
+  "source": "https://thedancehouse.eu/product-category/rome/, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "milan-camana-fri-sat",
+  "title": "Friday and Saturday latin nights at Camana",
+  "organiser": "Camana Club",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": [
+    5,
+    6
+   ]
+  },
+  "start": "22:30",
+  "end": "",
+  "detail": "Salsa and bachata dancing on Fridays and Saturdays in Buccinasco, just outside Milan.",
+  "venue": "Camana Club",
+  "address": "Via Palermo 10, Buccinasco",
+  "postcode": "20090",
+  "city": "Milan",
+  "tz": "Europe/Rome",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.camanaclub.it/en/",
+  "checks": [
+   "General entry price unclear; one Friday shows €12 with drink"
+  ],
+  "source": "https://www.camanaclub.it/en/, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "milan-camana-domingo-latino",
+  "title": "Domingo Latino at Camana",
+  "organiser": "Camana Club",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 0
+  },
+  "start": "21:00",
+  "end": "",
+  "detail": "Sunday music from 21:00, dancing from 21:30, with a buffet dinner beforehand from 19:30. In Buccinasco, just outside Milan.",
+  "venue": "Camana Club",
+  "address": "Via Palermo 10, Buccinasco",
+  "postcode": "20090",
+  "city": "Milan",
+  "tz": "Europe/Rome",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.camanaclub.it/en/",
+  "checks": [
+   "Price not confirmed"
+  ],
+  "source": "https://www.camanaclub.it/en/, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "milan-big-international-2027",
+  "title": "BIG International Milan",
+  "organiser": "BIG Salsa Festival",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "date": "2027-03-26",
+  "start": "13:00",
+  "end": "",
+  "detail": "Salsa and bachata festival from 26 March to the early hours of 29 March 2027.",
+  "venue": "Crowne Plaza San Donato Milanese",
+  "address": "Via K. Adenauer 3, San Donato Milanese",
+  "postcode": "20097",
+  "city": "Milan",
+  "tz": "Europe/Rome",
+  "price": "€25 to €170; full pass €170, plus fee",
+  "discounts": [],
+  "link": "https://www.bigsalsafestival.com/event-details/big-international-milan-italy-eur-currency-1",
+  "checks": [],
+  "source": "https://www.bigsalsafestival.com/event-details/big-international-milan-italy-eur-currency-1, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "milan-sensual-congress-2027",
+  "title": "Milano Sensual Congress",
+  "organiser": "Milano Sensual Congress",
+  "styles": [
+   "bachata-sensual",
+   "bachata-dominican"
+  ],
+  "date": "2027-11-19",
+  "start": "",
+  "end": "",
+  "detail": "Bachata congress, 19 to 21 November 2027, in Cavenago di Brianza outside Milan.",
+  "venue": "Devero Hotel, Cavenago di Brianza",
+  "address": "",
+  "postcode": "",
+  "city": "Milan",
+  "tz": "Europe/Rome",
+  "price": "Early bird full pass €110 to 31 January",
+  "discounts": [],
+  "link": "https://milanosensualcongress.com/",
+  "checks": [
+   "Street address needed"
+  ],
+  "source": "https://milanosensualcongress.com/, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "vienna-salsahouse-2027-01-12",
+  "title": "SalsaHouse Season Opening Party",
+  "organiser": "SalsaHouse",
+  "styles": [
+   "salsa",
+   "bachata-sensual"
+  ],
+  "date": "2027-01-12",
+  "start": "20:15",
+  "end": "22:30",
+  "detail": "Tuesday salsa party with a bachata sensual floor from 21:00. No registration needed.",
+  "venue": "SalsaHouse",
+  "address": "Märzstraße 105, Top 50/Hofhaus",
+  "postcode": "1150",
+  "city": "Vienna",
+  "tz": "Europe/Vienna",
+  "price": "€7",
+  "discounts": [],
+  "link": "https://salsahouse.at/events/",
+  "checks": [],
+  "source": "https://salsahouse.at/events/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "vienna-salsahouse-2027-01-19",
+  "title": "SalsaHouse Neon Party",
+  "organiser": "SalsaHouse",
+  "styles": [
+   "salsa",
+   "bachata-sensual"
+  ],
+  "date": "2027-01-19",
+  "start": "20:15",
+  "end": "22:30",
+  "detail": "Tuesday salsa party with a bachata sensual floor from 21:00. No registration needed.",
+  "venue": "SalsaHouse",
+  "address": "Märzstraße 105, Top 50/Hofhaus",
+  "postcode": "1150",
+  "city": "Vienna",
+  "tz": "Europe/Vienna",
+  "price": "€7",
+  "discounts": [],
+  "link": "https://salsahouse.at/events/",
+  "checks": [],
+  "source": "https://salsahouse.at/events/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "vienna-salsahouse-2027-01-26",
+  "title": "SalsaHouse Punsch Party",
+  "organiser": "SalsaHouse",
+  "styles": [
+   "salsa",
+   "bachata-sensual"
+  ],
+  "date": "2027-01-26",
+  "start": "20:15",
+  "end": "22:30",
+  "detail": "Tuesday salsa party with a bachata sensual floor from 21:00. No registration needed.",
+  "venue": "SalsaHouse",
+  "address": "Märzstraße 105, Top 50/Hofhaus",
+  "postcode": "1150",
+  "city": "Vienna",
+  "tz": "Europe/Vienna",
+  "price": "€7",
+  "discounts": [],
+  "link": "https://salsahouse.at/events/",
+  "checks": [],
+  "source": "https://salsahouse.at/events/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "vienna-salsahouse-2027-02-02",
+  "title": "SalsaHouse Black and White Party",
+  "organiser": "SalsaHouse",
+  "styles": [
+   "salsa",
+   "bachata-sensual"
+  ],
+  "date": "2027-02-02",
+  "start": "20:15",
+  "end": "22:30",
+  "detail": "Tuesday salsa party with a bachata sensual floor from 21:00. No registration needed.",
+  "venue": "SalsaHouse",
+  "address": "Märzstraße 105, Top 50/Hofhaus",
+  "postcode": "1150",
+  "city": "Vienna",
+  "tz": "Europe/Vienna",
+  "price": "€8",
+  "discounts": [],
+  "link": "https://salsahouse.at/events/",
+  "checks": [],
+  "source": "https://salsahouse.at/events/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "vienna-meneate-2027",
+  "title": "¡Menéate Viena! Cuban Dance Festival",
+  "organiser": "Cuba Ilá Viena",
+  "styles": [
+   "cuban",
+   "timba",
+   "reparto"
+  ],
+  "date": "2027-03-19",
+  "start": "17:00",
+  "end": "",
+  "detail": "Cuban dance festival, 19 to 21 March 2027; Sunday's farewell party is at Casa Mestiza, Münzwardeingasse 2.",
+  "venue": "wolke19, Ares Tower",
+  "address": "Donau-City-Straße 11",
+  "postcode": "1220",
+  "city": "Vienna",
+  "tz": "Europe/Vienna",
+  "price": "Full pass tiers €156 to €210; party pass €66 or €72",
+  "discounts": [],
+  "link": "https://cubailaviena.at/en/events/meneate27/",
+  "checks": [
+   "Several tiers shown as sold out",
+   "Confirm organiser name"
+  ],
+  "source": "https://cubailaviena.at/en/events/meneate27/, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "stockholm-idance-sunday-2027-01-03",
+  "title": "iDance Sundays",
+  "organiser": "iDance Studio",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "date": "2027-01-03",
+  "start": "18:00",
+  "end": "22:00",
+  "detail": "Drop-in class 18:00 to 19:00, then social dancing to 22:00.",
+  "venue": "",
+  "address": "",
+  "postcode": "",
+  "city": "Stockholm",
+  "tz": "Europe/Stockholm",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.idance.se/",
+  "checks": [
+   "Venue for Sundays not stated",
+   "Price not stated",
+   "Weekly pattern after 3 Jan not confirmed",
+   "Styles: confirm"
+  ],
+  "source": "https://www.idance.se/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "stockholm-el-grande-2027-01-23",
+  "title": "El Grande: Fire and Ice",
+  "organiser": "iDance Studio",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "date": "2027-01-23",
+  "start": "20:00",
+  "end": "03:00",
+  "detail": "Workshops 20:00 to 22:00, then social dancing on separate salsa and bachata floors.",
+  "venue": "Epic Studios",
+  "address": "Rökerigatan 21",
+  "postcode": "",
+  "city": "Stockholm",
+  "tz": "Europe/Stockholm",
+  "price": "SEK 210 advance, SEK 190 student, SEK 250 regular",
+  "discounts": [],
+  "link": "https://idance.se/en/el-grande-events/",
+  "checks": [
+   "Postcode needed"
+  ],
+  "source": "https://idance.se/en/el-grande-events/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "stockholm-el-grande-2027-03-06",
+  "title": "El Grande: Casino Royale",
+  "organiser": "iDance Studio",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "date": "2027-03-06",
+  "start": "20:00",
+  "end": "03:00",
+  "detail": "Workshops 20:00 to 22:00, then social dancing on separate salsa and bachata floors.",
+  "venue": "Epic Studios",
+  "address": "Rökerigatan 21",
+  "postcode": "",
+  "city": "Stockholm",
+  "tz": "Europe/Stockholm",
+  "price": "SEK 210 advance, SEK 190 student, SEK 250 regular",
+  "discounts": [],
+  "link": "https://idance.se/en/el-grande-events/",
+  "checks": [
+   "Postcode needed"
+  ],
+  "source": "https://idance.se/en/el-grande-events/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "stockholm-el-grande-2027-03-27",
+  "title": "El Grande: Colors, Easter edition",
+  "organiser": "iDance Studio",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "date": "2027-03-27",
+  "start": "20:00",
+  "end": "04:00",
+  "detail": "Workshops 20:00 to 22:00, then social dancing on separate salsa and bachata floors.",
+  "venue": "Epic Studios",
+  "address": "Rökerigatan 21",
+  "postcode": "",
+  "city": "Stockholm",
+  "tz": "Europe/Stockholm",
+  "price": "SEK 210 advance, SEK 190 student, SEK 250 regular",
+  "discounts": [],
+  "link": "https://idance.se/en/el-grande-events/",
+  "checks": [
+   "Postcode needed"
+  ],
+  "source": "https://idance.se/en/el-grande-events/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "stockholm-el-grande-2027-05-29",
+  "title": "El Grande: Caribbean Summer",
+  "organiser": "iDance Studio",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "date": "2027-05-29",
+  "start": "20:00",
+  "end": "03:00",
+  "detail": "Workshops 20:00 to 22:00, then social dancing on separate salsa and bachata floors.",
+  "venue": "Epic Studios",
+  "address": "Rökerigatan 21",
+  "postcode": "",
+  "city": "Stockholm",
+  "tz": "Europe/Stockholm",
+  "price": "SEK 210 advance, SEK 190 student, SEK 250 regular",
+  "discounts": [],
+  "link": "https://idance.se/en/el-grande-events/",
+  "checks": [
+   "Postcode needed"
+  ],
+  "source": "https://idance.se/en/el-grande-events/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "stockholm-bachata-cuban-weekend-2027",
+  "title": "Bachata and Cuban Weekend",
+  "organiser": "Stockholm Salsa Dance",
+  "styles": [
+   "bachata",
+   "cuban"
+  ],
+  "date": "2027-04-02",
+  "start": "",
+  "end": "",
+  "detail": "Workshops and two parties, 2 to 4 April 2027.",
+  "venue": "Stockholm Salsa Dance",
+  "address": "Adolf Fredriks Kyrkogata 13",
+  "postcode": "111 37",
+  "city": "Stockholm",
+  "tz": "Europe/Stockholm",
+  "price": "Full pass 1,400 SEK; Friday party 200 SEK, Saturday 250 SEK",
+  "discounts": [],
+  "link": "https://bachataandcubanweekend.com/",
+  "checks": [
+   "Day pass and single prices still to be confirmed for 2027"
+  ],
+  "source": "https://bachataandcubanweekend.com/, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "me-salsa-tuesday-birmingham",
+  "title": "Me Salsa Tuesday classes",
+  "organiser": "Me Salsa Dance",
+  "styles": [
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 2,
+   "from": "2027-01-05"
+  },
+  "start": "18:00",
+  "end": "21:30",
+  "detail": "Three one-hour levels: Improvers A, Intermediate and Advanced.",
+  "venue": "Malacuna",
+  "address": "92-95 Livery Street",
+  "postcode": "B3 1RJ",
+  "city": "Birmingham",
+  "tz": "Europe/London",
+  "price": "£10 single class",
+  "discounts": [
+   "Membership £25 a month for four classes, six month minimum"
+  ],
+  "link": "https://www.mesalsadance.com/",
+  "checks": [
+   "Confirm whether style is Cuban salsa"
+  ],
+  "source": "https://www.mesalsadance.com/, 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "me-salsa-wednesday-beginners-birmingham",
+  "title": "Me Salsa beginners course",
+  "organiser": "Me Salsa Dance",
+  "styles": [
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 3,
+   "from": "2027-01-13"
+  },
+  "start": "18:00",
+  "end": "19:00",
+  "detail": "Ten-week beginners course from 13 January to 17 March 2027, with a free taster on 6 January.",
+  "venue": "Malacuna",
+  "address": "92-95 Livery Street",
+  "postcode": "B3 1RJ",
+  "city": "Birmingham",
+  "tz": "Europe/London",
+  "price": "£69 for 10 weeks",
+  "discounts": [],
+  "link": "https://www.mesalsadance.com/",
+  "checks": [
+   "Course ends 17 March 2027",
+   "Confirm whether style is Cuban salsa"
+  ],
+  "source": "https://www.mesalsadance.com/, 29 Dec 2026",
+  "kind": "course",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "me-salsa-anniversary-2027-01-16",
+  "title": "Me Salsa 5th anniversary with Eduardo Moreno live",
+  "organiser": "Me Salsa Dance",
+  "styles": [
+   "salsa",
+   "timba"
+  ],
+  "date": "2027-01-16",
+  "start": "20:00",
+  "end": "02:00",
+  "detail": "Anniversary social with a live set.",
+  "venue": "CFC Studio",
+  "address": "",
+  "postcode": "",
+  "city": "Birmingham",
+  "tz": "Europe/London",
+  "price": "From £25",
+  "discounts": [],
+  "link": "https://www.mesalsadance.com/",
+  "checks": [
+   "Venue address and postcode needed",
+   "Style tags inferred from artist and organiser"
+  ],
+  "source": "https://www.mesalsadance.com/, 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "me-salsa-fest-2027",
+  "title": "Me Salsa Fest 2027",
+  "organiser": "Me Salsa Dance",
+  "styles": [
+   "salsa",
+   "cuban",
+   "timba"
+  ],
+  "date": "2027-03-12",
+  "start": "",
+  "end": "",
+  "detail": "Festival from 12 to 15 March 2027 with a live concert by Los Van Van.",
+  "venue": "The Bond, Digbeth",
+  "address": "",
+  "postcode": "",
+  "city": "Birmingham",
+  "tz": "Europe/London",
+  "price": "Full pass £149",
+  "discounts": [],
+  "link": "https://www.mesalsadance.com/",
+  "checks": [
+   "Venue postcode and daily times needed"
+  ],
+  "source": "https://www.mesalsadance.com/, 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "mac-birmingham-salsa-beginners-2027",
+  "title": "Salsa for beginners at mac",
+  "organiser": "Midlands Arts Centre (mac)",
+  "styles": [
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 1,
+   "from": "2027-01-04"
+  },
+  "start": "20:00",
+  "end": "21:00",
+  "detail": "Adult beginners course of 12 Monday sessions in two blocks, 4 January to 22 March 2027.",
+  "venue": "mac Birmingham",
+  "address": "",
+  "postcode": "",
+  "city": "Birmingham",
+  "tz": "Europe/London",
+  "price": "From £72.95",
+  "discounts": [],
+  "link": "https://macbirmingham.co.uk/courses/salsa-da29-spring",
+  "checks": [
+   "Course ends 22 March 2027",
+   "Venue address and postcode not on the page read",
+   "Check there is no half-term gap"
+  ],
+  "source": "https://macbirmingham.co.uk/courses/salsa-da29-spring, 29 Dec 2026",
+  "kind": "course",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "ritmo-de-bachata-festival-2027",
+  "title": "Ritmo de Bachata Festival 2027",
+  "organiser": "Ritmo de Bachata",
+  "styles": [
+   "bachata"
+  ],
+  "date": "2027-02-05",
+  "start": "18:00",
+  "end": "",
+  "detail": "Three-day bachata festival, 5 to 7 February 2027, ending 22:30 on the Sunday.",
+  "venue": "Holiday Inn Birmingham M6 Junction 7",
+  "address": "",
+  "postcode": "B43 7BG",
+  "city": "Birmingham",
+  "tz": "Europe/London",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.tickettailor.com/events/ritmodebachata",
+  "checks": [
+   "Price needed"
+  ],
+  "source": "https://www.tickettailor.com/events/ritmodebachata, 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "amity-salsa-thursday-bristol",
+  "title": "Amity Salsa beginners courses",
+  "organiser": "Amity Salsa",
+  "styles": [
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 4,
+   "from": "2027-01-07"
+  },
+  "start": "19:30",
+  "end": "",
+  "detail": "Beginners and Beginners Plus courses in four-week blocks starting 7 January and 4 February 2027.",
+  "venue": "Faithspace",
+  "address": "Prewett Street, Redcliffe",
+  "postcode": "BS1 6PB",
+  "city": "Bristol",
+  "tz": "Europe/London",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.tickettailor.com/events/amitysalsa",
+  "checks": [
+   "Price for this course needed",
+   "Listed blocks run to 3 March 2027"
+  ],
+  "source": "https://www.tickettailor.com/events/amitysalsa, 29 Dec 2026",
+  "kind": "course",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "baila-bachata-mondays-leeds",
+  "title": "Baila Bachata Mondays",
+  "organiser": "Baila Bachata",
+  "styles": [
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 1
+  },
+  "start": "19:00",
+  "end": "",
+  "detail": "Drop-in bachata classes across five levels with a social; first session is a free taster.",
+  "venue": "The Adelphi",
+  "address": "1-3 Hunslet Road",
+  "postcode": "LS10 1JQ",
+  "city": "Leeds",
+  "tz": "Europe/London",
+  "price": "",
+  "discounts": [
+   "Free first taster"
+  ],
+  "link": "https://bailabachataevents.com/",
+  "checks": [
+   "Price needed",
+   "Confirm restart date after Christmas"
+  ],
+  "source": "https://bailabachataevents.com/, 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "ht-dance-beginners-tue-glasgow",
+  "title": "HT Dance salsa and bachata beginners, Tuesdays",
+  "organiser": "HT Dance Glasgow",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 2,
+   "from": "2027-01-19"
+  },
+  "start": "19:15",
+  "end": "21:15",
+  "detail": "Complete beginners bundle of salsa and bachata, 14 hours, starting 19 January 2027.",
+  "venue": "City centre studio (confirm)",
+  "address": "",
+  "postcode": "",
+  "city": "Glasgow",
+  "tz": "Europe/London",
+  "price": "£95 bundle; single trial class £10.50",
+  "discounts": [
+   "Single-style beginner course £52"
+  ],
+  "link": "https://www.htdanceglasgow.co.uk/book-online",
+  "checks": [
+   "Venue not given on booking page (past Meetup events used 22 Jamaica Street or Move Studios, Stockwell Place)",
+   "Course end date needed"
+  ],
+  "source": "https://www.htdanceglasgow.co.uk/book-online, 29 Dec 2026",
+  "kind": "course",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "ht-dance-beginners-thu-glasgow",
+  "title": "HT Dance salsa and bachata beginners, Thursdays",
+  "organiser": "HT Dance Glasgow",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 4,
+   "from": "2027-01-21"
+  },
+  "start": "19:15",
+  "end": "21:15",
+  "detail": "Complete beginners bundle of salsa and bachata, 14 hours, starting 21 January 2027.",
+  "venue": "City centre studio (confirm)",
+  "address": "",
+  "postcode": "",
+  "city": "Glasgow",
+  "tz": "Europe/London",
+  "price": "£95 bundle; single trial class £10.50",
+  "discounts": [
+   "Single-style beginner course £52"
+  ],
+  "link": "https://www.htdanceglasgow.co.uk/book-online",
+  "checks": [
+   "Venue not given on booking page (past Meetup events used 22 Jamaica Street or Move Studios, Stockwell Place)",
+   "Course end date needed"
+  ],
+  "source": "https://www.htdanceglasgow.co.uk/book-online, 29 Dec 2026",
+  "kind": "course",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "dance-city-salsa-improvers-newcastle",
+  "title": "Dance City Salsa Improvers",
+  "organiser": "Dance City",
+  "styles": [
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 1,
+   "from": "2027-01-04"
+  },
+  "start": "19:00",
+  "end": "20:00",
+  "detail": "Adult Monday salsa class, next dated session 4 January 2027.",
+  "venue": "Dance City Newcastle",
+  "address": "",
+  "postcode": "",
+  "city": "Newcastle",
+  "tz": "Europe/London",
+  "price": "£11",
+  "discounts": [],
+  "link": "https://www.dancecity.co.uk/classes-workshops",
+  "checks": [
+   "Address and postcode needed",
+   "2027 term end date not shown"
+  ],
+  "source": "https://www.dancecity.co.uk/classes-workshops, 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "dance-city-salsa-beginners-newcastle",
+  "title": "Dance City Salsa Beginners",
+  "organiser": "Dance City",
+  "styles": [
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 1,
+   "from": "2027-01-04"
+  },
+  "start": "20:00",
+  "end": "21:00",
+  "detail": "Adult Monday salsa class, next dated session 4 January 2027.",
+  "venue": "Dance City Newcastle",
+  "address": "",
+  "postcode": "",
+  "city": "Newcastle",
+  "tz": "Europe/London",
+  "price": "£11",
+  "discounts": [],
+  "link": "https://www.dancecity.co.uk/classes-workshops",
+  "checks": [
+   "Address and postcode needed",
+   "2027 term end date not shown"
+  ],
+  "source": "https://www.dancecity.co.uk/classes-workshops, 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "salsabuena-monday-cardiff",
+  "title": "Salsabuena Mondays",
+  "organiser": "Salsabuena",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 1,
+   "from": "2027-01-04"
+  },
+  "start": "19:30",
+  "end": "",
+  "detail": "Weekly Latin dance night with classes, booked online by the night.",
+  "venue": "Rhiwbina Rec Club",
+  "address": "",
+  "postcode": "",
+  "city": "Cardiff",
+  "tz": "Europe/London",
+  "price": "£10 in advance, £12 on the day",
+  "discounts": [
+   "£8.50 per evening with 6-night Flexi Pass"
+  ],
+  "link": "https://bookwhen.com/salsabuena-classes",
+  "checks": [
+   "Postcode needed",
+   "Confirm styles taught on this night",
+   "Price from salsabuena.co.uk; no cash at the door"
+  ],
+  "source": "https://bookwhen.com/salsabuena-classes, 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "salsabuena-tuesday-cardiff",
+  "title": "Hot Latin Tuesdays",
+  "organiser": "Salsabuena",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 2,
+   "from": "2027-01-05"
+  },
+  "start": "19:30",
+  "end": "",
+  "detail": "Weekly Latin dance night with classes, booked online by the night.",
+  "venue": "Upstairs at The Philharmonic",
+  "address": "",
+  "postcode": "",
+  "city": "Cardiff",
+  "tz": "Europe/London",
+  "price": "£10 in advance, £12 on the day",
+  "discounts": [
+   "£8.50 per evening with 6-night Flexi Pass"
+  ],
+  "link": "https://bookwhen.com/salsabuena-classes",
+  "checks": [
+   "Postcode needed",
+   "Confirm styles taught on this night",
+   "Price from salsabuena.co.uk; no cash at the door"
+  ],
+  "source": "https://bookwhen.com/salsabuena-classes, 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "salsabuena-thursday-cardiff",
+  "title": "Latin Revolution Thursdays",
+  "organiser": "Salsabuena",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 4,
+   "from": "2027-01-07"
+  },
+  "start": "19:00",
+  "end": "",
+  "detail": "Weekly Latin dance night with classes, booked online by the night.",
+  "venue": "Upstairs at Peppermint Bar",
+  "address": "",
+  "postcode": "",
+  "city": "Cardiff",
+  "tz": "Europe/London",
+  "price": "£10 in advance, £12 on the day",
+  "discounts": [
+   "£8.50 per evening with 6-night Flexi Pass"
+  ],
+  "link": "https://bookwhen.com/salsabuena-classes",
+  "checks": [
+   "Postcode needed",
+   "Confirm styles taught on this night",
+   "Price from salsabuena.co.uk; no cash at the door",
+   "salsabuena.co.uk also names O'Neills for Thursdays"
+  ],
+  "source": "https://bookwhen.com/salsabuena-classes, 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "salsabuena-welcome-back-2027-01-08",
+  "title": "SBK Welcome Back Party",
+  "organiser": "Salsabuena",
+  "styles": [
+   "salsa",
+   "bachata",
+   "kizomba"
+  ],
+  "date": "2027-01-08",
+  "start": "20:30",
+  "end": "",
+  "detail": "New year salsa, bachata and kizomba party in the city centre.",
+  "venue": "",
+  "address": "",
+  "postcode": "",
+  "city": "Cardiff",
+  "tz": "Europe/London",
+  "price": "",
+  "discounts": [],
+  "link": "https://bookwhen.com/salsabuena-events",
+  "checks": [
+   "Venue, postcode and price needed"
+  ],
+  "source": "https://bookwhen.com/salsabuena-events, 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "floridita-monday-crossbody-manchester",
+  "title": "Floridita Crossbody Salsa taster class",
+  "organiser": "Floridita Dance",
+  "styles": [
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 1,
+   "from": "2027-01-11"
+  },
+  "start": "18:30",
+  "end": "",
+  "detail": "Weekly taster class; the timetable resumes in the week of 11 January 2027.",
+  "venue": "OnBar",
+  "address": "46 Canal Street",
+  "postcode": "M1 3WD",
+  "city": "Manchester",
+  "tz": "Europe/London",
+  "price": "Free standard taster; VIP £5",
+  "discounts": [],
+  "link": "https://floriditadance.com/",
+  "checks": [
+   "End time needed",
+   "Four-week beginner courses at 7pm: days and price not shown"
+  ],
+  "source": "https://floriditadance.com/, 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "floridita-tuesday-bachata-manchester",
+  "title": "Floridita Bachata Fusion taster class",
+  "organiser": "Floridita Dance",
+  "styles": [
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 2,
+   "from": "2027-01-12"
+  },
+  "start": "18:30",
+  "end": "",
+  "detail": "Weekly taster class; the timetable resumes in the week of 11 January 2027.",
+  "venue": "OnBar",
+  "address": "46 Canal Street",
+  "postcode": "M1 3WD",
+  "city": "Manchester",
+  "tz": "Europe/London",
+  "price": "Free standard taster; VIP £5",
+  "discounts": [],
+  "link": "https://floriditadance.com/",
+  "checks": [
+   "End time needed",
+   "Four-week beginner courses at 7pm: days and price not shown"
+  ],
+  "source": "https://floriditadance.com/, 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "floridita-thursday-cuban-manchester",
+  "title": "Floridita Cuban Salsa taster class",
+  "organiser": "Floridita Dance",
+  "styles": [
+   "cuban"
+  ],
+  "rule": {
+   "weekly": 4,
+   "from": "2027-01-14"
+  },
+  "start": "18:30",
+  "end": "",
+  "detail": "Weekly taster class; the timetable resumes in the week of 11 January 2027.",
+  "venue": "Maracas",
+  "address": "100 Chapel Street",
+  "postcode": "M3 5DW",
+  "city": "Manchester",
+  "tz": "Europe/London",
+  "price": "Free standard taster; VIP £5",
+  "discounts": [],
+  "link": "https://floriditadance.com/",
+  "checks": [
+   "End time needed",
+   "Four-week beginner courses at 7pm: days and price not shown"
+  ],
+  "source": "https://floriditadance.com/, 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "noche-salsera-wednesdays-dublin",
+  "title": "Noche Salsera Wednesdays",
+  "organiser": "Noche Salsera",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 3,
+   "from": "2027-01-13"
+  },
+  "start": "19:30",
+  "end": "22:30",
+  "detail": "Bachata and salsa classes at several levels, then a social. Free beginner open day on 13 January 2027.",
+  "venue": "Teachers' Club",
+  "address": "36 Parnell Square West, Dublin 1",
+  "postcode": "D01 T6V6",
+  "city": "Dublin",
+  "tz": "Europe/Dublin",
+  "price": "Social €5; class prices on the organiser's pricing page",
+  "discounts": [
+   "Social free for Academy students"
+  ],
+  "link": "https://www.nochesalsera.com/",
+  "checks": [
+   "Class prices needed",
+   "Eircode taken from the organiser's Meetup page",
+   "Coordinates not found"
+  ],
+  "source": "https://www.nochesalsera.com/, 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "nyc-the-social-2027-01-17",
+  "title": "The Social",
+  "organiser": "New York SBKZ Congress",
+  "styles": [
+   "salsa"
+  ],
+  "date": "2027-01-17",
+  "start": "20:00",
+  "end": "01:00",
+  "detail": "Salsa social on selected Sundays; further dates through December 2027 are on the organiser's page.",
+  "venue": "KTown Dance Studio",
+  "address": "38 W 32nd St #404",
+  "postcode": "10001",
+  "city": "New York",
+  "tz": "America/New_York",
+  "price": "",
+  "discounts": [],
+  "link": "https://nysbkzcongress.com/about/thesocial/",
+  "checks": [
+   "Price not shown; tickets online or at the door"
+  ],
+  "source": "https://nysbkzcongress.com/about/thesocial/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "nyc-the-social-2027-02-21",
+  "title": "The Social",
+  "organiser": "New York SBKZ Congress",
+  "styles": [
+   "salsa"
+  ],
+  "date": "2027-02-21",
+  "start": "20:00",
+  "end": "01:00",
+  "detail": "Salsa social on selected Sundays; further dates through December 2027 are on the organiser's page.",
+  "venue": "KTown Dance Studio",
+  "address": "38 W 32nd St #404",
+  "postcode": "10001",
+  "city": "New York",
+  "tz": "America/New_York",
+  "price": "",
+  "discounts": [],
+  "link": "https://nysbkzcongress.com/about/thesocial/",
+  "checks": [
+   "Price not shown; tickets online or at the door"
+  ],
+  "source": "https://nysbkzcongress.com/about/thesocial/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "la-lasbda-monday-intro-salsa",
+  "title": "Intro to Salsa drop-in (Mondays)",
+  "organiser": "Los Angeles Salsa & Bachata Dance Academy",
+  "styles": [
+   "salsa"
+  ],
+  "rule": {
+   "weekly": 1,
+   "from": "2027-01-11"
+  },
+  "start": "18:00",
+  "end": "18:50",
+  "detail": "Beginner drop-in class. Listed Mondays: 11 and 25 Jan, 1, 8 and 22 Feb, 1, 8 and 15 Mar 2027.",
+  "venue": "LA Salsa & Bachata Dance Academy",
+  "address": "1247 Lincoln Blvd, Santa Monica",
+  "postcode": "90401",
+  "city": "Los Angeles",
+  "tz": "America/Los_Angeles",
+  "lat": 34.0212762,
+  "lng": -118.4932014,
+  "price": "",
+  "discounts": [],
+  "link": "https://www.eventbrite.com/e/intro-to-salsa-drop-in-mondays-santa-monica-salsa-class-tickets-2007060595269",
+  "checks": [
+   "No class on 18 Jan or 15 Feb per listed dates",
+   "Price not shown"
+  ],
+  "source": "https://www.eventbrite.com/e/intro-to-salsa-drop-in-mondays-santa-monica-salsa-class-tickets-2007060595269, read 29 Dec 2026",
+  "kind": "course",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "la-salsa-united-2027",
+  "title": "Salsa United 2027",
+  "organiser": "Salsa United LA",
+  "styles": [
+   "salsa"
+  ],
+  "date": "2027-03-05",
+  "start": "",
+  "end": "",
+  "detail": "Three day dance weekend, 5 to 7 March 2027.",
+  "venue": "Sheraton Gateway Los Angeles (LAX)",
+  "address": "",
+  "postcode": "",
+  "city": "Los Angeles",
+  "tz": "America/Los_Angeles",
+  "price": "Weekend pass from $145 (early bird to 24 Jan)",
+  "discounts": [],
+  "link": "https://www.salsaunitedla.com/",
+  "checks": [
+   "Start time and street address not shown",
+   "Confirm which styles beyond salsa"
+  ],
+  "source": "https://www.salsaunitedla.com/, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "miami-noche-divina-2027-01-08",
+  "title": "Noche Divina: January Salsa Bachata Social",
+  "organiser": "Noche Divina",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "date": "2027-01-08",
+  "start": "",
+  "end": "",
+  "detail": "Monthly social on the 2nd Friday.",
+  "venue": "Powerumba",
+  "address": "16117 Biscayne Blvd, North Miami Beach",
+  "postcode": "33160",
+  "city": "Miami",
+  "tz": "America/New_York",
+  "price": "",
+  "discounts": [],
+  "link": "https://nochedivina.com/",
+  "checks": [
+   "Start time and price not shown for this date"
+  ],
+  "source": "https://nochedivina.com/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "miami-noche-divina-2027-02-12",
+  "title": "Noche Divina: February Salsa Bachata Social",
+  "organiser": "Noche Divina",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "date": "2027-02-12",
+  "start": "",
+  "end": "",
+  "detail": "Monthly social on the 2nd Friday.",
+  "venue": "Powerumba",
+  "address": "16117 Biscayne Blvd, North Miami Beach",
+  "postcode": "33160",
+  "city": "Miami",
+  "tz": "America/New_York",
+  "price": "",
+  "discounts": [],
+  "link": "https://nochedivina.com/",
+  "checks": [
+   "Start time and price not shown for this date"
+  ],
+  "source": "https://nochedivina.com/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "toronto-tds-salsa-loves-bachata",
+  "title": "Salsa Loves Bachata",
+  "organiser": "Toronto Dance Salsa",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 6,
+   "from": "2027-01-02"
+  },
+  "start": "19:15",
+  "end": "23:30",
+  "detail": "Saturday night with two lessons and social dancing. Listed dates 2, 9, 16 and 23 January 2027.",
+  "venue": "TDS Uptown Studio, Empress Walk",
+  "address": "5095 Yonge St, 2nd floor, North York",
+  "postcode": "M2N 6Z4",
+  "city": "Toronto",
+  "tz": "America/Toronto",
+  "price": "$15 cash at the door",
+  "discounts": [],
+  "link": "https://torontodancesalsa.ca/parties-socials/",
+  "checks": [
+   "Only dated to 23 January"
+  ],
+  "source": "https://torontodancesalsa.ca/parties-socials/, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "toronto-tds-sunday-salsalicious",
+  "title": "Sunday Salsalicious",
+  "organiser": "Toronto Dance Salsa",
+  "styles": [
+   "salsa"
+  ],
+  "date": "2027-01-31",
+  "start": "18:00",
+  "end": "21:00",
+  "detail": "Social dancing only, no lessons.",
+  "venue": "TDS Uptown Studio, Empress Walk",
+  "address": "5095 Yonge St, 2nd floor, North York",
+  "postcode": "M2N 6Z4",
+  "city": "Toronto",
+  "tz": "America/Toronto",
+  "price": "$10 cash at the door",
+  "discounts": [],
+  "link": "https://torontodancesalsa.ca/parties-socials/",
+  "checks": [
+   "Confirm whether other styles are played"
+  ],
+  "source": "https://torontodancesalsa.ca/parties-socials/, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "hk-bachata-viva-sun-outdoor",
+  "title": "Sunday outdoor bachata",
+  "organiser": "Bachata Viva HK",
+  "styles": [
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 0
+  },
+  "start": "16:30",
+  "end": "19:00",
+  "detail": "Free intro at 4:30pm, then open social outdoors. Good first step for beginners.",
+  "venue": "Grand Staircase next to M+",
+  "address": "West Kowloon Cultural District",
+  "postcode": "",
+  "city": "Hong Kong",
+  "tz": "Asia/Hong_Kong",
+  "price": "Free",
+  "discounts": [],
+  "link": "https://bachatahk.com/",
+  "checks": [
+   "Weekly from 8 Nov 2026; check weather and holiday breaks"
+  ],
+  "source": "https://bachatahk.com/, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "tokyo-latin-connection-lips-wed",
+  "title": "LIPS Wednesday Latin night, Shibuya",
+  "organiser": "Latin Tokyo (Tokyo Latin Connection)",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 3,
+   "from": "2026-12-30"
+  },
+  "start": "19:30",
+  "end": "23:00",
+  "detail": "Beginner lesson at 7:30pm, party from 8:30pm. Some weeks focus on bachata.",
+  "venue": "Event Lounge Warp Shibuya",
+  "address": "7F Shibuya Brother Building, 17-1 Udagawacho, Shibuya",
+  "postcode": "",
+  "city": "Tokyo",
+  "tz": "Asia/Tokyo",
+  "price": "1500 yen with one drink; lesson 1000 yen extra",
+  "discounts": [],
+  "link": "https://meetup.com/tokyo-latin-connection-%E6%9D%B1%E4%BA%AC%E3%83%A9%E3%83%86%E3%83%B3%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+  "checks": [
+   "End time shown only for 13 Jan"
+  ],
+  "source": "https://meetup.com/tokyo-latin-connection-%E6%9D%B1%E4%BA%AC%E3%83%A9%E3%83%86%E3%83%B3%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "tokyo-armando-tuesday-class",
+  "title": "Cuban salsa Tuesdays, Shinjuku",
+  "organiser": "ARMANDO SALSA CUBANA",
+  "styles": [
+   "cuban"
+  ],
+  "rule": {
+   "weekly": 2,
+   "from": "2027-01-05"
+  },
+  "start": "19:30",
+  "end": "21:30",
+  "detail": "Weekly Cuban salsa lessons, resuming 5 January after the year end break.",
+  "venue": "Monkey Gym",
+  "address": "1-4-13 Shinjuku, Mizorogi No.2 Building 2F, Shinjuku-ku",
+  "postcode": "",
+  "city": "Tokyo",
+  "tz": "Asia/Tokyo",
+  "price": "2000 yen for 1 hour, 4000 yen for 2 hours, cash",
+  "discounts": [],
+  "link": "https://www.kokuchpro.com/event/373b2c2aaec7593128116c5093c00262",
+  "checks": [],
+  "source": "https://www.kokuchpro.com/event/373b2c2aaec7593128116c5093c00262, read 29 Dec 2026",
+  "kind": "course",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "tokyo-armando-fiesta-2027-01-08",
+  "title": "Armando Fiesta Cubana",
+  "organiser": "ARMANDO SALSA CUBANA",
+  "styles": [
+   "cuban"
+  ],
+  "date": "2027-01-08",
+  "start": "19:30",
+  "end": "23:00",
+  "detail": "Cuban salsa lesson followed by a party from 8:30pm.",
+  "venue": "Bar Quest Roppongi",
+  "address": "5-3-1 Roppongi, Reine Dai-2 Building 3F, Minato-ku",
+  "postcode": "",
+  "city": "Tokyo",
+  "tz": "Asia/Tokyo",
+  "price": "3000 yen class and party, 2500 yen party only, one drink, cash",
+  "discounts": [],
+  "link": "https://www.kokuchpro.com/event/591ff9430495ba36d1495086d514fbd2",
+  "checks": [],
+  "source": "https://www.kokuchpro.com/event/591ff9430495ba36d1495086d514fbd2, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "sydney-intl-bachata-festival-2027",
+  "title": "Sydney International Bachata Festival",
+  "organiser": "Dance Amor",
+  "styles": [
+   "bachata"
+  ],
+  "date": "2027-04-30",
+  "start": "",
+  "end": "",
+  "detail": "Bachata festival, 30 April to 2 May 2027.",
+  "venue": "West HQ",
+  "address": "33 Railway St, Rooty Hill NSW",
+  "postcode": "",
+  "city": "Sydney",
+  "tz": "Australia/Sydney",
+  "price": "",
+  "discounts": [],
+  "link": "https://www.danceamor.com.au/pages/sydney-international-bachata-festival",
+  "checks": [
+   "Price and start time not shown",
+   "Organiser name taken from the site domain; confirm"
+  ],
+  "source": "https://www.danceamor.com.au/pages/sydney-international-bachata-festival, read 29 Dec 2026",
+  "kind": "festival",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "melbourne-obsesion-latina-friday",
+  "title": "Free Friday salsa and bachata, South Melbourne",
+  "organiser": "Obsesion Latina",
+  "styles": [
+   "salsa",
+   "bachata",
+   "reggaeton"
+  ],
+  "rule": {
+   "weekly": 5,
+   "from": "2027-01-01"
+  },
+  "start": "19:00",
+  "end": "01:30",
+  "detail": "Beginner classes from 7pm and social from 9pm, with a late Latin party from 11pm.",
+  "venue": "The Albion Rooftop",
+  "address": "172 York St, South Melbourne",
+  "postcode": "3205",
+  "city": "Melbourne",
+  "tz": "Australia/Melbourne",
+  "lat": -37.8315105,
+  "lng": 144.9560408,
+  "price": "Free",
+  "discounts": [],
+  "link": "https://www.eventbrite.com.au/e/free-salsa-bachata-classes-social-every-friday-in-south-melbourne-tickets-2007884997077",
+  "checks": [],
+  "source": "https://www.eventbrite.com.au/e/free-salsa-bachata-classes-social-every-friday-in-south-melbourne-tickets-2007884997077, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "melbourne-latin-obsession-2027-01-09",
+  "title": "Latin Obsession: bachata, salsa and zouk room",
+  "organiser": "Obsesion Latina",
+  "styles": [
+   "salsa",
+   "bachata",
+   "zouk"
+  ],
+  "date": "2027-01-09",
+  "start": "19:00",
+  "end": "00:30",
+  "detail": "Beginner classes then social, with a separate zouk room.",
+  "venue": "The Space Dance & Arts Centre",
+  "address": "318 Chapel Street, Prahran",
+  "postcode": "3181",
+  "city": "Melbourne",
+  "tz": "Australia/Melbourne",
+  "lat": -37.8477261,
+  "lng": 144.9941883,
+  "price": "Online early bird from $20 social only; door $30 with class",
+  "discounts": [
+   "Group, birthday and full-time student discounts"
+  ],
+  "link": "https://www.eventbrite.com.au/e/latin-obsession-bachata-salsa-zouk-room-sat-9th-jan-tickets-2007767485597",
+  "checks": [],
+  "source": "https://www.eventbrite.com.au/e/latin-obsession-bachata-salsa-zouk-room-sat-9th-jan-tickets-2007767485597, read 29 Dec 2026",
+  "kind": "oneoff",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "dubai-lct-monday-bachata",
+  "title": "Bachata Practice Night",
+  "organiser": "Latin Crazy Tribe",
+  "styles": [
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 1,
+   "from": "2027-01-04"
+  },
+  "start": "20:00",
+  "end": "22:00",
+  "detail": "Monday bachata practice for all levels.",
+  "venue": "D World Dance Studio",
+  "address": "Cluster C, JLT",
+  "postcode": "",
+  "city": "Dubai",
+  "tz": "Asia/Dubai",
+  "price": "AED 30",
+  "discounts": [],
+  "link": "https://www.latincrazytribe.com/parties",
+  "checks": [
+   "Dates listed to 1 Feb 2027; 11 Jan not listed"
+  ],
+  "source": "https://www.latincrazytribe.com/parties, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "dubai-lct-caliente-wednesdays",
+  "title": "Caliente Wednesdays",
+  "organiser": "Latin Crazy Tribe",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 3,
+   "from": "2026-12-30"
+  },
+  "start": "20:30",
+  "end": "00:00",
+  "detail": "Midweek Latin social.",
+  "venue": "TJs, Taj Hotel JLT",
+  "address": "Jumeirah Lakes Towers",
+  "postcode": "",
+  "city": "Dubai",
+  "tz": "Asia/Dubai",
+  "price": "AED 55 with drink voucher",
+  "discounts": [],
+  "link": "https://www.latincrazytribe.com/parties",
+  "checks": [
+   "6 Jan not in listed dates",
+   "Confirm styles played"
+  ],
+  "source": "https://www.latincrazytribe.com/parties, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
+ },
+ {
+  "id": "dubai-lct-la-grande-friday",
+  "title": "La Grande Friday",
+  "organiser": "Latin Crazy Tribe",
+  "styles": [
+   "salsa",
+   "bachata"
+  ],
+  "rule": {
+   "weekly": 5,
+   "from": "2027-01-01"
+  },
+  "start": "22:00",
+  "end": "",
+  "detail": "Friday late night Latin social on the Palm.",
+  "venue": "SoBe Rooftop",
+  "address": "Palm Jumeirah",
+  "postcode": "",
+  "city": "Dubai",
+  "tz": "Asia/Dubai",
+  "price": "AED 69 with house drink",
+  "discounts": [],
+  "link": "https://www.latincrazytribe.com/parties",
+  "checks": [
+   "8 Jan not in listed dates",
+   "Confirm styles played"
+  ],
+  "source": "https://www.latincrazytribe.com/parties, read 29 Dec 2026",
+  "kind": "series",
+  "checked": "2026-12-29",
+  "checked_by": "source"
  }
 ]
