@@ -1270,5 +1270,30 @@
   ],
   "source": "Organisers' ticket page, read 29 Dec 2026",
   "kind": "oneoff"
+ },
+ {
+  "id": "dssc-nye",
+  "title": "The Salsa Social Club NYE",
+  "organiser": "Dalston Salsa Social Club",
+  "styles": [
+   "cuban",
+   "timba"
+  ],
+  "date": "2026-12-31",
+  "start": "18:45",
+  "end": "02:00",
+  "detail": "New Year's Eve at Copper Cats. 6:45 to 7:45pm: Level 1 (Hannah), Level 2 (Ansten), Level 3 (Pete), Intermediate (Ideal). 8 to 9pm: Level 4 (Andras), Advanced (David Matour). Cuban salsa and timba from 9pm to 2am.",
+  "venue": "Copper Cats",
+  "address": "576 Kingsland Road",
+  "postcode": "E8 4AP",
+  "city": "London",
+  "price": "£15 class and social, £10 social only (entry from 8:45pm), £12 social on the door if available",
+  "discounts": [],
+  "link": "https://fienta.com/the-salsa-social-club-nye",
+  "checks": [
+   "Some class tickets were nearly sold out on 29 Dec"
+  ],
+  "source": "Organiser's Fienta page, read 29 Dec 2026",
+  "kind": "oneoff"
  }
 ]
