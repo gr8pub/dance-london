@@ -26,15 +26,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:timba-casino@dance.forefoot.org
-DTSTAMP:20261229T112141Z
+DTSTAMP:20261229T112856Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:Timba y Casino\, first night of 2027
-DESCRIPTION:Organiser: Timba y Casino\nCheck with the organiser before you
-  go: details change. Book only through the organiser's own page.\nTo chec
- k: Only the date and website were in the video\nListed on Forefoot Dance:
-  https://dance.forefoot.org/#ev-timba-casino
-LOCATION:London
-URL:https://timbaycasino.com
+SUMMARY:Timba y Casino\, January 2027
+DESCRIPTION:A new year\, more music\, more dancing\, more memories to make
+ . Familiar face or new to Timba y Casino\, there's a place for you on the
+  floor. Doors 7:30pm\, class with Oscle Orduñez 8 to 9pm\, then social d
+ ancing to 2am with DJs Rich\, RicaFed and Sandylicious. Hosted by Richard
+  and Sandra Fallon. Ages 18+.\nOrganiser: Timba y Casino\nCheck with the 
+ organiser before you go: details change. Book only through the organiser'
+ s own page.\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-tim
+ ba-casino
+LOCATION:Guy's Bar\, Boland House\, Guy's Campus\, St Thomas Street\, SE1 
+ 9RT\, London
+URL:https://www.eventbrite.co.uk/e/timba-y-casino-january-27-edition-ticke
+ ts-2006383849103
 END:VEVENT
 END:VCALENDAR

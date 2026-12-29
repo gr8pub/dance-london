@@ -36,7 +36,7 @@ Every listing says where its details came from and when they were checked. Alway
 - [Soy Salsa](https://dance.forefoot.org/clubs/soy-salsa/): 1 regular session, Bermondsey
 - [The Cuban School of Arts](https://dance.forefoot.org/clubs/the-cuban-school-of-arts/): 1 regular session, Finsbury Park
 - [The Latin Collective](https://dance.forefoot.org/clubs/the-latin-collective/): 2 regular sessions, Holborn
-- [Timba y Casino](https://dance.forefoot.org/clubs/timba-y-casino/): 1 regular session
+- [Timba y Casino](https://dance.forefoot.org/clubs/timba-y-casino/): 1 regular session, St Thomas Street
 
 ## Data
 - [All listings as JSON](https://dance.forefoot.org/events.json)
