@@ -43,7 +43,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:noche-habanera-gentilly@dance.forefoot.org
-DTSTAMP:20261231T111732Z
+DTSTAMP:20270101T112857Z
 DTSTART;TZID=Europe/Paris:20270105T190000
 DTEND;TZID=Europe/Paris:20270105T233000
 RRULE:FREQ=WEEKLY;BYDAY=TU
@@ -56,20 +56,5 @@ DESCRIPTION:Cuban salsa class 7:30pm to 8:30pm\, then social dancing.\nOrg
 LOCATION:JO&JOE Paris Gentilly\, 89-93 avenue Paul Vaillant Couturier\, Ge
  ntilly\, 94250\, Paris
 URL:https://salsaparisnight.com/havana-social-paris/noche-habanera
-END:VEVENT
-BEGIN:VEVENT
-UID:havana-prestige-2026-12-30@dance.forefoot.org
-DTSTAMP:20261231T111732Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Havana Prestige\, full black Cuban salsa night
-DESCRIPTION:Lesson 7:30pm\, party from 8:30pm. Full black dress code. Book
-  online: no door sales\, 200 places.\nOrganiser: Salsa Paris Night\nCheck
-  with the organiser before you go: details change. Book only through the 
- organiser's own page.\nListed on Forefoot Dance: https://dance.forefoot.o
- rg/#ev-havana-prestige-2026-12-30
-LOCATION:Hôtel Mercure Paris Vaugirard\, 69 boulevard Victor\, 75015\, Pa
- ris
-URL:https://salsaparisnight.com/havana-prestige
 END:VEVENT
 END:VCALENDAR
