@@ -24,20 +24,4 @@ DTSTART:19701025T020000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:dssc-nye@dance.forefoot.org
-DTSTAMP:20270101T112857Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:The Salsa Social Club NYE
-DESCRIPTION:New Year's Eve at Copper Cats. 6:45 to 7:45pm: Level 1 (Hannah
- )\, Level 2 (Ansten)\, Level 3 (Pete)\, Intermediate (Ideal). 8 to 9pm: L
- evel 4 (Andras)\, Advanced (David Matour). Cuban salsa and timba from 9pm
-  to 2am.\nOrganiser: Dalston Salsa Social Club\nCheck with the organiser 
- before you go: details change. Book only through the organiser's own page
- .\nTo check: Some class tickets were nearly sold out on 29 Dec\nListed on
-  Forefoot Dance: https://dance.forefoot.org/#ev-dssc-nye
-LOCATION:Copper Cats\, 576 Kingsland Road\, E8 4AP\, London
-URL:https://fienta.com/the-salsa-social-club-nye
-END:VEVENT
 END:VCALENDAR

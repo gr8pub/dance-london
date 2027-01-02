@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:lde-wednesday@dance.forefoot.org
-DTSTAMP:20270101T112857Z
+DTSTAMP:20270102T103741Z
 DTSTART;TZID=Europe/London:20270106T190000
 DURATION:PT300M
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -44,7 +44,7 @@ URL:https://www.meetup.com/edinburgh-latin-dance-salsa-and-bachata-meetup/
 END:VEVENT
 BEGIN:VEVENT
 UID:lde-friday@dance.forefoot.org
-DTSTAMP:20270101T112857Z
+DTSTAMP:20270102T103741Z
 DTSTART;TZID=Europe/London:20270108T200000
 DURATION:PT420M
 RRULE:FREQ=WEEKLY;BYDAY=FR
@@ -59,23 +59,8 @@ URL:https://www.meetup.com/edinburgh-latin-dance-salsa-and-bachata-meetup/
  events/
 END:VEVENT
 BEGIN:VEVENT
-UID:lde-nye-2026@dance.forefoot.org
-DTSTAMP:20270101T112857Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:New Year's Eve salsa and bachata party (Latin Dance Edinburgh)
-DESCRIPTION:New Year's Eve countdown party with the bells.\nOrganiser: Lat
- in Dance Edinburgh\nCheck with the organiser before you go: details chang
- e. Book only through the organiser's own page.\nTo check: Organiser's lis
- ting shows both 7pm and 8pm as the start\; Price range from a third-party
-  listing\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-lde-ny
- e-2026
-LOCATION:WU Club & Events Venue\, 5 Queen Street\, EH2 1JE\, Edinburgh
-URL:https://edinburgh-latin-events.sumupstore.com/products
-END:VEVENT
-BEGIN:VEVENT
 UID:lde-habana-2027-01-02@dance.forefoot.org
-DTSTAMP:20270101T112857Z
+DTSTAMP:20270102T103741Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Habana Night with live band (Latin Dance Edinburgh)

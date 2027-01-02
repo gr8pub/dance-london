@@ -41,19 +41,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:cabaret-sauvage-nye-2026@dance.forefoot.org
-DTSTAMP:20270101T112857Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Nouvel An Latino at Cabaret Sauvage
-DESCRIPTION:New Year's Eve with live salsa\, DJs and shows.\nOrganiser: Ca
- baret Sauvage\nCheck with the organiser before you go: details change. Bo
- ok only through the organiser's own page.\nTo check: Check ticket availab
- ility\nListed on Forefoot Dance: https://dance.forefoot.org/#ev-cabaret-s
- auvage-nye-2026
-LOCATION:Cabaret Sauvage\, 59 boulevard Macdonald\, 75019\, Paris
-URL:https://shotgun.live/fr/events/nouvel-an-latino-du-cabaret-sauvage-fel
- iz-ano-2027
-END:VEVENT
 END:VCALENDAR

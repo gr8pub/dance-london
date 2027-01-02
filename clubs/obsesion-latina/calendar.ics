@@ -26,8 +26,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:melbourne-obsesion-latina-friday@dance.forefoot.org
-DTSTAMP:20270101T112857Z
-DTSTART;TZID=Australia/Melbourne:20270101T190000
+DTSTAMP:20270102T103741Z
+DTSTART;TZID=Australia/Melbourne:20270108T190000
 DURATION:PT390M
 RRULE:FREQ=WEEKLY;BYDAY=FR
 SUMMARY:Free Friday salsa and bachata\, South Melbourne
@@ -43,7 +43,7 @@ URL:https://www.eventbrite.com.au/e/free-salsa-bachata-classes-social-ever
 END:VEVENT
 BEGIN:VEVENT
 UID:melbourne-latin-obsession-2027-01-09@dance.forefoot.org
-DTSTAMP:20270101T112857Z
+DTSTAMP:20270102T103741Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Latin Obsession: bachata\, salsa and zouk room
